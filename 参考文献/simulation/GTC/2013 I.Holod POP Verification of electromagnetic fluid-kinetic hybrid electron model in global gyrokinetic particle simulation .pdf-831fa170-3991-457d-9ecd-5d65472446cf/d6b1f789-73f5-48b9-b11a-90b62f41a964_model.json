@@ -1,0 +1,8138 @@
+[
+    [
+        {
+            "type": "aside_text",
+            "bbox": [
+                0.07,
+                0.056,
+                0.123,
+                0.37
+            ],
+            "angle": 270,
+            "content": "Physics of Plasmas"
+        },
+        {
+            "type": "aside_text",
+            "bbox": [
+                0.021,
+                0.872,
+                0.064,
+                0.903
+            ],
+            "angle": 0,
+            "content": "[Non-Text]"
+        },
+        {
+            "type": "aside_text",
+            "bbox": [
+                0.069,
+                0.873,
+                0.18,
+                0.904
+            ],
+            "angle": 0,
+            "content": "AIP Publishing"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.198,
+                0.087,
+                0.486,
+                0.1
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.198,
+                0.103,
+                0.859,
+                0.144
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.2,
+                0.148,
+                0.294,
+                0.16
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.208,
+                0.169,
+                0.231,
+                0.185
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.236,
+                0.171,
+                0.344,
+                0.183
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.2,
+                0.191,
+                0.381,
+                0.203
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.2,
+                0.204,
+                0.38,
+                0.216
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.746,
+                0.236,
+                0.798,
+                0.272
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.748,
+                0.272,
+                0.796,
+                0.294
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.819,
+                0.236,
+                0.862,
+                0.273
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.816,
+                0.273,
+                0.87,
+                0.294
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.214,
+                0.321,
+                0.496,
+                0.337
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.214,
+                0.349,
+                0.831,
+                0.376
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.216,
+                0.383,
+                0.376,
+                0.396
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.216,
+                0.402,
+                0.617,
+                0.415
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.216,
+                0.421,
+                0.364,
+                0.433
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.216,
+                0.44,
+                0.753,
+                0.453
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.216,
+                0.458,
+                0.393,
+                0.47
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.216,
+                0.764,
+                0.402,
+                0.905
+            ],
+            "angle": 0,
+            "content": "Abstract digital artwork with flowing blue light streaks on black background, no text or symbols present",
+            "sub_type": "natural_image"
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.418,
+                0.776,
+                0.648,
+                0.801
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.418,
+                0.81,
+                0.632,
+                0.828
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.419,
+                0.832,
+                0.473,
+                0.869
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.478,
+                0.838,
+                0.559,
+                0.868
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.571,
+                0.833,
+                0.624,
+                0.866
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.629,
+                0.838,
+                0.759,
+                0.86
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.773,
+                0.829,
+                0.825,
+                0.87
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.831,
+                0.838,
+                0.919,
+                0.86
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.419,
+                0.886,
+                0.496,
+                0.898
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.808,
+                0.874,
+                0.837,
+                0.896
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.84,
+                0.875,
+                0.914,
+                0.897
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "aside_text",
+            "bbox": [
+                0.971,
+                0.457,
+                0.984,
+                0.545
+            ],
+            "angle": 90,
+            "content": "30 May 2026 05:01:41"
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.2,
+                0.088,
+                0.486,
+                0.1
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.215,
+                0.321,
+                0.496,
+                0.338
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.2,
+                0.103,
+                0.86,
+                0.126
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.199,
+                0.124,
+                0.751,
+                0.146
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.2,
+                0.149,
+                0.294,
+                0.162
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.417,
+                0.885,
+                0.498,
+                0.9
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.232,
+                0.169,
+                0.347,
+                0.185
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.628,
+                0.837,
+                0.76,
+                0.852
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.627,
+                0.849,
+                0.745,
+                0.861
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.201,
+                0.191,
+                0.382,
+                0.205
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.202,
+                0.205,
+                0.38,
+                0.216
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.217,
+                0.457,
+                0.394,
+                0.472
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.751,
+                0.27,
+                0.794,
+                0.285
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.747,
+                0.281,
+                0.798,
+                0.295
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.815,
+                0.271,
+                0.868,
+                0.284
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.815,
+                0.281,
+                0.872,
+                0.295
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.215,
+                0.348,
+                0.832,
+                0.364
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.216,
+                0.364,
+                0.264,
+                0.378
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.217,
+                0.382,
+                0.377,
+                0.397
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.218,
+                0.402,
+                0.618,
+                0.416
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.217,
+                0.42,
+                0.365,
+                0.434
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.216,
+                0.439,
+                0.754,
+                0.454
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.416,
+                0.773,
+                0.651,
+                0.804
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.416,
+                0.808,
+                0.633,
+                0.828
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.477,
+                0.836,
+                0.546,
+                0.852
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.477,
+                0.849,
+                0.554,
+                0.86
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.475,
+                0.856,
+                0.561,
+                0.87
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.829,
+                0.837,
+                0.921,
+                0.852
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.829,
+                0.85,
+                0.868,
+                0.86
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.838,
+                0.875,
+                0.869,
+                0.887
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.838,
+                0.882,
+                0.917,
+                0.899
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "header",
+            "bbox": [
+                0.363,
+                0.039,
+                0.638,
+                0.054
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.798,
+                0.026,
+                0.884,
+                0.052
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.076,
+                0.069,
+                0.898,
+                0.11
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.134,
+                0.116,
+                0.273,
+                0.13
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.134,
+                0.13,
+                0.706,
+                0.144
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.134,
+                0.151,
+                0.724,
+                0.167
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.133,
+                0.173,
+                0.803,
+                0.249
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.075,
+                0.269,
+                0.219,
+                0.284
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.074,
+                0.292,
+                0.487,
+                0.5
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.074,
+                0.5,
+                0.487,
+                0.633
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.074,
+                0.633,
+                0.487,
+                0.84
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.074,
+                0.84,
+                0.487,
+                0.915
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.508,
+                0.269,
+                0.923,
+                0.419
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": true
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.508,
+                0.419,
+                0.923,
+                0.629
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.508,
+                0.63,
+                0.923,
+                0.916
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "aside_text",
+            "bbox": [
+                0.971,
+                0.455,
+                0.986,
+                0.548
+            ],
+            "angle": 90,
+            "content": "30 May 2026 05:01:41"
+        },
+        {
+            "type": "footer",
+            "bbox": [
+                0.078,
+                0.93,
+                0.316,
+                0.943
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "footer",
+            "bbox": [
+                0.459,
+                0.93,
+                0.538,
+                0.943
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "footer",
+            "bbox": [
+                0.705,
+                0.93,
+                0.922,
+                0.943
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.475,
+                0.219,
+                0.491,
+                0.234
+            ],
+            "latex": "\\beta _ { e }",
+            "score": 0.6139
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.547,
+                0.613,
+                0.57,
+                0.628
+            ],
+            "latex": "\\mathrm { 1 0 ^ { 5 } }",
+            "score": 0.5369
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.904,
+                0.662,
+                0.921,
+                0.676
+            ],
+            "latex": "\\eta _ { i }",
+            "score": 0.5292
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.531,
+                0.899,
+                0.643,
+                0.915
+            ],
+            "latex": "\\beta _ { e } = 8 \\pi n _ { e } T _ { e } / B _ { 0 } ^ { 2 }",
+            "score": 0.8949
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.363,
+                0.04,
+                0.636,
+                0.055
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.137,
+                0.151,
+                0.724,
+                0.168
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.137,
+                0.117,
+                0.274,
+                0.131
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.271,
+                0.219,
+                0.285
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.079,
+                0.931,
+                0.314,
+                0.944
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.704,
+                0.929,
+                0.922,
+                0.944
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.83,
+                0.029,
+                0.885,
+                0.042
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.831,
+                0.038,
+                0.884,
+                0.048
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.459,
+                0.93,
+                0.541,
+                0.944
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.076,
+                0.067,
+                0.898,
+                0.092
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.075,
+                0.089,
+                0.415,
+                0.109
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.137,
+                0.129,
+                0.708,
+                0.146
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.136,
+                0.174,
+                0.802,
+                0.19
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.136,
+                0.189,
+                0.799,
+                0.203
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.136,
+                0.203,
+                0.8,
+                0.219
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.136,
+                0.22,
+                0.474,
+                0.233
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.492,
+                0.22,
+                0.8,
+                0.233
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.134,
+                0.233,
+                0.781,
+                0.249
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.107,
+                0.292,
+                0.488,
+                0.307
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.306,
+                0.487,
+                0.321
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.076,
+                0.322,
+                0.487,
+                0.337
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.336,
+                0.487,
+                0.352
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.352,
+                0.488,
+                0.367
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.367,
+                0.488,
+                0.382
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.381,
+                0.487,
+                0.396
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.396,
+                0.489,
+                0.411
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.411,
+                0.488,
+                0.426
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.075,
+                0.424,
+                0.489,
+                0.441
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.44,
+                0.489,
+                0.455
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.076,
+                0.456,
+                0.488,
+                0.47
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.471,
+                0.488,
+                0.484
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.485,
+                0.473,
+                0.5
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.107,
+                0.632,
+                0.486,
+                0.648
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.648,
+                0.487,
+                0.662
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.075,
+                0.661,
+                0.49,
+                0.678
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.677,
+                0.488,
+                0.692
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.074,
+                0.688,
+                0.489,
+                0.709
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.707,
+                0.488,
+                0.722
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.722,
+                0.488,
+                0.737
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.076,
+                0.736,
+                0.489,
+                0.752
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.752,
+                0.489,
+                0.767
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.767,
+                0.488,
+                0.781
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.781,
+                0.488,
+                0.796
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.076,
+                0.796,
+                0.488,
+                0.811
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.076,
+                0.811,
+                0.488,
+                0.825
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.824,
+                0.228,
+                0.841
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.542,
+                0.42,
+                0.923,
+                0.435
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.434,
+                0.922,
+                0.449
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.514,
+                0.45,
+                0.921,
+                0.464
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.465,
+                0.923,
+                0.48
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.481,
+                0.922,
+                0.494
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.495,
+                0.923,
+                0.51
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.509,
+                0.922,
+                0.525
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.526,
+                0.922,
+                0.539
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.541,
+                0.922,
+                0.554
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.554,
+                0.923,
+                0.571
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.57,
+                0.923,
+                0.584
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.513,
+                0.585,
+                0.922,
+                0.6
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.6,
+                0.922,
+                0.615
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.613,
+                0.546,
+                0.632
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.571,
+                0.613,
+                0.887,
+                0.632
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.107,
+                0.499,
+                0.488,
+                0.516
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.515,
+                0.488,
+                0.529
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.529,
+                0.486,
+                0.544
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.544,
+                0.488,
+                0.56
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.076,
+                0.56,
+                0.368,
+                0.573
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.573,
+                0.488,
+                0.589
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.588,
+                0.49,
+                0.604
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.604,
+                0.488,
+                0.619
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.619,
+                0.168,
+                0.633
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.355,
+                0.556,
+                0.489,
+                0.576
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.27,
+                0.922,
+                0.285
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.285,
+                0.923,
+                0.3
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.3,
+                0.922,
+                0.314
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.316,
+                0.923,
+                0.329
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.331,
+                0.923,
+                0.344
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.346,
+                0.922,
+                0.36
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.36,
+                0.922,
+                0.375
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.513,
+                0.376,
+                0.922,
+                0.389
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.391,
+                0.922,
+                0.404
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.404,
+                0.732,
+                0.419
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.108,
+                0.84,
+                0.486,
+                0.854
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.076,
+                0.855,
+                0.488,
+                0.871
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.867,
+                0.487,
+                0.886
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.883,
+                0.488,
+                0.901
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.079,
+                0.9,
+                0.487,
+                0.915
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.541,
+                0.628,
+                0.922,
+                0.644
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.642,
+                0.923,
+                0.661
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.659,
+                0.903,
+                0.676
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.921,
+                0.659,
+                0.923,
+                0.676
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.674,
+                0.921,
+                0.689
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.689,
+                0.922,
+                0.704
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.508,
+                0.698,
+                0.927,
+                0.723
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.719,
+                0.923,
+                0.734
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.508,
+                0.729,
+                0.927,
+                0.751
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.51,
+                0.747,
+                0.924,
+                0.765
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.51,
+                0.76,
+                0.924,
+                0.78
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.513,
+                0.78,
+                0.922,
+                0.793
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.794,
+                0.922,
+                0.81
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.508,
+                0.803,
+                0.927,
+                0.827
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.824,
+                0.922,
+                0.839
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.513,
+                0.839,
+                0.921,
+                0.854
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.854,
+                0.922,
+                0.869
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.869,
+                0.921,
+                0.884
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.885,
+                0.922,
+                0.899
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.9,
+                0.53,
+                0.915
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.643,
+                0.9,
+                0.762,
+                0.915
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "header",
+            "bbox": [
+                0.077,
+                0.04,
+                0.274,
+                0.052
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.722,
+                0.04,
+                0.923,
+                0.054
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.08,
+                0.069,
+                0.493,
+                0.371
+            ],
+            "angle": 0,
+            "content": "| η_i | Y (c_s / L_ne) - GT3D | Y (c_s / L_ne) - XGC1 | Y (c_s / L_ne) - HD7 (ITG) | Y (c_s / L_ne) - GTC | Y (c_s / L_ne) - HD7 (TEM) |\n| --- | --- | --- | --- | --- | --- |\n| 0 | 0.26 | 0.26 | 0.26 | 0.26 | 0.26 |\n| 1 | 0.22 | 0.21 | 0.21 | 0.21 | 0.21 |\n| 2 | 0.18 | 0.17 | 0.17 | 0.17 | 0.17 |\n| 3 | 0.14 | 0.13 | 0.13 | 0.13 | 0.13 |\n| 4 | 0.10 | 0.10 | 0.10 | 0.10 | 0.10 |\n| 5 | 0.06 | 0.06 | 0.06 | 0.06 | 0.06 |",
+            "sub_type": "line"
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.506,
+                0.07,
+                0.92,
+                0.375
+            ],
+            "angle": 0,
+            "content": "| Model        | ηi  | ω(c_s / L_ne) |\n| ------------ | --- | ------------- |\n| FULL (TEM root) | 0   | 0.35          |\n| FULL (TEM root) | 1   | 0.28          |\n| FULL (TEM root) | 2   | 0.25          |\n| FULL (TEM root) | 3   | 0.24          |\n| FULL (TEM root) | 4   | 0.23          |\n| FULL (TEM root) | 5   | 0.22          |\n| HD7 (TEM)     | 0   | 0.30          |\n| HD7 (TEM)     | 1   | 0.25          |\n| HD7 (TEM)     | 2   | 0.22          |\n| HD7 (TEM)     | 3   | 0.21          |\n| HD7 (TEM)     | 4   | 0.20          |\n| HD7 (TEM)     | 5   | 0.19          |\n| electron diamagnetic direction | 0   | -0.30         |\n| electron diamagnetic direction | 1   | -0.35         |\n| electron diamagnetic direction | 2   | -0.40         |\n| electron diamagnetic direction | 3   | -0.45         |\n| electron diamagnetic direction | 4   | -0.50         |\n| electron diamagnetic direction | 5   | -0.55         |\n| ion diamagnetic direction | 0   | -0.32         |\n| ion diamagnetic direction | 1   | -0.36         |\n| ion diamagnetic direction | 2   | -0.42         |\n| ion diamagnetic direction | 3   | -0.48         |\n| ion diamagnetic direction | 4   | -0.54         |\n| ion diamagnetic direction | 5   | -0.60         |\n| GT3D         | 0   | -0.31         |\n| GT3D         | 1   | -0.34         |\n| GT3D         | 2   | -0.38         |\n| GT3D         | 3   | -0.41         |\n| GT3D         | 4   | -0.46         |\n| XGC1         | 0   | -0.33         |\n| XGC1         | 1   | -0.37         |\n| XGC1         | 2   | -0.41         |\n| XGC1         | 3   | -0.44         |\n| XGC1         | 4   | -0.49         |\n| GTC          | 0   | -0.32         |\n| GTC          | 1   | -0.35         |\n| GTC          | 2   | -0.39         |\n| GTC          | 3   | -0.43         |\n| GTC          | 4   | -0.47         |\n| HD7 (ITG)     | 0   | -0.31         |\n| HD7 (ITG)     | 1   | -0.34         |\n| HD7 (ITG)     | 2   | -0.38         |\n| HD7 (ITG)     | 3   | -0.42         |\n| HD7 (ITG)     | 4   | -0.46         |\n| Full (ITG root)       | 0   | -0.33         |\n| Full (ITG root)       | 1   | -0.36         |\n| Full (ITG root)       | 2   | -0.40         |\n| Full (ITG root)       | 3   | -0.44         |\n| Full (ITG root)       | 4   | -0.49         |\n| Full (ITG root)       | 5   | -0.54         |",
+            "sub_type": "line"
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.074,
+                0.385,
+                0.924,
+                0.41
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.074,
+                0.421,
+                0.488,
+                0.541
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.075,
+                0.554,
+                0.254,
+                0.567
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.074,
+                0.576,
+                0.487,
+                0.693
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.074,
+                0.695,
+                0.487,
+                0.77
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.118,
+                0.779,
+                0.486,
+                0.814
+            ],
+            "angle": 0,
+            "content": "\\[\n\\frac {d}{d t} f _ {s} (\\mathbf {X}, \\mu , v _ {\\parallel}, t) \\equiv \\left[ \\frac {\\partial}{\\partial t} + \\dot {\\mathbf {X}} \\cdot \\nabla + \\dot {v} _ {\\parallel} \\frac {\\partial}{\\partial v _ {\\parallel}} \\right] f _ {s} = 0, \\tag {1}\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.134,
+                0.821,
+                0.486,
+                0.86
+            ],
+            "angle": 0,
+            "content": "\\[\n\\dot {\\mathbf {X}} = v _ {| |} \\frac {\\mathbf {B}}{B _ {0}} + \\mathbf {v} _ {E} + \\mathbf {v} _ {d} \\tag {2}\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.134,
+                0.854,
+                0.43,
+                0.886
+            ],
+            "angle": 0,
+            "content": "\\[\n\\dot {v} _ {\\parallel} = - \\frac {1}{m _ {s}} \\frac {\\mathbf {B} ^ {*}}{B _ {0}} \\cdot (\\mu \\nabla B _ {0} + Z _ {s} \\nabla \\phi) - \\frac {Z _ {s}}{m _ {s} c} \\frac {\\partial A _ {\\parallel}}{\\partial t}.\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.075,
+                0.899,
+                0.487,
+                0.945
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.571,
+                0.421,
+                0.86,
+                0.452
+            ],
+            "angle": 0,
+            "content": "\\[\n\\mathbf {B} ^ {*} = \\mathbf {B} _ {0} ^ {*} + \\delta \\mathbf {B} = \\mathbf {B} _ {0} + \\frac {B _ {0} v _ {\\parallel}}{\\Omega_ {s}} \\nabla \\times \\mathbf {b} _ {0} + \\delta \\mathbf {B}.\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.51,
+                0.465,
+                0.846,
+                0.481
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.66,
+                0.49,
+                0.774,
+                0.522
+            ],
+            "angle": 0,
+            "content": "\\[\n\\mathbf {v} _ {E} = \\frac {c \\mathbf {b} _ {0} \\times \\nabla \\phi}{B _ {0}}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.51,
+                0.535,
+                0.695,
+                0.55
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.668,
+                0.562,
+                0.765,
+                0.577
+            ],
+            "angle": 0,
+            "content": "\\[\n\\mathbf {v} _ {d} = \\mathbf {v} _ {c} + \\mathbf {v} _ {g},\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.51,
+                0.59,
+                0.761,
+                0.605
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.658,
+                0.615,
+                0.774,
+                0.65
+            ],
+            "angle": 0,
+            "content": "\\[\n\\mathbf {v} _ {c} = \\frac {v _ {\\parallel} ^ {2}}{\\Omega_ {s}} \\nabla \\times \\mathbf {b} _ {0},\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.51,
+                0.664,
+                0.663,
+                0.679
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.64,
+                0.688,
+                0.791,
+                0.716
+            ],
+            "angle": 0,
+            "content": "\\[\n\\mathbf {v} _ {g} = \\frac {\\mu}{m _ {s} \\Omega_ {s}} \\mathbf {b} _ {0} \\times \\nabla B _ {0}.\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.509,
+                0.73,
+                0.921,
+                0.761
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.635,
+                0.769,
+                0.921,
+                0.786
+            ],
+            "angle": 0,
+            "content": "\\[\n\\delta \\mathbf {B} = \\delta \\mathbf {B} _ {\\perp} = \\nabla \\times \\lambda \\mathbf {B} _ {0}, \\tag {3}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.51,
+                0.798,
+                0.625,
+                0.814
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.509,
+                0.814,
+                0.921,
+                0.845
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.51,
+                0.862,
+                0.8,
+                0.878
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.508,
+                0.884,
+                0.922,
+                0.945
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "aside_text",
+            "bbox": [
+                0.971,
+                0.455,
+                0.986,
+                0.547
+            ],
+            "angle": 90,
+            "content": "30 May 2026 05:01:41"
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.642,
+                0.387,
+                0.656,
+                0.399
+            ],
+            "latex": "\\eta _ { i } .",
+            "score": 0.5395
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.091,
+                0.481,
+                0.108,
+                0.496
+            ],
+            "latex": "\\beta _ { e }",
+            "score": 0.8503
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.358,
+                0.742,
+                0.374,
+                0.756
+            ],
+            "latex": "v _ { \\parallel }",
+            "score": 0.7903
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.159,
+                0.9,
+                0.21,
+                0.914
+            ],
+            "latex": "s = i , f ,",
+            "score": 0.8955
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.213,
+                0.916,
+                0.233,
+                0.929
+            ],
+            "latex": "m _ { s }",
+            "score": 0.8452
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.428,
+                0.9,
+                0.446,
+                0.914
+            ],
+            "latex": "Z _ { s }",
+            "score": 0.8207
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.262,
+                0.929,
+                0.355,
+                0.943
+            ],
+            "latex": "\\mathbf { B } \\equiv \\mathbf { B } _ { 0 } + \\delta \\mathbf { B } _ { \\mathrm { ~ \\tiny ~  ~ } }",
+            "score": 0.9178
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.371,
+                0.915,
+                0.445,
+                0.928
+            ],
+            "latex": "{ \\bf B } _ { 0 } \\equiv B _ { 0 } { \\bf b } _ { 0 }",
+            "score": 0.9248
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.711,
+                0.466,
+                0.755,
+                0.479
+            ],
+            "latex": "E \\times B",
+            "score": 0.5513
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.826,
+                0.745,
+                0.882,
+                0.76
+            ],
+            "latex": "\\delta B _ { \\parallel } = 0",
+            "score": 0.9131
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.546,
+                0.799,
+                0.621,
+                0.813
+            ],
+            "latex": "\\lambda = A _ { \\parallel } / B _ { 0 }",
+            "score": 0.9259
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.538,
+                0.83,
+                0.557,
+                0.844
+            ],
+            "latex": "A _ { \\parallel }",
+            "score": 0.869
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.59,
+                0.762,
+                0.605
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.797,
+                0.546,
+                0.816
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.622,
+                0.797,
+                0.627,
+                0.816
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.04,
+                0.139,
+                0.053
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.159,
+                0.04,
+                0.271,
+                0.053
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.664,
+                0.664,
+                0.679
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.075,
+                0.384,
+                0.641,
+                0.399
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.656,
+                0.384,
+                0.922,
+                0.399
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.397,
+                0.426,
+                0.41
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.107,
+                0.695,
+                0.488,
+                0.711
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.711,
+                0.488,
+                0.724
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.076,
+                0.725,
+                0.487,
+                0.74
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.74,
+                0.357,
+                0.756
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.375,
+                0.74,
+                0.488,
+                0.756
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.074,
+                0.752,
+                0.406,
+                0.773
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.722,
+                0.039,
+                0.922,
+                0.055
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.555,
+                0.255,
+                0.569
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.533,
+                0.695,
+                0.551
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.107,
+                0.421,
+                0.488,
+                0.437
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.076,
+                0.436,
+                0.487,
+                0.451
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.451,
+                0.488,
+                0.466
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.466,
+                0.488,
+                0.481
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.076,
+                0.481,
+                0.091,
+                0.496
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.109,
+                0.481,
+                0.488,
+                0.496
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.076,
+                0.496,
+                0.488,
+                0.51
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.511,
+                0.488,
+                0.526
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.524,
+                0.479,
+                0.541
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.107,
+                0.576,
+                0.488,
+                0.592
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.591,
+                0.488,
+                0.608
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.606,
+                0.488,
+                0.621
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.621,
+                0.488,
+                0.636
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.076,
+                0.634,
+                0.489,
+                0.652
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.076,
+                0.651,
+                0.488,
+                0.667
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.076,
+                0.666,
+                0.488,
+                0.681
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.681,
+                0.17,
+                0.695
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.9,
+                0.158,
+                0.915
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.211,
+                0.9,
+                0.428,
+                0.915
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.447,
+                0.9,
+                0.487,
+                0.915
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.915,
+                0.213,
+                0.929
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.233,
+                0.915,
+                0.37,
+                0.929
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.445,
+                0.915,
+                0.487,
+                0.929
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.929,
+                0.261,
+                0.944
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.356,
+                0.929,
+                0.389,
+                0.944
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.54,
+                0.88,
+                0.924,
+                0.902
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.9,
+                0.922,
+                0.915
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.513,
+                0.915,
+                0.922,
+                0.929
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.929,
+                0.922,
+                0.945
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.464,
+                0.71,
+                0.482
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.755,
+                0.464,
+                0.845,
+                0.482
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.73,
+                0.922,
+                0.745
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.745,
+                0.825,
+                0.76
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.883,
+                0.745,
+                0.92,
+                0.76
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.54,
+                0.813,
+                0.921,
+                0.83
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.829,
+                0.537,
+                0.844
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.557,
+                0.829,
+                0.921,
+                0.844
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.513,
+                0.863,
+                0.799,
+                0.878
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "header",
+            "bbox": [
+                0.077,
+                0.04,
+                0.271,
+                0.052
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.722,
+                0.04,
+                0.92,
+                0.053
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.075,
+                0.07,
+                0.486,
+                0.098
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.075,
+                0.1,
+                0.486,
+                0.232
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.075,
+                0.233,
+                0.486,
+                0.276
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.202,
+                0.286,
+                0.486,
+                0.306
+            ],
+            "angle": 0,
+            "content": "\\[\nf _ {e} = f _ {0 e} + \\delta f _ {e} ^ {(0)} + \\delta h _ {e}. \\tag {4}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.076,
+                0.317,
+                0.408,
+                0.332
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.137,
+                0.342,
+                0.486,
+                0.376
+            ],
+            "angle": 0,
+            "content": "\\[\n\\left(v _ {\\parallel} \\hat {\\mathbf {b}} _ {0} + \\mathbf {v} _ {d}\\right) \\cdot \\nabla f _ {0 e} - \\frac {\\mu}{m _ {e}} \\frac {\\mathbf {B} _ {0} ^ {*}}{B _ {0}} \\cdot \\nabla B _ {0} \\frac {\\partial f _ {0 e}}{\\partial v _ {\\parallel}} = 0. \\tag {5}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.075,
+                0.388,
+                0.486,
+                0.42
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.088,
+                0.429,
+                0.486,
+                0.477
+            ],
+            "angle": 0,
+            "content": "\\[\nv _ {\\parallel} \\mathbf {b} _ {0} \\cdot \\nabla \\delta f _ {e} ^ {(0)} = - v _ {\\parallel} \\frac {\\delta \\mathbf {B} _ {\\perp}}{B _ {0}} \\cdot \\left. \\nabla f _ {0 e} \\right| _ {v _ {\\perp}} + v _ {\\parallel} f _ {0 e} \\frac {e}{T _ {0 e}} \\mathbf {b} _ {0} \\cdot \\nabla \\delta \\phi_ {\\text {eff}}, \\tag {6}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.076,
+                0.49,
+                0.486,
+                0.551
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.212,
+                0.561,
+                0.35,
+                0.579
+            ],
+            "angle": 0,
+            "content": "\\[\n\\delta E _ {\\parallel} = - \\hat {\\mathbf {b}} \\cdot \\nabla \\delta \\phi_ {\\text { eff }}.\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.105,
+                0.593,
+                0.354,
+                0.607
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.125,
+                0.618,
+                0.486,
+                0.655
+            ],
+            "angle": 0,
+            "content": "\\[\n\\frac {\\delta f _ {e} ^ {(0)}}{f _ {0 e}} = \\frac {e \\delta \\phi_ {\\mathrm{eff}}}{T _ {0 e}} + \\frac {\\partial \\ln f _ {0 e}}{\\partial \\psi} \\bigg | _ {v _ {\\perp}} \\delta \\psi + \\frac {\\partial \\ln f _ {0 e}}{\\partial \\alpha} \\bigg | _ {v _ {\\perp}} \\delta \\alpha , \\tag {7}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.075,
+                0.667,
+                0.486,
+                0.741
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.132,
+                0.752,
+                0.486,
+                0.768
+            ],
+            "angle": 0,
+            "content": "\\[\n\\mathbf {B} = \\mathbf {B} _ {0} + \\delta \\mathbf {B} _ {\\perp} = \\nabla (\\psi + \\delta \\psi) \\times \\nabla (\\alpha + \\delta \\alpha), \\tag {8}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.075,
+                0.781,
+                0.486,
+                0.838
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.075,
+                0.84,
+                0.486,
+                0.899
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.075,
+                0.9,
+                0.486,
+                0.944
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.574,
+                0.07,
+                0.92,
+                0.103
+            ],
+            "angle": 0,
+            "content": "\\[\n\\frac {e \\delta \\phi_ {\\mathrm{eff}}}{T _ {0 e}} = \\frac {\\delta n _ {e} ^ {(0)}}{n _ {0 e}} - \\frac {\\partial \\ln n _ {0 e}}{\\partial \\psi} \\delta \\psi + \\frac {\\partial \\ln n _ {0 e}}{\\partial \\alpha} \\delta \\alpha , \\tag {9}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.511,
+                0.117,
+                0.557,
+                0.13
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.638,
+                0.142,
+                0.92,
+                0.172
+            ],
+            "angle": 0,
+            "content": "\\[\n\\delta n _ {e} ^ {(0)} = \\delta n _ {e} - \\int d \\mathbf {v} \\delta h _ {e}. \\tag {10}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.509,
+                0.186,
+                0.921,
+                0.23
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.511,
+                0.241,
+                0.921,
+                0.327
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} \\frac {1}{f _ {0 e}} \\frac {d \\delta h _ {e}}{d t} = - \\mathbf {v} _ {E} \\cdot \\nabla \\ln f _ {0 e} | _ {v _ {\\perp}} - \\frac {\\partial}{\\partial t} \\frac {\\delta f _ {e} ^ {(0)}}{f _ {0 e}} - \\mathbf {v} _ {d} \\cdot \\nabla \\frac {\\delta f _ {e} ^ {(0)}}{f _ {0 e}} \\\\ + \\frac {e}{T _ {0 e}} \\mathbf {v} _ {d} \\cdot \\nabla \\phi - \\frac {c \\mathbf {b} _ {0} \\times \\nabla \\langle \\phi \\rangle}{B _ {0}} \\cdot \\nabla \\frac {\\delta f _ {e} ^ {(0)}}{f _ {0 e}} + \\frac {e v _ {| |}}{c T _ {0 e}} \\frac {\\partial \\langle A _ {| |} \\rangle}{\\partial t}, \\tag {11} \\\\ \\end{array}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.509,
+                0.34,
+                0.92,
+                0.369
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.509,
+                0.37,
+                0.921,
+                0.428
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.509,
+                0.429,
+                0.92,
+                0.474
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.512,
+                0.483,
+                0.92,
+                0.549
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} \\frac {\\partial \\delta n _ {e}}{\\partial t} + \\mathbf {B} _ {0} \\cdot \\nabla \\left(\\frac {n _ {e} \\delta u _ {| | e}}{B _ {0}}\\right) + \\delta \\mathbf {B} _ {\\perp} \\cdot \\nabla \\left(\\frac {n _ {0 e} \\delta u _ {| | e}}{B _ {0}}\\right) + B _ {0} \\mathbf {v} _ {E} \\cdot \\nabla n _ {e} \\\\ - (n _ {0 e} \\mathbf {v} _ {*} + 2 n _ {e} \\mathbf {v} _ {E}) \\cdot \\frac {\\nabla B _ {0}}{B _ {0}} = 0, \\tag {12} \\\\ \\end{array}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.511,
+                0.563,
+                0.557,
+                0.575
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.591,
+                0.587,
+                0.839,
+                0.618
+            ],
+            "angle": 0,
+            "content": "\\[\n\\mathbf {v} _ {*} = - \\frac {1}{n _ {0 e} B _ {0}} \\mathbf {b} _ {0} \\times \\nabla (\\delta P _ {| | e} + \\delta P _ {\\perp e}),\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.51,
+                0.632,
+                0.692,
+                0.646
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.519,
+                0.656,
+                0.9,
+                0.688
+            ],
+            "angle": 0,
+            "content": "\\[\n\\delta P _ {\\perp e} = \\int d \\mathbf {v} \\mu B _ {0} \\delta f _ {e} = n _ {0 e} \\delta \\phi_ {\\text { eff }} + \\frac {\\partial P _ {0 e}}{\\partial \\psi} \\delta \\psi + \\int d \\mathbf {v} \\mu B _ {0} \\delta h _ {e},\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.524,
+                0.689,
+                0.911,
+                0.721
+            ],
+            "angle": 0,
+            "content": "\\[\n\\delta P _ {| | e} = \\int d \\mathbf {v} m _ {e} v _ {\\parallel} ^ {2} \\delta f _ {e} = n _ {0 e} \\delta \\phi_ {\\text { eff }} + \\frac {\\partial P _ {0 e}}{\\partial \\psi} \\delta \\psi + \\int d \\mathbf {v} m _ {e} v _ {\\parallel} ^ {2} \\delta h _ {e},\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.511,
+                0.742,
+                0.545,
+                0.754
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.668,
+                0.768,
+                0.762,
+                0.782
+            ],
+            "angle": 0,
+            "content": "\\[\nP _ {0 e} = n _ {0 e} T _ {0 e}.\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.509,
+                0.796,
+                0.921,
+                0.825
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.509,
+                0.826,
+                0.92,
+                0.854
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.588,
+                0.866,
+                0.92,
+                0.899
+            ],
+            "angle": 0,
+            "content": "\\[\ne n _ {e} \\delta u _ {| | e} = \\frac {c}{4 \\pi} \\nabla_ {\\perp} ^ {2} \\delta A _ {| |} + \\sum_ {s \\neq e} Z _ {s} n _ {s} \\delta u _ {| | s}, \\tag {13}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.509,
+                0.914,
+                0.921,
+                0.944
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "aside_text",
+            "bbox": [
+                0.971,
+                0.455,
+                0.986,
+                0.547
+            ],
+            "angle": 90,
+            "content": "30 May 2026 05:01:41"
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.307,
+                0.248,
+                0.482,
+                0.264
+            ],
+            "latex": "\\delta _ { m } \\equiv \\sqrt { m _ { e } / \\beta _ { e } m _ { i } } \\sim \\omega / k _ { \\parallel } v _ { \\parallel }",
+            "score": 0.9464
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.116,
+                0.319,
+                0.137,
+                0.332
+            ],
+            "latex": "f _ { 0 e }",
+            "score": 0.8809
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.194,
+                0.388,
+                0.226,
+                0.405
+            ],
+            "latex": "\\delta f _ { e } ^ { ( 0 ) }",
+            "score": 0.9072
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.078,
+                0.536,
+                0.113,
+                0.551
+            ],
+            "latex": "\\delta \\phi _ { \\mathrm { e f f } }",
+            "score": 0.9227
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.328,
+                0.492,
+                0.35,
+                0.505
+            ],
+            "latex": "f _ { 0 e }",
+            "score": 0.8765
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.124,
+                0.782,
+                0.142,
+                0.796
+            ],
+            "latex": "\\psi",
+            "score": 0.581
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.176,
+                0.781,
+                0.278,
+                0.796
+            ],
+            "latex": "\\alpha = q ( \\psi ) \\theta - \\zeta",
+            "score": 0.9141
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.121,
+                0.856,
+                0.177,
+                0.87
+            ],
+            "latex": "( k _ { \\parallel } \\neq 0 )",
+            "score": 0.9119
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.119,
+                0.871,
+                0.172,
+                0.885
+            ],
+            "latex": "k _ { \\parallel } = 0 )",
+            "score": 0.9188
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.513,
+                0.202,
+                0.537,
+                0.216
+            ],
+            "latex": "\\delta h _ { e }",
+            "score": 0.8264
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.626,
+                0.384,
+                0.703,
+                0.399
+            ],
+            "latex": "\\delta n _ { e } ^ { ( 0 ) } = \\delta n _ { e }",
+            "score": 0.9208
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.754,
+                0.385,
+                0.791,
+                0.4
+            ],
+            "latex": "\\delta \\phi _ { \\mathrm { e f f } } .",
+            "score": 0.9063
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.563,
+                0.415,
+                0.587,
+                0.428
+            ],
+            "latex": "\\delta h _ { e }",
+            "score": 0.7726
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.698,
+                0.43,
+                0.723,
+                0.443
+            ],
+            "latex": "\\delta n _ { e }",
+            "score": 0.8841
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.107,
+                0.592,
+                0.355,
+                0.608
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.04,
+                0.139,
+                0.053
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.159,
+                0.04,
+                0.271,
+                0.053
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.115,
+                0.56,
+                0.133
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.107,
+                0.1,
+                0.488,
+                0.115
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.115,
+                0.487,
+                0.13
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.129,
+                0.487,
+                0.144
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.145,
+                0.486,
+                0.159
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.159,
+                0.488,
+                0.174
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.174,
+                0.488,
+                0.188
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.189,
+                0.487,
+                0.203
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.204,
+                0.486,
+                0.218
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.218,
+                0.453,
+                0.233
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.668,
+                0.488,
+                0.683
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.683,
+                0.487,
+                0.698
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.696,
+                0.486,
+                0.713
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.712,
+                0.488,
+                0.726
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.076,
+                0.728,
+                0.178,
+                0.742
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.722,
+                0.039,
+                0.922,
+                0.055
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.631,
+                0.691,
+                0.647
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.107,
+                0.233,
+                0.488,
+                0.248
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.076,
+                0.246,
+                0.306,
+                0.266
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.482,
+                0.246,
+                0.488,
+                0.266
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.262,
+                0.143,
+                0.277
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.49,
+                0.328,
+                0.505
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.351,
+                0.49,
+                0.488,
+                0.505
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.505,
+                0.487,
+                0.521
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.52,
+                0.488,
+                0.536
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.114,
+                0.535,
+                0.382,
+                0.551
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.781,
+                0.124,
+                0.796
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.142,
+                0.781,
+                0.175,
+                0.796
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.278,
+                0.781,
+                0.488,
+                0.796
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.795,
+                0.488,
+                0.811
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.81,
+                0.488,
+                0.827
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.826,
+                0.163,
+                0.84
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.107,
+                0.84,
+                0.487,
+                0.856
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.855,
+                0.12,
+                0.871
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.178,
+                0.855,
+                0.487,
+                0.871
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.87,
+                0.118,
+                0.885
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.172,
+                0.87,
+                0.489,
+                0.885
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.883,
+                0.223,
+                0.901
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.106,
+                0.899,
+                0.488,
+                0.916
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.915,
+                0.488,
+                0.93
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.93,
+                0.341,
+                0.944
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.185,
+                0.922,
+                0.201
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.537,
+                0.2,
+                0.923,
+                0.218
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.216,
+                0.682,
+                0.232
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.541,
+                0.37,
+                0.923,
+                0.385
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.383,
+                0.625,
+                0.4
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.703,
+                0.383,
+                0.753,
+                0.4
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.791,
+                0.383,
+                0.924,
+                0.4
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.399,
+                0.922,
+                0.414
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.414,
+                0.563,
+                0.43
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.588,
+                0.414,
+                0.595,
+                0.43
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.541,
+                0.428,
+                0.697,
+                0.444
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.723,
+                0.428,
+                0.921,
+                0.444
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.444,
+                0.922,
+                0.459
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.459,
+                0.803,
+                0.475
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.076,
+                0.315,
+                0.116,
+                0.335
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.137,
+                0.315,
+                0.41,
+                0.335
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.069,
+                0.487,
+                0.085
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.085,
+                0.41,
+                0.099
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.387,
+                0.193,
+                0.405
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.226,
+                0.387,
+                0.489,
+                0.405
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.405,
+                0.453,
+                0.42
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.34,
+                0.922,
+                0.356
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.356,
+                0.654,
+                0.369
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.796,
+                0.923,
+                0.811
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.811,
+                0.808,
+                0.825
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.541,
+                0.825,
+                0.922,
+                0.841
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.51,
+                0.84,
+                0.543,
+                0.856
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.914,
+                0.922,
+                0.929
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.929,
+                0.675,
+                0.944
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.56,
+                0.559,
+                0.578
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.742,
+                0.547,
+                0.757
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "header",
+            "bbox": [
+                0.077,
+                0.04,
+                0.274,
+                0.052
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.722,
+                0.04,
+                0.923,
+                0.054
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.075,
+                0.07,
+                0.488,
+                0.117
+            ],
+            "angle": 0,
+            "content": "\\[\n\\frac {1}{c} \\frac {\\partial \\delta A _ {\\parallel}}{\\partial t} = - \\delta E _ {\\parallel} - \\mathbf {b} _ {0} \\cdot \\nabla \\delta \\phi = \\mathbf {b} _ {0} \\cdot \\nabla (\\delta \\phi_ {\\text {eff}} - \\delta \\phi) \\equiv \\mathbf {b} _ {0} \\cdot \\nabla \\phi_ {\\text {ind}}. \\tag {14}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.075,
+                0.129,
+                0.487,
+                0.218
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.075,
+                0.218,
+                0.487,
+                0.263
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.146,
+                0.273,
+                0.488,
+                0.311
+            ],
+            "angle": 0,
+            "content": "\\[\n\\sum_ {s \\neq e} (\\delta \\phi - \\delta \\tilde {\\phi} _ {s}) \\frac {n _ {0 s} Z _ {s} ^ {2}}{T _ {0 s}} = \\sum_ {s \\neq e} \\bar {n} _ {s} Z _ {s} - e n _ {e}, \\tag {15}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.076,
+                0.326,
+                0.124,
+                0.339
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.168,
+                0.35,
+                0.396,
+                0.381
+            ],
+            "angle": 0,
+            "content": "\\[\n\\delta \\bar {n} _ {s} = \\int d \\mathbf {Z} \\delta^ {3} (\\mathbf {X} + \\rho - \\mathbf {x}) \\delta f _ {s} (\\mathbf {Z}),\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.076,
+                0.395,
+                0.107,
+                0.409
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.143,
+                0.419,
+                0.42,
+                0.453
+            ],
+            "angle": 0,
+            "content": "\\[\n\\delta \\tilde {\\phi} _ {s} = \\int d \\mathbf {Z} \\delta^ {3} (\\mathbf {X} + \\rho - \\mathbf {x}) \\delta \\bar {\\phi} (\\mathbf {X}) \\frac {f _ {0 s} (\\mathbf {Z})}{n _ {0 s}}.\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.075,
+                0.465,
+                0.489,
+                0.51
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.219,
+                0.518,
+                0.486,
+                0.557
+            ],
+            "angle": 0,
+            "content": "\\[\n\\frac {\\partial \\delta \\psi}{\\partial t} = - c \\frac {\\partial \\phi_ {\\text {ind}}}{\\partial \\alpha}, \\tag {16}\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.224,
+                0.55,
+                0.329,
+                0.582
+            ],
+            "angle": 0,
+            "content": "\\[\n\\frac {\\partial \\delta \\alpha}{\\partial t} = c \\frac {\\partial \\phi_ {\\mathrm{ind}}}{\\partial \\psi}.\n\\]"
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.076,
+                0.613,
+                0.281,
+                0.627
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.075,
+                0.635,
+                0.488,
+                0.665
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.078,
+                0.688,
+                0.489,
+                0.898
+            ],
+            "angle": 0,
+            "content": "| a/ρ_s | (L_n/c_s)ω | (L_n/c_s)γ |\n|-------|------------|------------|\n| 30    | -0.28      | 0.10       |\n| 60    | -0.26      | 0.16       |\n| 130   | -0.22      | 0.16       |\n| 240   | -0.22      | 0.16       |",
+            "sub_type": "line"
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.075,
+                0.907,
+                0.489,
+                0.943
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.513,
+                0.07,
+                0.922,
+                0.281
+            ],
+            "angle": 0,
+            "content": "| β_e (%) | (L / c_s)ω |\n| ------- | ---------- |\n| 0.0     | -0.3       |\n| 0.5     | -0.4       |\n| 1.0     | -0.4       |\n| 1.5     | -1.1       |\n| 2.0     | -0.7       |",
+            "sub_type": "line"
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.509,
+                0.29,
+                0.923,
+                0.317
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.509,
+                0.337,
+                0.923,
+                0.515
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": true
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.509,
+                0.516,
+                0.923,
+                0.665
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.512,
+                0.694,
+                0.922,
+                0.91
+            ],
+            "angle": 0,
+            "content": "| β_e (%) | (L_n/c_s)γ |\n| ------- | ---------- |\n| 0.0     | 0.16       |\n| 0.2     | 0.15       |\n| 0.4     | 0.14       |\n| 0.6     | 0.12       |\n| 0.8     | 0.10       |\n| 1.0     | 0.08       |\n| 1.2     | 0.08       |\n| 1.4     | 0.08       |\n| 1.6     | 0.08       |\n| 1.8     | 0.22       |\n| 2.0     | 0.36       |",
+            "sub_type": "line"
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.509,
+                0.919,
+                0.922,
+                0.945
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "aside_text",
+            "bbox": [
+                0.971,
+                0.455,
+                0.986,
+                0.548
+            ],
+            "angle": 90,
+            "content": "30 May 2026 05:01:41"
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.078,
+                0.189,
+                0.102,
+                0.204
+            ],
+            "latex": "\\delta h _ { e }",
+            "score": 0.8669
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.297,
+                0.16,
+                0.325,
+                0.175
+            ],
+            "latex": "\\delta A _ { \\parallel }",
+            "score": 0.8801
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.329,
+                0.189,
+                0.357,
+                0.204
+            ],
+            "latex": "\\delta A _ { \\parallel }",
+            "score": 0.8757
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.349,
+                0.219,
+                0.371,
+                0.232
+            ],
+            "latex": "\\delta \\phi",
+            "score": 0.6302
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.397,
+                0.465,
+                0.422,
+                0.48
+            ],
+            "latex": "\\delta \\psi",
+            "score": 0.6909
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.094,
+                0.92,
+                0.161,
+                0.932
+            ],
+            "latex": "k _ { \\theta } \\rho _ { s } = 0 . 2 2",
+            "score": 0.8545
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.55,
+                0.304,
+                0.565,
+                0.316
+            ],
+            "latex": "\\beta _ { e }",
+            "score": 0.6933
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.672,
+                0.291,
+                0.738,
+                0.304
+            ],
+            "latex": "k _ { \\theta } \\rho _ { s } = 0 . 2 2",
+            "score": 0.8979
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.512,
+                0.353,
+                0.785,
+                0.368
+            ],
+            "latex": "= R _ { 0 } / L _ { T e } = 6 . 9 , R _ { 0 } / L _ { n i } = R _ { 0 } / L _ { n e } = 2 . 2 ,",
+            "score": 0.9485
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.872,
+                0.339,
+                0.919,
+                0.353
+            ],
+            "latex": "R _ { 0 } / L _ { T i }",
+            "score": 0.9291
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.666,
+                0.369,
+                0.753,
+                0.383
+            ],
+            "latex": "a / R _ { 0 } = 0 . 3 6",
+            "score": 0.9011
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.827,
+                0.354,
+                0.88,
+                0.367
+            ],
+            "latex": "T _ { e } = T _ { i }",
+            "score": 0.917
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.805,
+                0.369,
+                0.825,
+                0.383
+            ],
+            "latex": "R _ { 0 }",
+            "score": 0.8843
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.512,
+                0.413,
+                0.572,
+                0.426
+            ],
+            "latex": "\\hat { s } = 0 . 7 8",
+            "score": 0.7957
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.716,
+                0.399,
+                0.778,
+                0.412
+            ],
+            "latex": "r / a = 0 . 5",
+            "score": 0.6887
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.836,
+                0.399,
+                0.888,
+                0.412
+            ],
+            "latex": "q = 1 . 4",
+            "score": 0.699
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.745,
+                0.442,
+                0.887,
+                0.457
+            ],
+            "latex": "m _ { e } = 5 . 4 5 \\times 1 0 ^ { - 4 } m _ { p }",
+            "score": 0.9419
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.512,
+                0.472,
+                0.559,
+                0.485
+            ],
+            "latex": "n = 1 0",
+            "score": 0.6331
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.512,
+                0.487,
+                0.592,
+                0.502
+            ],
+            "latex": "k _ { \\theta } \\rho _ { i } = 0 . 2 2",
+            "score": 0.9315
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.71,
+                0.488,
+                0.75,
+                0.501
+            ],
+            "latex": "s - \\alpha",
+            "score": 0.6428
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.651,
+                0.605,
+                0.765,
+                0.62
+            ],
+            "latex": "\\Delta t = 0 . 0 0 5 R _ { 0 } / c _ { s }",
+            "score": 0.9361
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.776,
+                0.576,
+                0.855,
+                0.59
+            ],
+            "latex": "a / \\rho _ { i } = 1 2 5",
+            "score": 0.9311
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.789,
+                0.62,
+                0.89,
+                0.635
+            ],
+            "latex": "\\Delta r \\approx r \\Delta \\theta \\approx \\rho _ { i }",
+            "score": 0.9305
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.55,
+                0.931,
+                0.566,
+                0.944
+            ],
+            "latex": "\\beta _ { e }",
+            "score": 0.751
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.679,
+                0.92,
+                0.745,
+                0.932
+            ],
+            "latex": "k _ { \\theta } \\rho _ { s } = 0 . 2 2",
+            "score": 0.8154
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.04,
+                0.139,
+                0.053
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.159,
+                0.04,
+                0.271,
+                0.053
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.076,
+                0.324,
+                0.125,
+                0.341
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.075,
+                0.395,
+                0.107,
+                0.409
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.543,
+                0.516,
+                0.922,
+                0.531
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.531,
+                0.923,
+                0.547
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.546,
+                0.922,
+                0.561
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.56,
+                0.923,
+                0.577
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.576,
+                0.775,
+                0.591
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.855,
+                0.576,
+                0.923,
+                0.591
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.513,
+                0.591,
+                0.922,
+                0.605
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.604,
+                0.65,
+                0.62
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.766,
+                0.604,
+                0.923,
+                0.62
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.62,
+                0.788,
+                0.636
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.891,
+                0.62,
+                0.923,
+                0.636
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.635,
+                0.923,
+                0.65
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.65,
+                0.826,
+                0.665
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.13,
+                0.488,
+                0.145
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.145,
+                0.488,
+                0.16
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.159,
+                0.297,
+                0.176
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.326,
+                0.159,
+                0.487,
+                0.176
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.174,
+                0.488,
+                0.189
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.103,
+                0.189,
+                0.328,
+                0.204
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.357,
+                0.189,
+                0.487,
+                0.204
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.203,
+                0.242,
+                0.218
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.722,
+                0.039,
+                0.922,
+                0.055
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.614,
+                0.279,
+                0.628
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.107,
+                0.218,
+                0.348,
+                0.234
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.371,
+                0.218,
+                0.487,
+                0.234
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.075,
+                0.232,
+                0.487,
+                0.248
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.249,
+                0.189,
+                0.263
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.107,
+                0.465,
+                0.396,
+                0.48
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.422,
+                0.465,
+                0.488,
+                0.48
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.48,
+                0.488,
+                0.496
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.495,
+                0.322,
+                0.509
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.106,
+                0.635,
+                0.488,
+                0.651
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.649,
+                0.488,
+                0.665
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.908,
+                0.487,
+                0.92
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.919,
+                0.093,
+                0.933
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.162,
+                0.919,
+                0.488,
+                0.933
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.931,
+                0.108,
+                0.944
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.29,
+                0.672,
+                0.304
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.739,
+                0.29,
+                0.922,
+                0.304
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.301,
+                0.55,
+                0.317
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.566,
+                0.301,
+                0.572,
+                0.317
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.918,
+                0.678,
+                0.933
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.746,
+                0.918,
+                0.922,
+                0.933
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.929,
+                0.55,
+                0.945
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.566,
+                0.929,
+                0.571,
+                0.945
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.599,
+                0.336,
+                0.871,
+                0.355
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.919,
+                0.336,
+                0.922,
+                0.355
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.786,
+                0.353,
+                0.826,
+                0.368
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.881,
+                0.353,
+                0.922,
+                0.368
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.368,
+                0.665,
+                0.383
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.754,
+                0.368,
+                0.805,
+                0.383
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.826,
+                0.368,
+                0.921,
+                0.383
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.513,
+                0.384,
+                0.922,
+                0.397
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.513,
+                0.399,
+                0.716,
+                0.412
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.778,
+                0.399,
+                0.836,
+                0.412
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.889,
+                0.399,
+                0.922,
+                0.412
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.573,
+                0.412,
+                0.922,
+                0.427
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.428,
+                0.922,
+                0.442
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.442,
+                0.745,
+                0.457
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.887,
+                0.442,
+                0.923,
+                0.457
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.458,
+                0.922,
+                0.472
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.559,
+                0.472,
+                0.924,
+                0.487
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.593,
+                0.487,
+                0.709,
+                0.501
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.751,
+                0.487,
+                0.922,
+                0.501
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.502,
+                0.861,
+                0.516
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.508,
+                0.335,
+                0.61,
+                0.357
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "header",
+            "bbox": [
+                0.078,
+                0.04,
+                0.136,
+                0.052
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.16,
+                0.04,
+                0.27,
+                0.052
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.722,
+                0.04,
+                0.92,
+                0.053
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.145,
+                0.069,
+                0.49,
+                0.317
+            ],
+            "angle": 0,
+            "content": "| x    | y     | δφ    |\n|------|-------|-------|\n| 0.7  | -0.3  |       |\n| 0.8  | -0.2  |       |\n| 0.9  | -0.1  |       |\n| 1.0  | 0.0   |       |\n| 1.1  | 0.1   |       |\n| 1.2  | 0.2   |       |\n| 1.3  | 0.3   |       |",
+            "sub_type": "heatmap"
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.513,
+                0.07,
+                0.857,
+                0.317
+            ],
+            "angle": 0,
+            "content": "| x    | y      | δA∥     |\n|------|--------|---------|\n| 0.7  | 0.3    | Low     |\n| 0.8  | 0.2    | Medium  |\n| 0.9  | 0.1    | High    |\n| 1.0  | 0.0    | Very High |\n| 1.1  | -0.1   | Low     |\n| 1.2  | -0.2   | Medium  |\n| 1.3  | -0.3   | High    |",
+            "sub_type": "heatmap"
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.111,
+                0.326,
+                0.885,
+                0.34
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.143,
+                0.363,
+                0.493,
+                0.617
+            ],
+            "angle": 0,
+            "content": "| δφ    | Value  |\n|-------|--------|\n| 0.7   | -0.3   |\n| 0.8   | -0.2   |\n| 0.9   | -0.1   |\n| 1.0   | 0.0    |\n| 1.1   | 0.1    |\n| 1.2   | 0.2    |\n| 1.3   | 0.3    |",
+            "sub_type": "heatmap"
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.508,
+                0.363,
+                0.857,
+                0.617
+            ],
+            "angle": 0,
+            "content": "| x    | y      | δA∥     |\n|------|--------|---------|\n| 0.7  | -0.3   | Low     |\n| 0.8  | -0.2   | Medium  |\n| 0.9  | -0.1   | High    |\n| 1.0  | 0.0    | Low     |\n| 1.1  | 0.1    | Medium  |\n| 1.2  | 0.2    | High    |\n| 1.3  | 0.3    | Low     |",
+            "sub_type": "heatmap"
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.104,
+                0.626,
+                0.892,
+                0.641
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.145,
+                0.667,
+                0.495,
+                0.921
+            ],
+            "angle": 0,
+            "content": "| Angle | Value |\n|-------|-------|\n| 0.7   | -0.3  |\n| 0.8   | -0.2  |\n| 0.9   | -0.1  |\n| 1.0   | 0.0   |\n| 1.1   | 0.1   |\n| 1.2   | 0.2   |\n| 1.3   | 0.3   |",
+            "sub_type": "radar"
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.509,
+                0.668,
+                0.856,
+                0.921
+            ],
+            "angle": 0,
+            "content": "| x    | y     | Color |\n|------|-------|-------|\n| 0.7  | 0.3   | Red   |\n| 0.8  | 0.2   | Blue  |\n| 0.9  | 0.1   | Green |\n| 1.0  | 0.0   | White |\n| 1.1  | -0.1  | Red   |\n| 1.2  | -0.2  | Blue  |\n| 1.3  | -0.3  | Green |",
+            "sub_type": "scatter"
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.146,
+                0.93,
+                0.848,
+                0.944
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "aside_text",
+            "bbox": [
+                0.971,
+                0.455,
+                0.986,
+                0.547
+            ],
+            "angle": 90,
+            "content": "30 May 2026 05:01:41"
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.822,
+                0.327,
+                0.883,
+                0.339
+            ],
+            "latex": "\\beta _ { e } = 0 . 5 \\% .",
+            "score": 0.867
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.571,
+                0.327,
+                0.593,
+                0.34
+            ],
+            "latex": "\\delta A _ { | | }",
+            "score": 0.595
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.563,
+                0.627,
+                0.586,
+                0.64
+            ],
+            "latex": "\\delta A _ { | | }",
+            "score": 0.6267
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.829,
+                0.627,
+                0.89,
+                0.64
+            ],
+            "latex": "\\beta _ { e } = 1 . 3 \\% .",
+            "score": 0.8001
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.42,
+                0.93,
+                0.439,
+                0.943
+            ],
+            "latex": "\\delta \\phi",
+            "score": 0.5485
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.607,
+                0.931,
+                0.63,
+                0.944
+            ],
+            "latex": "\\delta A _ { | | }",
+            "score": 0.6875
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.778,
+                0.931,
+                0.845,
+                0.944
+            ],
+            "latex": "\\beta _ { e } = 1 . 7 5 \\%",
+            "score": 0.878
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.04,
+                0.139,
+                0.053
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.722,
+                0.039,
+                0.922,
+                0.055
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.161,
+                0.041,
+                0.271,
+                0.052
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.113,
+                0.325,
+                0.57,
+                0.34
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.594,
+                0.325,
+                0.821,
+                0.34
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.883,
+                0.325,
+                0.887,
+                0.34
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.105,
+                0.624,
+                0.563,
+                0.641
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.586,
+                0.624,
+                0.828,
+                0.641
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.89,
+                0.624,
+                0.893,
+                0.641
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.928,
+                0.419,
+                0.945
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.44,
+                0.928,
+                0.607,
+                0.945
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.63,
+                0.928,
+                0.778,
+                0.945
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.846,
+                0.928,
+                0.851,
+                0.945
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "header",
+            "bbox": [
+                0.077,
+                0.04,
+                0.271,
+                0.052
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.722,
+                0.04,
+                0.92,
+                0.053
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.074,
+                0.07,
+                0.487,
+                0.396
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.076,
+                0.41,
+                0.188,
+                0.423
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.074,
+                0.432,
+                0.487,
+                0.594
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.076,
+                0.616,
+                0.251,
+                0.629
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.075,
+                0.643,
+                0.487,
+                0.674
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.51,
+                0.07,
+                0.921,
+                0.098
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": true
+        },
+        {
+            "type": "list",
+            "bbox": [
+                0.512,
+                0.118,
+                0.922,
+                0.674
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.516,
+                0.12,
+                0.921,
+                0.143
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.517,
+                0.144,
+                0.817,
+                0.155
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.517,
+                0.156,
+                0.92,
+                0.178
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.517,
+                0.179,
+                0.919,
+                0.202
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.517,
+                0.203,
+                0.921,
+                0.226
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.517,
+                0.227,
+                0.871,
+                0.238
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.517,
+                0.238,
+                0.871,
+                0.249
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.517,
+                0.25,
+                0.921,
+                0.272
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.517,
+                0.273,
+                0.921,
+                0.295
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.516,
+                0.296,
+                0.791,
+                0.308
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.516,
+                0.308,
+                0.921,
+                0.331
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.516,
+                0.332,
+                0.918,
+                0.343
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.516,
+                0.344,
+                0.845,
+                0.355
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.516,
+                0.356,
+                0.921,
+                0.378
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.516,
+                0.379,
+                0.921,
+                0.402
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.516,
+                0.403,
+                0.864,
+                0.414
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.516,
+                0.415,
+                0.89,
+                0.425
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.516,
+                0.426,
+                0.921,
+                0.448
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.516,
+                0.449,
+                0.921,
+                0.472
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.515,
+                0.473,
+                0.806,
+                0.484
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.515,
+                0.485,
+                0.903,
+                0.496
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.515,
+                0.497,
+                0.921,
+                0.519
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.515,
+                0.52,
+                0.822,
+                0.531
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.515,
+                0.532,
+                0.857,
+                0.542
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.515,
+                0.543,
+                0.863,
+                0.554
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.515,
+                0.555,
+                0.921,
+                0.577
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.515,
+                0.579,
+                0.763,
+                0.59
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.515,
+                0.591,
+                0.919,
+                0.601
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.515,
+                0.602,
+                0.921,
+                0.624
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.515,
+                0.625,
+                0.827,
+                0.636
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.515,
+                0.637,
+                0.911,
+                0.648
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.515,
+                0.649,
+                0.756,
+                0.66
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.515,
+                0.661,
+                0.797,
+                0.672
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "aside_text",
+            "bbox": [
+                0.971,
+                0.455,
+                0.986,
+                0.547
+            ],
+            "angle": 90,
+            "content": "30 May 2026 05:01:41"
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.134,
+                0.115,
+                0.152,
+                0.129
+            ],
+            "latex": "\\beta _ { e }",
+            "score": 0.8612
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.129,
+                0.13,
+                0.177,
+                0.144
+            ],
+            "latex": "\\beta _ { e } = 0",
+            "score": 0.9165
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.13,
+                0.174,
+                0.148,
+                0.189
+            ],
+            "latex": "\\beta _ { e }",
+            "score": 0.882
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.209,
+                0.263,
+                0.288,
+                0.277
+            ],
+            "latex": "\\beta _ { e } \\sim 1 . 1 5 \\%",
+            "score": 0.839
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.286,
+                0.276,
+                0.345,
+                0.291
+            ],
+            "latex": "\\mathrm { C T E M } ^ { 3 0 }",
+            "score": 0.5276
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.284,
+                0.307,
+                0.357,
+                0.322
+            ],
+            "latex": "\\beta _ { e } = 1 . 3 \\%",
+            "score": 0.9108
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.1,
+                0.322,
+                0.173,
+                0.337
+            ],
+            "latex": "\\beta _ { e } \\sim 1 . 5 \\%",
+            "score": 0.9001
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.249,
+                0.367,
+                0.268,
+                0.381
+            ],
+            "latex": "\\beta _ { e }",
+            "score": 0.8587
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.195,
+                0.381,
+                0.275,
+                0.396
+            ],
+            "latex": "\\beta _ { e } = 1 . 7 5 \\%",
+            "score": 0.8869
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.078,
+                0.477,
+                0.096,
+                0.492
+            ],
+            "latex": "\\beta _ { e }",
+            "score": 0.8565
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.468,
+                0.174,
+                0.485,
+                0.189
+            ],
+            "latex": "\\beta -",
+            "score": 0.7539
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.468,
+                0.204,
+                0.485,
+                0.218
+            ],
+            "latex": "\\beta _ { e }",
+            "score": 0.8221
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.467,
+                0.522,
+                0.485,
+                0.536
+            ],
+            "latex": "\\beta _ { e }",
+            "score": 0.829
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.41,
+                0.187,
+                0.424
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.04,
+                0.139,
+                0.053
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.159,
+                0.04,
+                0.271,
+                0.053
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.722,
+                0.039,
+                0.922,
+                0.055
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.079,
+                0.617,
+                0.251,
+                0.631
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.107,
+                0.643,
+                0.487,
+                0.659
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.658,
+                0.488,
+                0.675
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.069,
+                0.922,
+                0.085
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.084,
+                0.867,
+                0.1
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.517,
+                0.118,
+                0.923,
+                0.135
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.523,
+                0.132,
+                0.614,
+                0.144
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.517,
+                0.154,
+                0.922,
+                0.169
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.523,
+                0.168,
+                0.608,
+                0.179
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.517,
+                0.177,
+                0.921,
+                0.193
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.522,
+                0.191,
+                0.566,
+                0.204
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.515,
+                0.2,
+                0.923,
+                0.216
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.522,
+                0.214,
+                0.566,
+                0.228
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.515,
+                0.247,
+                0.922,
+                0.264
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.521,
+                0.26,
+                0.567,
+                0.275
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.515,
+                0.271,
+                0.922,
+                0.287
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.522,
+                0.285,
+                0.566,
+                0.296
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.304,
+                0.924,
+                0.324
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.522,
+                0.319,
+                0.621,
+                0.332
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.352,
+                0.924,
+                0.37
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.521,
+                0.366,
+                0.567,
+                0.38
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.375,
+                0.924,
+                0.393
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.523,
+                0.39,
+                0.79,
+                0.403
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.422,
+                0.924,
+                0.44
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.521,
+                0.436,
+                0.566,
+                0.451
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.445,
+                0.924,
+                0.466
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.521,
+                0.46,
+                0.629,
+                0.474
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.493,
+                0.924,
+                0.51
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.522,
+                0.507,
+                0.919,
+                0.52
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.51,
+                0.55,
+                0.924,
+                0.571
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.521,
+                0.565,
+                0.61,
+                0.579
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.509,
+                0.597,
+                0.924,
+                0.618
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.521,
+                0.612,
+                0.567,
+                0.627
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.107,
+                0.432,
+                0.487,
+                0.447
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.076,
+                0.447,
+                0.487,
+                0.461
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.461,
+                0.488,
+                0.478
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.097,
+                0.477,
+                0.488,
+                0.492
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.491,
+                0.488,
+                0.506
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.079,
+                0.507,
+                0.487,
+                0.521
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.52,
+                0.467,
+                0.537
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.486,
+                0.52,
+                0.488,
+                0.537
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.076,
+                0.536,
+                0.488,
+                0.551
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.55,
+                0.487,
+                0.566
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.566,
+                0.488,
+                0.581
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.581,
+                0.422,
+                0.594
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.107,
+                0.069,
+                0.487,
+                0.084
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.084,
+                0.488,
+                0.1
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.099,
+                0.488,
+                0.115
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.115,
+                0.133,
+                0.13
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.153,
+                0.115,
+                0.488,
+                0.13
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.129,
+                0.129,
+                0.144
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.178,
+                0.129,
+                0.488,
+                0.144
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.144,
+                0.488,
+                0.16
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.076,
+                0.159,
+                0.488,
+                0.174
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.174,
+                0.129,
+                0.189
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.174,
+                0.467,
+                0.189
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.486,
+                0.174,
+                0.488,
+                0.189
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.075,
+                0.186,
+                0.489,
+                0.205
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.076,
+                0.203,
+                0.467,
+                0.219
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.485,
+                0.203,
+                0.487,
+                0.219
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.076,
+                0.218,
+                0.489,
+                0.233
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.076,
+                0.233,
+                0.488,
+                0.248
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.154,
+                0.245,
+                0.489,
+                0.264
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.263,
+                0.208,
+                0.277
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.289,
+                0.263,
+                0.488,
+                0.277
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.075,
+                0.273,
+                0.285,
+                0.294
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.345,
+                0.273,
+                0.49,
+                0.294
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.076,
+                0.292,
+                0.486,
+                0.308
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.306,
+                0.284,
+                0.322
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.358,
+                0.306,
+                0.486,
+                0.322
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.321,
+                0.1,
+                0.336
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.174,
+                0.321,
+                0.487,
+                0.336
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.337,
+                0.486,
+                0.351
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.077,
+                0.352,
+                0.487,
+                0.366
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.078,
+                0.367,
+                0.249,
+                0.38
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.268,
+                0.367,
+                0.486,
+                0.38
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.076,
+                0.38,
+                0.195,
+                0.396
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.276,
+                0.38,
+                0.404,
+                0.396
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.075,
+                0.244,
+                0.164,
+                0.263
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.517,
+                0.142,
+                0.818,
+                0.157
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.469,
+                0.809,
+                0.488
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.516,
+                0.824,
+                0.534
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.622,
+                0.829,
+                0.64
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.517,
+                0.224,
+                0.871,
+                0.239
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.517,
+                0.236,
+                0.873,
+                0.252
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.34,
+                0.847,
+                0.358
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.399,
+                0.867,
+                0.416
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.528,
+                0.86,
+                0.545
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.54,
+                0.866,
+                0.557
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.294,
+                0.794,
+                0.312
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.575,
+                0.765,
+                0.592
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.657,
+                0.8,
+                0.676
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.513,
+                0.329,
+                0.92,
+                0.345
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.587,
+                0.921,
+                0.604
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.512,
+                0.411,
+                0.892,
+                0.428
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.481,
+                0.904,
+                0.499
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.633,
+                0.914,
+                0.652
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.511,
+                0.645,
+                0.759,
+                0.663
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ]
+]

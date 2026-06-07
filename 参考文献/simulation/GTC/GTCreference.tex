@@ -1,0 +1,332 @@
+%=====================================================================
+% GTC (Gyrokinetic Toroidal Code) References Summary
+% Compiled: 2026-05-30 | Compile with: xelatex GTCreference.tex
+%=====================================================================
+
+\documentclass[11pt,a4paper]{ctexart}
+
+% ---- Math ----
+\usepackage{amsmath, amsfonts, amssymb, bm}
+
+% ---- Page Layout ----
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{setspace}
+\onehalfspacing
+
+% ---- Hyperlinks ----
+\usepackage[colorlinks=true, linkcolor=blue, citecolor=blue, urlcolor=blue]{hyperref}
+
+% ---- Custom commands ----
+\newcommand{\journal}[1]{\textit{#1}}
+\newcommand{\fieldname}[1]{\textbf{#1}}
+
+\begin{document}
+
+% ================================================================
+\title{\LARGE\bfseries GTC (Gyrokinetic Toroidal Code)\\ 参考文献体系综述}
+\author{}
+\date{\today}
+\maketitle
+\thispagestyle{empty}
+
+% ================================================================
+\section{GTC 发展历程的逻辑串联}
+
+GTC（Gyrokinetic Toroidal Code）是全球回旋动理学环形代码，由加州大学尔湾分校（UC Irvine）林志宏（Zhihong Lin）课题组主导开发。自1998年首次发表以来，GTC已发展为国际上最具影响力的第一性原理（first-principles）等离子体湍流模拟程序之一。其发展脉络可归纳为以下四个阶段。
+
+% ----------------------------------------------------------------
+\subsection{第一阶段：奠基期（1998--2012）}
+
+\textbf{从静电湍流到电磁 Alfv\'{e}n 本征模。}
+
+GTC的出发点是1998年Lin等人在\journal{Science}上发表的原始代码框架，采用Particle-in-Cell (PIC)方法在五维回旋中心相空间中求解回旋动理学Vlasov方程，最初面向离子温度梯度（ITG）驱动的微观湍流研究。
+
+2009年，Holod等人完成了GTC的电磁升级（\journal{Phys. Plasmas} 16, 122307），使代码具备处理电磁扰动（$\delta A_\parallel$）的能力，这是模拟Alfv\'{e}n波物理的前提。
+
+2012年是GTC发展的关键转折点。Deng等人（\journal{Nucl. Fusion} 52, 023005）建立了包含平衡电流的非线性回旋动理学框架，证明了该框架在长波长极限下可回归理想MHD理论，并首次在GTC中验证了平衡电流对RSAE的影响。同年，W.~Zhang等人（\journal{Phys. Plasmas} 19, 022507）完成了首个TAE的全局回旋动理学粒子模拟，H.S.~Zhang等人（\journal{Phys. Rev. Lett.} 109, 025001）发现了BAE的非线性频率振荡现象——这些工作共同开创了GTC在介观尺度Alfv\'{e}n本征模领域的应用。
+
+% ----------------------------------------------------------------
+\subsection{第二阶段：方法完善与验证期（2013--2017）}
+
+\textbf{数值方法与物理模型的系统验证。}
+
+方法学的完善是这一阶段的主线。Holod等人（2013, \journal{Phys. Plasmas} 20, 092502）验证了GTC中电磁流体-动理学混合电子模型，夯实了电磁模拟的可信度。Z.~Wang等人（2013, \journal{Phys. Rev. Lett.} 111, 145003）揭示了TAE的径向局域化机制——峰值定位受快离子压强梯度控制而非$q$-profile，展示了GTC对实验诊断的预测能力。
+
+在电流-压力耦合驱动不稳定性方面，McClenaghan等人（2014, \journal{Phys. Plasmas} 21, 122519）和D.~Liu等人（2014, \journal{Phys. Plasmas} 21, 052502; 2016, \journal{Phys. Plasmas} 23, 022502）完成了对电流驱动不稳定性的三篇系列验证论文，系统证明了GTC模拟电流驱动MHD模式的可靠性。
+
+2015年，Xiao等人（\journal{Phys. Plasmas} 22, 022516）将GTC推广至非圆截面、任意环向几何的DIII-D实验位形。2017年，Cheng等人（\journal{Phys. Plasmas} 24, 092503）展示了GTC模拟中BAE和BAAE的非线性共存，揭示了多模竞争的新物理。
+
+% ----------------------------------------------------------------
+\subsection{第三阶段：实验验证与宏观MHD拓展期（2020--2024）}
+
+\textbf{从介观到宏观尺度的跨越。}
+
+此阶段GTC的研究尺度从介观Alfv\'{e}n本征模拓展至宏观MHD不稳定性。Brochard等人（2020, \journal{Nucl. Fusion} 60, 126019）和Choi等人（2021, \journal{Nucl. Fusion} 61, 126001）分别对DIII-D中的低频MHD模和Alfv\'{e}nic模进行了系统模拟。
+
+2022年是里程碑之年。Brochard等人（\journal{Nucl. Fusion} 62, 036021）完成了GTC、M3D-C1-K、NOVA、XTOR-K等五套代码对$n=1$内部扭曲模的首次跨代码联合验证，揭示了热离子在两类模型中差异化作用的关键物理。同年，P.~Liu等人（\journal{Phys. Rev. Lett.} 128, 185001）发现了RSAE与微观湍流的非线性共存与跨尺度相互作用。
+
+K.~Wang等人（2023, \journal{Plasma Phys. Control. Fusion} 65, 105005）将验证范围扩展至新经典撕裂模（NTM）。2024年，P.~Liu等人（\journal{Nucl. Fusion} 64, 126001）深入分析了DIII-D中微湍流与RSAE的双向跨尺度耦合机制。Brochard等人（2024, \journal{Phys. Rev. Lett.} 132, 075101）发现了fishbone不稳定性通过激发带状流实现非线性饱和的新机制。
+
+% ----------------------------------------------------------------
+\subsection{第四阶段：综合集成期（2025--2026）}
+
+\textbf{完整多尺度动理学MHD框架的建立。}
+
+Brochard等人（2025, \journal{Nucl. Fusion} 65, 016052）发表了对DIII-D~\#178631放电fishbone不稳定性的完整非线性分析，系统阐述了fishbone与带状流的双向非线性相互作用，并首次提出利用fishbone诱导的ITB设计ITER高性能运行方案的构想。
+
+2026年，Wei等人（\journal{Phys. Plasmas} 33, 043901）发表了GTC历史上最全面的多尺度回旋动理学模拟公式化论文，统一了从回旋动理学Vlasov方程到电磁场方程的全套公式体系，代表了GTC二十余年发展的集大成之作。
+
+% ----------------------------------------------------------------
+\subsection{贯穿始终的方法学主线}
+
+\begin{enumerate}
+  \item \textbf{平衡电流的动理学处理：} Deng 2012 $\to$ McClenaghan / D.~Liu 2014--2016 $\to$ K.~Wang 2023
+  \item \textbf{电磁场求解器持续改进：} Holod 2009 $\to$ Holod 2013 $\to$ Xiao 2015 $\to$ Wei 2026
+  \item \textbf{从单一物理到跨尺度耦合：} W.~Zhang 2012 $\to$ Choi 2021 $\to$ Brochard 2022 $\to$ P.~Liu 2022/2024 $\to$ Brochard 2024/2025
+\end{enumerate}
+
+\newpage
+
+% ================================================================
+\section{逐篇文献归纳总结}
+
+以下按发表时间顺序，为GTC发展史上21篇核心文献提供独立的归纳总结。每篇包含标题、核心贡献和关键物理/方法三个条目。
+
+% ----------------------------------------------------------------
+\subsection{1.\ \ Lin et al., \journal{Science} 281, 1835 (1998)}
+
+\fieldname{标题：} Turbulent Fluctuations and Transport in Tokamak Plasmas
+
+\fieldname{核心贡献：} GTC代码的创始论文。首次提出使用PIC方法在五维回旋中心相空间$(\psi,\theta,\zeta,v_\parallel,\mu)$中求解回旋动理学Vlasov方程，采用$\delta f$方法降低数值噪声，使用Boozer磁通坐标和场向网格。该框架奠定了GTC二十余年发展的数学和数值基础。
+
+\fieldname{关键方法：} $\delta f$ PIC方法、Boozer坐标、场向网格、回旋动理学Vlasov方程。
+
+% ----------------------------------------------------------------
+\subsection{2.\ \ Holod et al., \journal{Phys. Plasmas} 16, 122307 (2009)}
+
+\fieldname{标题：} Electromagnetic formulation of global gyrokinetic particle simulation in toroidal geometry
+
+\fieldname{核心贡献：} GTC电磁升级的基础论文。在原始静电框架中引入平行磁矢势$A_\parallel$的演化，使代码具备模拟电磁模（Alfv\'{e}n波、动理学气球模等）的能力。建立了电磁回旋动理学Poisson方程和Amp\`{e}re定律的耦合求解方案。
+
+\fieldname{关键方法：} 电磁$\delta f$格式、$A_\parallel$演化方程、电磁Poisson-Amp\`{e}re耦合。
+
+% ----------------------------------------------------------------
+\subsection{3.\ \ Deng et al., \journal{Nucl. Fusion} 52, 023005 (2012)}
+
+\fieldname{标题：} Gyrokinetic simulation model for kinetic magnetohydrodynamic processes in magnetized plasmas
+
+\fieldname{核心贡献：} 系统建立了GTC中包含平衡电流的非线性回旋动理学模拟框架。在长波长线性极限下，严格证明了该公式可回归理想MHD理论（理想气球模、扭曲模、剪切Alfv\'{e}n波）。通过RSAE模拟验证了平衡电流的实现。这是GTC从纯湍流研究迈向完整动理学MHD模拟平台的理论基石。
+
+\fieldname{关键方程：} 回旋动理学Vlasov方程(1)、推心运动方程(2)--(3)、回旋平均算子(4)、Poisson方程(6)、Amp\`{e}re定律(7)。
+
+% ----------------------------------------------------------------
+\subsection{4.\ \ W.~Zhang et al., \journal{Phys. Plasmas} 19, 022507 (2012)}
+
+\fieldname{标题：} Global gyrokinetic particle simulation of toroidal Alfv\'{e}n eigenmodes excited by antenna and fast ions
+
+\fieldname{核心贡献：} GTC首次对环向Alfv\'{e}n本征模（TAE）进行全局回旋动理学粒子模拟。使用天线激励和快离子驱动两种方式激发TAE，验证了GTC对TAE频率、模结构和阻尼率的模拟能力。这是GTC在介观尺度Alfv\'{e}n本征模领域的开创性工作。
+
+\fieldname{关键物理：} TAE的gap模特性、天线/快离子驱动、连续谱阻尼。
+
+% ----------------------------------------------------------------
+\subsection{5.\ \ H.S.~Zhang et al., \journal{Phys. Rev. Lett.} 109, 025001 (2012)}
+
+\fieldname{标题：} Nonlinear Frequency Oscillation of Alfv\'{e}n Eigenmodes in Fusion Plasmas
+
+\fieldname{核心贡献：} 利用GTC首次发现BAE的非线性频率振荡现象。揭示了BAE频率在非线性饱和阶段出现周期性振荡的物理机制，与波-粒子共振相互作用引起的相空间结构演化密切相关。
+
+\fieldname{关键物理：} BAE非线性频率啁啾（chirping）、波-粒子相空间共振、非线性饱和机制。
+
+% ----------------------------------------------------------------
+\subsection{6.\ \ Holod et al., \journal{Phys. Plasmas} 20, 092502 (2013)}
+
+\fieldname{标题：} Verification of electromagnetic fluid-kinetic hybrid electron model in global gyrokinetic particle simulation
+
+\fieldname{核心贡献：} 系统验证了GTC中电磁流体-动理学混合电子模型。电子响应同时包含绝热部分（流体）和非绝热部分（动理学），该混合模型的正确性直接决定了电磁模增长率和频率的精度。
+
+\fieldname{关键方法：} 流体-动理学混合电子、电磁$\delta f$格式验证。
+
+% ----------------------------------------------------------------
+\subsection{7.\ \ Z.~Wang et al., \journal{Phys. Rev. Lett.} 111, 145003 (2013)}
+
+\fieldname{标题：} Radial Localization of Toroidicity-Induced Alfv\'{e}n Eigenmodes
+
+\fieldname{核心贡献：} 揭示了TAE的径向局域化机制：峰值位置主要由快离子压强梯度而非$q$-profile决定。这一发现与传统认知不同，对实验上TAE的诊断和定位具有重要指导意义。模拟结果与DIII-D实验观测进行了对比验证。
+
+\fieldname{关键物理：} TAE径向模结构、快离子压强梯度对gap定位的影响、DIII-D实验验证。
+
+% ----------------------------------------------------------------
+\subsection{8.\ \ McClenaghan et al., \journal{Phys. Plasmas} 21, 122519 (2014)}
+
+\fieldname{标题：} Verification of gyrokinetic particle simulation of current-driven instability in fusion plasmas. I.\ Resistive instability
+
+\fieldname{核心贡献：} GTC电流驱动不稳定性系列验证论文的第一部分。针对电阻性电流驱动不稳定性，系统比对了GTC模拟结果与解析理论和流体代码结果，验证了GTC对$\Delta'$撕裂模参数的准确计算能力。
+
+\fieldname{关键物理：} 电阻性电流驱动不稳定性、$\Delta'$分析、与MHD理论的对比验证。
+
+% ----------------------------------------------------------------
+\subsection{9.\ \ D.~Liu et al., \journal{Phys. Plasmas} 21, 052502 (2014)}
+
+\fieldname{标题：} Verification of gyrokinetic particle simulation of current-driven instability in fusion plasmas. II.\ Resistive tearing mode
+
+\fieldname{核心贡献：} 系列验证论文的第二部分。聚焦于电阻撕裂模的GTC模拟验证，包括线性增长率、模结构和电阻标度律$\gamma \propto \eta^{3/5}$，证明了GTC能准确捕捉撕裂模的电阻层内动理学效应和边界层匹配。
+
+\fieldname{关键物理：} 电阻撕裂模、电阻标度律、边界层理论。
+
+% ----------------------------------------------------------------
+\subsection{10.\ \ Xiao et al., \journal{Phys. Plasmas} 22, 022516 (2015)}
+
+\fieldname{标题：} Gyrokinetic particle simulation of microturbulence for general magnetic geometry and experimental profiles
+
+\fieldname{核心贡献：} GTC实验验证能力的里程碑式升级，实现四项关键技术突破：
+\begin{enumerate}
+  \item B-spline数值平衡量表示——支持EFIT/VMEC等MHD平衡代码输出直接作为GTC输入；
+  \item 基于Pad\'{e}近似的场向网格泊松求解器——支持小环径比装置如NSTX；
+  \item 改进的四点回旋平均方法——包含$O(\rho_i^2/r^2)$全局修正项；
+  \item 非均匀标记粒子加载策略。
+\end{enumerate}
+使用DIII-D~\#101391放电进行了基准测试，与GYRO代码结果一致。
+
+\fieldname{关键方法：} B-spline插值、Pad\'{e}近似泊松求解器、改进四点回旋平均、非均匀粒子加载。
+
+% ----------------------------------------------------------------
+\subsection{11.\ \ D.~Liu et al., \journal{Phys. Plasmas} 23, 022502 (2016)}
+
+\fieldname{标题：} Verification of gyrokinetic particle simulation of current-driven instability in fusion plasmas. III.\ Collisionless tearing mode
+
+\fieldname{核心贡献：} 系列验证论文的第三部分。针对无碰撞撕裂模（由电子惯性和有限Larmor半径效应驱动），验证了GTC在无碰撞区间的模拟能力，证明了在无碰撞极限下GTC仍能准确恢复电子惯性撕裂模的增长率和色散关系。
+
+\fieldname{关键物理：} 无碰撞撕裂模、电子惯性效应、有限Larmor半径效应。
+
+% ----------------------------------------------------------------
+\subsection{12.\ \ Cheng et al., \journal{Phys. Plasmas} 24, 092503 (2017)}
+
+\fieldname{标题：} Nonlinear co-existence of beta-induced Alfv\'{e}n eigenmodes and beta-induced Alfv\'{e}n-acoustic eigenmodes
+
+\fieldname{核心贡献：} 利用GTC模拟发现了BAE和BAAE的非线性共存现象。两种模共享相似的频率范围但具有不同的物理起源（电磁vs.~声波），非线性耦合产生了丰富的模竞争和能量传递行为。
+
+\fieldname{关键物理：} BAE-BAAE非线性耦合、多模共存、模间能量传递。
+
+% ----------------------------------------------------------------
+\subsection{13.\ \ Brochard et al., \journal{Nucl. Fusion} 60, 126019 (2020)}
+
+\fieldname{标题：} Gyrokinetic simulation of low-frequency MHD modes in tokamak plasmas
+
+\fieldname{核心贡献：} 使用GTC对DIII-D实验中的低频MHD模进行全局回旋动理学模拟。该工作是GTC从介观Alfv\'{e}n本征模向宏观MHD不稳定性跨越的早期探索，为后续2022年跨代码基准验证奠定了基础。
+
+\fieldname{关键物理：} 低频MHD模、DIII-D实验对比、$n=1$全局模。
+
+% ----------------------------------------------------------------
+\subsection{14.\ \ Choi et al., \journal{Nucl. Fusion} 61, 126001 (2021)}
+
+\fieldname{标题：} Gyrokinetic simulation of low-frequency Alfv\'{e}nic modes in DIII-D tokamak
+
+\fieldname{核心贡献：} 对DIII-D实验中的低频Alfv\'{e}nic模（包括RSAE、BAE等）进行系统回旋动理学模拟，分析了多类Alfv\'{e}nic模在实验条件下的线性激发条件、模结构特征和动理学阻尼机制。
+
+\fieldname{关键物理：} DIII-D低频Alfv\'{e}nic模、RSAE/BAE线性激发条件、动理学阻尼。
+
+% ----------------------------------------------------------------
+\subsection{15.\ \ Brochard et al., \journal{Nucl. Fusion} 62, 036021 (2022)}
+
+\fieldname{标题：} Verification and validation of linear gyrokinetic and kinetic-MHD simulations for internal kink instability in tokamak plasmas
+
+\fieldname{核心贡献：} 首次对$n=1$内部扭曲模进行跨代码、跨物理模型的系统性验证。参与代码包括GTC（回旋动理学）、GAM-solver、M3D-C1-K、NOVA、XTOR-K。关键发现：
+\begin{enumerate}
+  \item 抑制动理学效应后所有代码在理想MHD极限下增长率一致；
+  \item 热离子在两类模型中作用不同——在动理学-MHD模拟中降低增长率，在回旋动理学模拟中通过$\nabla T_i$和平行电场提供额外驱动；
+  \item 可压缩磁扰动$\delta B_\parallel$强烈退稳扭曲模。
+\end{enumerate}
+
+\fieldname{关键物理：} 跨代码验证、内部扭曲模、热离子动理学效应差异、$\delta B_\parallel$退稳效应。
+
+% ----------------------------------------------------------------
+\subsection{16.\ \ P.~Liu et al., \journal{Phys. Rev. Lett.} 128, 185001 (2022)}
+
+\fieldname{标题：} Cross-scale interaction between microturbulence and meso-scale reversed shear Alfv\'{e}n eigenmodes
+
+\fieldname{核心贡献：} 利用GTC模拟发现了RSAE和ITG微观湍流的非线性共存与跨尺度相互作用，揭示了跨尺度耦合对湍流输运和Alfv\'{e}n本征模饱和的双向影响机制。展示了GTC在处理跨越空间尺度（$k_\perp\rho_i \ll 1$至$k_\perp\rho_i \sim 1$）的多尺度物理方面的独特优势。
+
+\fieldname{关键物理：} RSAE-微湍流耦合、跨尺度能量传递、湍流输运修正。
+
+% ----------------------------------------------------------------
+\subsection{17.\ \ K.~Wang et al., \journal{Plasma Phys. Control. Fusion} 65, 105005 (2023)}
+
+\fieldname{标题：} Verification of gyrokinetic particle simulations of neoclassical tearing modes in fusion plasmas
+
+\fieldname{核心贡献：} 将GTC电流驱动不稳定性验证系列从经典撕裂模推广至新经典撕裂模（NTM）。NTM由自举电流缺失驱动，是ITER中危害最大的宏观MHD不稳定性之一。验证了GTC对NTM线性增长率和阈值物理的模拟能力。
+
+\fieldname{关键物理：} 新经典撕裂模、自举电流缺失、NTM阈值条件。
+
+% ----------------------------------------------------------------
+\subsection{18.\ \ Brochard et al., \journal{Phys. Rev. Lett.} 132, 075101 (2024)}
+
+\fieldname{标题：} Saturation of fishbone instability through zonal flows driven by energetic particle transport in tokamak plasmas
+
+\fieldname{核心贡献：} 发现fishbone不稳定性通过自生带状流实现非线性饱和的新机制。核心发现：
+\begin{enumerate}
+  \item fishbone通过快离子再分布产生径向电流，驱动$n=0$带状流；
+  \item 带状流通过Doppler频移改变共振条件，限制可共振粒子数量，降低饱和幅度；
+  \item GTC结果与DIII-D~\#178631实验的饱和幅度和中子发射率下降定量一致；
+  \item 波-粒子锁模机制定量解释了fishbone频率下啁啾行为。
+\end{enumerate}
+颠覆了传统的``快离子分布展平导致饱和''认知，建立了``fishbone $\to$ 快离子输运 $\to$ 带状流 $\to$ 饱和''的新范式。
+
+\fieldname{关键物理：} fishbone-带状流非线性耦合、快离子径向再分布驱动带状流、波-粒子锁模啁啾、ITB形成。
+
+% ----------------------------------------------------------------
+\subsection{19.\ \ P.~Liu et al., \journal{Nucl. Fusion} 64, 126001 (2024)}
+
+\fieldname{标题：} Cross-scale interaction between microturbulence and meso-scale reversed shear Alfv\'{e}n eigenmodes in DIII-D plasmas
+
+\fieldname{核心贡献：} 对DIII-D中微观湍流（ITG/TEM尺度）与介观RSAE的跨尺度相互作用进行了系统深入的研究。详细分析了双向耦合机制：湍流通过非线性散射和频率展宽影响RSAE的激发和阻尼，RSAE通过调制输运和带状流影响湍流饱和水平。代表GTC多尺度模拟能力的顶峰展示。
+
+\fieldname{关键物理：} 湍流-RSAE双向耦合、非线性散射、频率展宽、输运调制。
+
+% ----------------------------------------------------------------
+\subsection{20.\ \ Brochard et al., \journal{Nucl. Fusion} 65, 016052 (2025)}
+
+\fieldname{标题：} Saturation of fishbone instability through zonal flows driven by energetic particle transport in tokamak plasmas
+
+\fieldname{核心贡献：} Brochard 2024 PRL的长文版本，对DIII-D~\#178631放电中fishbone的完整非线性分析。提供更丰富的物理细节：EFIT+TRANSP+NUBEAM联合重建平衡、三组各向异性慢化分布拟合、与M3D-C1和XTOR-K的非线性对比、相空间带状结构（PSZS）分析、以及ITER PFPO-2 baseline scenario的预测性模拟。首次提出利用fishbone诱导的ITB设计ITER高性能运行方案的构想。
+
+\fieldname{关键方法：} 慢化分布拟合（Eq.~1）、$\delta f$权重方程完整形式、跨代码非线性对比。
+
+% ----------------------------------------------------------------
+\subsection{21.\ \ Wei et al., \journal{Phys. Plasmas} 33, 043901 (2026)}
+
+\fieldname{标题：} Formulation and verification of multiscale gyrokinetic simulation of kinetic-MHD processes in toroidal plasmas
+
+\fieldname{核心贡献：} GTC历史上最全面的多尺度回旋动理学模拟公式化论文。系统呈现了完整的非线性电磁回旋动理学方程组：Vlasov方程（含完整$\delta B_\parallel$和$\mathbf{v}_{b\parallel}$项）、权重演化方程（含非线性ponderomotive贡献）、Poisson方程（含$\delta B_\parallel$耦合）、Amp\`{e}re定律及$\delta B_\parallel$方程。覆盖热离子、热电子、快离子的全动理学响应，验证范围涵盖压力驱动和电流驱动不稳定性。代表GTC二十余年发展的集大成之作。
+
+\fieldname{关键方程：} 非线性Vlasov（Eq.~1）、推心运动（Eqs.~2--4）、权重方程（Eq.~6）、Poisson（Eq.~7）、$\delta B_\parallel$（Eq.~8）。
+
+\newpage
+
+% ================================================================
+\section{参考文献总表}
+
+\begin{enumerate}
+  \item Z.~Lin, T.S.~Hahm, W.W.~Lee, W.M.~Tang, R.B.~White, \journal{Science} 281, 1835 (1998).
+  \item I.~Holod, W.L.~Zhang, Y.~Xiao, et al., \journal{Phys. Plasmas} 16, 122307 (2009).
+  \item W.~Deng, Z.~Lin, I.~Holod, \journal{Nucl. Fusion} 52, 023005 (2012).
+  \item W.~Zhang, Z.~Lin, I.~Holod, et al., \journal{Phys. Plasmas} 19, 022507 (2012).
+  \item H.S.~Zhang, Z.~Lin, I.~Holod, \journal{Phys. Rev. Lett.} 109, 025001 (2012).
+  \item I.~Holod, Z.~Lin, Y.~Xiao, \journal{Phys. Plasmas} 20, 092502 (2013).
+  \item Z.~Wang, Z.~Lin, I.~Holod, et al., \journal{Phys. Rev. Lett.} 111, 145003 (2013).
+  \item J.~McClenaghan, Z.~Lin, I.~Holod, et al., \journal{Phys. Plasmas} 21, 122519 (2014).
+  \item D.~Liu, W.~Zhang, J.~McClenaghan, et al., \journal{Phys. Plasmas} 21, 052502 (2014).
+  \item Y.~Xiao, I.~Holod, Z.~Wang, Z.~Lin, T.~Zhang, \journal{Phys. Plasmas} 22, 022516 (2015).
+  \item D.~Liu, W.~Zhang, J.~McClenaghan, et al., \journal{Phys. Plasmas} 23, 022502 (2016).
+  \item J.~Cheng, W.~Zhang, Z.~Lin, et al., \journal{Phys. Plasmas} 24, 092503 (2017).
+  \item G.~Brochard, J.~Bao, Z.~Lin, et al., \journal{Nucl. Fusion} 60, 126019 (2020).
+  \item G.J.~Choi, G.~Brochard, Z.~Lin, et al., \journal{Nucl. Fusion} 61, 126001 (2021).
+  \item G.~Brochard, C.~Liu, X.~Wei, et al., \journal{Nucl. Fusion} 62, 036021 (2022).
+  \item P.~Liu, X.~Wei, Z.~Lin, et al., \journal{Phys. Rev. Lett.} 128, 185001 (2022).
+  \item K.~Wang, G.~Brochard, X.~Wei, et al., \journal{Plasma Phys. Control. Fusion} 65, 105005 (2023).
+  \item G.~Brochard, C.~Liu, X.~Wei, et al., \journal{Phys. Rev. Lett.} 132, 075101 (2024).
+  \item P.~Liu, X.~Wei, G.~Brochard, et al., \journal{Nucl. Fusion} 64, 126001 (2024).
+  \item G.~Brochard, C.~Liu, X.~Wei, et al., \journal{Nucl. Fusion} 65, 016052 (2025).
+  \item X.~Wei, P.~Liu, G.~Choi, G.~Brochard, J.~Bao, J.H.~Nicolau, et al., \journal{Phys. Plasmas} 33, 043901 (2026).
+\end{enumerate}
+
+\end{document}

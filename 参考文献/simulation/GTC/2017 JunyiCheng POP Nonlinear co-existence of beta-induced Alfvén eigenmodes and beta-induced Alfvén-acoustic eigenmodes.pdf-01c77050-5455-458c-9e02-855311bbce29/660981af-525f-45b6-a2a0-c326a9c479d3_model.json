@@ -1,0 +1,2492 @@
+[
+    [
+        {
+            "type": "aside_text",
+            "bbox": [
+                0.07,
+                0.056,
+                0.123,
+                0.37
+            ],
+            "angle": 270,
+            "content": "Physics of Plasmas"
+        },
+        {
+            "type": "aside_text",
+            "bbox": [
+                0.021,
+                0.872,
+                0.064,
+                0.903
+            ],
+            "angle": 0,
+            "content": "[Non-Text]"
+        },
+        {
+            "type": "aside_text",
+            "bbox": [
+                0.069,
+                0.873,
+                0.18,
+                0.904
+            ],
+            "angle": 0,
+            "content": "AIP Publishing"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.198,
+                0.087,
+                0.524,
+                0.1
+            ],
+            "angle": 0,
+            "content": "RESEARCH ARTICLE | SEPTEMBER 28 2017",
+            "merge_prev": false
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.199,
+                0.103,
+                0.864,
+                0.144
+            ],
+            "angle": 0,
+            "content": "Nonlinear co-existence of beta-induced Alfvén eigenmodes and beta-induced Alfvén-acoustic eigenmodes √"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.2,
+                0.148,
+                0.707,
+                0.162
+            ],
+            "angle": 0,
+            "content": "Junyi Cheng \\( ^{ID} \\) ; Wenlu Zhang \\( ^{ID} \\) ; Zhihong Lin \\( ^{ID} \\) ; Ding Li; Chao Dong; Jintao Cao",
+            "merge_prev": false
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.208,
+                0.169,
+                0.231,
+                0.185
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.236,
+                0.171,
+                0.344,
+                0.183
+            ],
+            "angle": 0,
+            "content": "Check for updates",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.2,
+                0.191,
+                0.381,
+                0.203
+            ],
+            "angle": 0,
+            "content": "Phys. Plasmas 24, 092516 (2017)",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.2,
+                0.204,
+                0.38,
+                0.216
+            ],
+            "angle": 0,
+            "content": "https://doi.org/10.1063/1.5004676",
+            "merge_prev": false
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.747,
+                0.236,
+                0.798,
+                0.272
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.748,
+                0.272,
+                0.796,
+                0.294
+            ],
+            "angle": 0,
+            "content": "View Online"
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.82,
+                0.236,
+                0.861,
+                0.273
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.816,
+                0.273,
+                0.87,
+                0.294
+            ],
+            "angle": 0,
+            "content": "Export Citation"
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.214,
+                0.321,
+                0.497,
+                0.337
+            ],
+            "angle": 0,
+            "content": "Articles You May Be Interested In"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.216,
+                0.349,
+                0.669,
+                0.363
+            ],
+            "angle": 0,
+            "content": "Gyrokinetic particle simulation of beta-induced Alfven-acoustic eigenmode",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.217,
+                0.368,
+                0.363,
+                0.38
+            ],
+            "angle": 0,
+            "content": "Phys. Plasmas (April 2016)",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.216,
+                0.386,
+                0.842,
+                0.414
+            ],
+            "angle": 0,
+            "content": "Beta-induced Alfvén-acoustic eigenmodes in National Spherical Torus Experiment and DIII-D driven by beam ions",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.217,
+                0.421,
+                0.363,
+                0.433
+            ],
+            "angle": 0,
+            "content": "Phys. Plasmas (April 2009)",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.216,
+                0.439,
+                0.782,
+                0.453
+            ],
+            "angle": 0,
+            "content": "Theory of Alfvén-slow frequency gaps and discovery of Alfvén-slow eigenmodes in tokamaks",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.217,
+                0.458,
+                0.376,
+                0.47
+            ],
+            "angle": 0,
+            "content": "Phys. Plasmas (August 2019)",
+            "merge_prev": false
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.216,
+                0.764,
+                0.403,
+                0.905
+            ],
+            "angle": 0,
+            "content": "Abstract digital artwork with flowing blue light streaks on black background, no text or symbols present",
+            "sub_type": "natural_image"
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.418,
+                0.776,
+                0.648,
+                0.801
+            ],
+            "angle": 0,
+            "content": "AIP Advances"
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.418,
+                0.81,
+                0.633,
+                0.828
+            ],
+            "angle": 0,
+            "content": "Why Publish With Us?"
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.419,
+                0.832,
+                0.473,
+                0.869
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.478,
+                0.838,
+                0.559,
+                0.869
+            ],
+            "angle": 0,
+            "content": "21 DAYS\naverage time\nto 1st decision"
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.571,
+                0.833,
+                0.624,
+                0.866
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.629,
+                0.838,
+                0.76,
+                0.861
+            ],
+            "angle": 0,
+            "content": "OVER 4 MILLION\nviews in the last year"
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.773,
+                0.829,
+                0.825,
+                0.87
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.831,
+                0.838,
+                0.919,
+                0.861
+            ],
+            "angle": 0,
+            "content": "INCLUSIVE\nscope"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.419,
+                0.886,
+                0.496,
+                0.898
+            ],
+            "angle": 0,
+            "content": "Learn More",
+            "merge_prev": false
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.808,
+                0.874,
+                0.837,
+                0.896
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.84,
+                0.875,
+                0.914,
+                0.897
+            ],
+            "angle": 0,
+            "content": "AIP Publishing"
+        },
+        {
+            "type": "aside_text",
+            "bbox": [
+                0.971,
+                0.457,
+                0.984,
+                0.546
+            ],
+            "angle": 90,
+            "content": "30 May 2026 05:51:23"
+        }
+    ],
+    [
+        {
+            "type": "header",
+            "bbox": [
+                0.362,
+                0.039,
+                0.638,
+                0.054
+            ],
+            "angle": 0,
+            "content": "PHYSICS OF PLASMAS 24, 092516 (2017)"
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.798,
+                0.026,
+                0.884,
+                0.052
+            ],
+            "angle": 0,
+            "content": "CrossMark ← click for updates"
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.076,
+                0.069,
+                0.728,
+                0.11
+            ],
+            "angle": 0,
+            "content": "Nonlinear co-existence of beta-induced Alfvén eigenmodes and beta-induced Alfvén-acoustic eigenmodes"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.134,
+                0.114,
+                0.728,
+                0.144
+            ],
+            "angle": 0,
+            "content": "Junyi Cheng,\\(^{1,2,3}\\) Wenlu Zhang,\\(^{1,2,3,4,a)}\\) Zhihong Lin,\\(^{4,5}\\) Ding Li,\\(^{1,2,3}\\) Chao Dong,\\(^{2,3}\\) and Jintao Cao\\(^{2,3}\\)",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.134,
+                0.144,
+                0.795,
+                0.157
+            ],
+            "angle": 0,
+            "content": "\\( ^{1} \\) Department of Modern Physics, University of Science and Technology of China, Hefei, Anhui 230026, China",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.134,
+                0.157,
+                0.794,
+                0.181
+            ],
+            "angle": 0,
+            "content": "\\( ^{2} \\) Beijing National Laboratory for Condensed Matter Physics and CAS Key Laboratory of Soft Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing 100190, China",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.135,
+                0.181,
+                0.546,
+                0.193
+            ],
+            "angle": 0,
+            "content": "\\( ^{3} \\) University of Chinese Academy of Sciences, Beijing 100049, China",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.135,
+                0.193,
+                0.713,
+                0.206
+            ],
+            "angle": 0,
+            "content": "\\( ^{4} \\) Department of Physics and Astronomy, University of California, Irvine, California 92697, USA",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.135,
+                0.206,
+                0.558,
+                0.219
+            ],
+            "angle": 0,
+            "content": "\\( ^{5} \\) Fusion Simulation Center, Peking University, Beijing 100871, China",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.134,
+                0.226,
+                0.76,
+                0.243
+            ],
+            "angle": 0,
+            "content": "(Received 21 April 2017; accepted 13 September 2017; published online 28 September 2017)",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.134,
+                0.249,
+                0.802,
+                0.367
+            ],
+            "angle": 0,
+            "content": "The nonlinear co-existence of \\(\\beta\\)-induced Alfvén eigenmode (BAE) and \\(\\beta\\)-induced Alfvén-acoustic eigenmode (BAAE) is found in simulations using the gyrokinetic toroidal code, which provides a new mechanism responsible for BAAE excitation in tokamaks. Here, the normalized pressure \\(\\beta\\) is the ratio between plasma thermal pressure and magnetic pressure. The nonlinear simulation results show that the BAAE branch emerges after the BAE branch is saturated. The mode structure's evolution shows that existence of BAAE will change the original BAE mode structure. The perturbed distribution functions in the velocity phase space show that a new resonance region manifesting the wave-particle resonance in the BAAE branch appears during the nonlinear co-existence stage.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.134,
+                0.367,
+                0.568,
+                0.383
+            ],
+            "angle": 0,
+            "content": "Published by AIP Publishing. https://doi.org/10.1063/1.5004676",
+            "merge_prev": false
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.075,
+                0.41,
+                0.216,
+                0.423
+            ],
+            "angle": 0,
+            "content": "I. INTRODUCTION"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.074,
+                0.432,
+                0.49,
+                0.886
+            ],
+            "angle": 0,
+            "content": "Energetic particles, including fast ions and fast electrons produced by the fusion reaction and auxiliary heating, can excite various Alfvén instabilities in magnetic confinement fusion plasma such as toroidicity-induced Alfvén eigenmode (TAE), \\( ^{1} \\)   \\( \\beta \\) -induced Alfvén eigenmode (BAE), \\( ^{2,3} \\)  reversed shear Alfvén eigenmode (RASE), \\( ^{4,5} \\)  and  \\( \\beta \\) -induced Alfvén-acoustic eigenmode (BAAE), \\( ^{6,7} \\)  which may induce significant transport and degrade the overall plasma confinement. \\( ^{8-10} \\)  Here, the normalized pressure  \\( \\beta \\)  is the ratio between plasma thermal pressure and magnetic pressure. The BAE is formed by finite compressibility induced by the geodesic curvature of equilibrium magnetic field and plasma pressure. \\( ^{11-13} \\)  The weakly-damped BAE has been widely observed in DIII-D, \\( ^{2} \\)  TFTR, \\( ^{14} \\)  FTU, \\( ^{15} \\)  HL-2A, \\( ^{16} \\)  and Tore-Supra, \\( ^{17} \\)  and has been investigated by simulations using various codes, such as the gyrokinetic toroidal code (GTC), \\( ^{18} \\)  the MHD-gyrokinetic hybrid code (XHMGC) \\( ^{19} \\)  and the particle/MHD hybrid code (M3D). \\( ^{20} \\)  The Alfvén instabilities related to fast electrons were widely observed, such as the internal kink mode and fishbone in DIII-D, \\( ^{21} \\)  BAE and fishbone in HL-2A. \\( ^{22,23} \\)  The fast-electron driven BAE was identified for the first time both in Ohmic and electron cyclotron resonance heating plasma in HL-2A \\( ^{23,24} \\)  and has been verified in linear simulations \\( ^{25} \\)  using GTC. The BAAE is formed through the coupling of the shear Alfvén continuum and the acoustic continuum in the toroidal geometry, which was first formulated based on the magneto-hydrodynamics (MHD) approach. \\( ^{6,7} \\)  BAAE is then derived through kinetic theory. \\( ^{26} \\)  Recently, the formulation of BAAE \\( ^{27} \\)  is retained by solving the radial envelope equation in the balloning mode theory taking into account kinetic",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.509,
+                0.41,
+                0.923,
+                0.483
+            ],
+            "angle": 0,
+            "content": "effects of thermal plasmas. BAAE has then been observed in various tokamaks such as DIII-D, \\( ^{26} \\)  JET, \\( ^{6,7} \\)  NSTX, \\( ^{28} \\)  and ASDEX \\( ^{29} \\)  tokamak, and LHD, \\( ^{30} \\)  HSX, \\( ^{31} \\)  and H1 \\( ^{32} \\)  stellators. And BAAE in toroidal plasmas is verified and studied by gyrokinetic particle simulations. \\( ^{33,34} \\)",
+            "merge_prev": true
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.509,
+                0.484,
+                0.923,
+                0.916
+            ],
+            "angle": 0,
+            "content": "The frequency of BAAE is lower than the frequency of BAE, since the BAAE spectral gap is below the BAE spectral gap in the Alfvén continuum. Due to BAAE's low frequency, it is heavily damped by ion kinetic effects,\\(^{35-37}\\) especially when ion temperature (\\(T_i\\)) and electron temperature (\\(T_e\\)) are comparable, which has been verified by simulations.\\(^{33}\\) With a strong drive of fast particles, the non-perturbative effect\\(^{38,39}\\) of fast particles should be considered, which will modify radially local dispersion relation\\(^{34}\\) and thus build up a new wave-particle energy exchange channel. On the other hand, a strong drive will possibly excite multiple Alfvén modes at the same time. Meanwhile, multiple mode co-existence will lead to mode-mode coupling and mode overlap, which may generate cascaded transport that enhances the cross field transport of particle, momentum and energy, therefore degrading the overall system performance. Accordingly, the phenomenon of the co-existence of BAE and BAAE is found at ASDEX\\(^{29}\\) and NSTX,\\(^{28}\\) where BAE and BAAE have similar mode numbers and radial location. Especially at NSTX, large particle losses emerge during the co-existence of multiple low frequency Aflvén eigenmodes (AEs), BAE, and BAAE. Besides, recent GTC simulations\\(^{34}\\) show that dominant mode changes from BAAE in larger tokamak to BAE in small tokamak, due to dependence of wave-particle resonance condition on tokamak size. Considerably, increased fast particle losses due to coupling with RASE and TAE\\(^{10}\\) have already been established. Thus, the co-existence of BAE and BAAE will not only provide a new possibility for BAAE excitation, but also provide a typical case to investigate the nonlinear",
+            "merge_prev": false
+        },
+        {
+            "type": "page_footnote",
+            "bbox": [
+                0.075,
+                0.9,
+                0.449,
+                0.914
+            ],
+            "angle": 0,
+            "content": "a) Electronic mail: wzhang@iphy.ac.cn. URL: https://www.indac.info."
+        },
+        {
+            "type": "footer",
+            "bbox": [
+                0.078,
+                0.93,
+                0.316,
+                0.943
+            ],
+            "angle": 0,
+            "content": "1070-664X/2017/24(9)/092516/7/$30.00"
+        },
+        {
+            "type": "footer",
+            "bbox": [
+                0.458,
+                0.93,
+                0.538,
+                0.943
+            ],
+            "angle": 0,
+            "content": "24, 092516-1"
+        },
+        {
+            "type": "footer",
+            "bbox": [
+                0.752,
+                0.93,
+                0.922,
+                0.943
+            ],
+            "angle": 0,
+            "content": "Published by AIP Publishing."
+        },
+        {
+            "type": "aside_text",
+            "bbox": [
+                0.971,
+                0.455,
+                0.986,
+                0.548
+            ],
+            "angle": 90,
+            "content": "30 May 2026 05:51:23"
+        }
+    ],
+    [
+        {
+            "type": "header",
+            "bbox": [
+                0.077,
+                0.04,
+                0.235,
+                0.054
+            ],
+            "angle": 0,
+            "content": "092516-2 Cheng et al."
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.722,
+                0.04,
+                0.921,
+                0.054
+            ],
+            "angle": 0,
+            "content": "Phys. Plasmas 24, 092516 (2017)"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.074,
+                0.069,
+                0.489,
+                0.129
+            ],
+            "angle": 0,
+            "content": "physics of mode-mode coupling and mode overlap and its impact to particle, moment, and energy transport, which is potentially very important in the future larger tokamak, such as ITER \\( ^{40} \\) and DEMO.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.074,
+                0.129,
+                0.487,
+                0.383
+            ],
+            "angle": 0,
+            "content": "In the current work, the co-existence of BAE and BAAE is found in GTC nonlinear simulations, when the pressure gradient of fast electron is big enough. GTC \\( ^{41-43} \\) has been successfully applied to the simulation of microturbulence, \\( ^{44,45} \\) pressure-driven Alfvén eigenmdoes (AEs), \\( ^{18,46} \\) current-driven instabilities, \\( ^{47,48} \\) and radio frequency waves \\( ^{49,50} \\) in fusion plasmas. The wavelet analysis shows that BAAE begins to be observed after BAE is saturated. The mode structure in the linear stage behaves as pure BAE; in the nonlinear stage, the mode structure changes due to overlap of two modes. The phase space structure of the perturbed distribution function of fast electrons shows that the wave-particle resonance region for the BAAE mode appears after BAE saturation and intensity becomes stronger in the later nonlinear time. All these results show that the BAAE and BAE instabilities co-exist in the nonlinear simulations, which provides a new mechanism for BAAE excitation in tokamaks.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.075,
+                0.384,
+                0.487,
+                0.458
+            ],
+            "angle": 0,
+            "content": "This paper is organized as follows: Physical model is presented in Sec. II. Parameters and equilibrium in the simulations are presented in Sec. III. The analysis of the simulation results is in Sec. IV. Section V is the discussion and summary.",
+            "merge_prev": false
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.075,
+                0.472,
+                0.24,
+                0.486
+            ],
+            "angle": 0,
+            "content": "II. PHYSICAL MODEL"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.075,
+                0.494,
+                0.487,
+                0.526
+            ],
+            "angle": 0,
+            "content": "The gyrokinetic equations \\( ^{51} \\) are used to describe the plasma of toroidal systems in five-dimensional phase space",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.088,
+                0.538,
+                0.486,
+                0.58
+            ],
+            "angle": 0,
+            "content": "\\[\n\\frac {d}{d t} f _ {\\alpha} (\\mathbf {X}, \\mu , v _ {\\parallel}, t) \\equiv \\left[ \\frac {\\partial}{\\partial t} + \\dot {\\mathbf {X}} \\cdot \\nabla + \\dot {v} _ {\\parallel} \\frac {\\partial}{\\partial v _ {\\parallel}} - \\mathcal {C} _ {\\alpha} \\right] f _ {\\alpha} = 0, \\tag {1}\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.189,
+                0.587,
+                0.486,
+                0.618
+            ],
+            "angle": 0,
+            "content": "\\[\n\\dot {\\mathbf {X}} = v _ {\\parallel} \\frac {\\mathbf {B}}{B _ {0}} + \\mathbf {v} _ {E} + \\mathbf {v} _ {c} + \\mathbf {v} _ {g}, \\tag {2}\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.13,
+                0.627,
+                0.486,
+                0.66
+            ],
+            "angle": 0,
+            "content": "\\[\n\\dot {v} _ {\\parallel} = - \\frac {1}{m _ {\\alpha}} \\frac {\\mathbf {B} ^ {*}}{B _ {0}} \\cdot (\\mu \\nabla B _ {0} + Z _ {\\alpha} \\nabla \\phi) - \\frac {Z _ {\\alpha}}{m _ {\\alpha} c} \\frac {\\partial A _ {\\parallel}}{\\partial t}, \\tag {3}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.075,
+                0.673,
+                0.489,
+                0.899
+            ],
+            "angle": 0,
+            "content": "where gyro-center position X, magnetic moment  \\( \\mu \\) , and parallel velocity  \\( v_{\\parallel} \\)  are selected as a complete set of independent variables, and the index  \\( \\alpha=i \\) , e, fe represents the particle species of thermal ion, thermal electron, and fast electron, respectively.  \\( Z_{\\alpha} \\)  is the particle charge,  \\( m_{\\alpha} \\)  is the particle mass,  \\( C_{\\alpha} \\)  is the collisional operator,  \\( \\phi \\)  and  \\( A_{\\parallel} \\)  are the electrostatic potential and the vector potential parallel to  \\( B_{0} \\) , respectively. Here,  \\( B_{0} \\equiv B_{0}b_{0} \\)  is the equilibrium magnetic field,  \\( B = B_{0} + \\delta B \\) ,  \\( B^{*} = B_{0}^{*} + \\delta B \\) ,  \\( B_{0}^{*} = B_{0} + (B_{0}v_{\\parallel}/\\Omega_{\\alpha})\\nabla \\times b_{0} \\) ,  \\( \\Omega_{\\alpha} \\)  is the cyclotron frequency of species  \\( \\alpha \\) . The compressional component of the magnetic field perturbation is excluded by assuming  \\( \\delta B_{\\parallel} = 0 \\) , so that the magnetic field perturbation can be prescribed as  \\( \\delta B = \\nabla \\times (A_{\\parallel}b_{0}) \\) . The  \\( E \\times B \\)  drift  \\( v_{E} \\) , magnetic curvature drift  \\( v_{c} \\) , and grad-B drift  \\( v_{g} \\)  are given by",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.228,
+                0.91,
+                0.486,
+                0.942
+            ],
+            "angle": 0,
+            "content": "\\[\n\\mathbf {v} _ {E} = \\frac {c \\mathbf {b} _ {0} \\times \\phi}{B _ {0}}, \\tag {4}\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.658,
+                0.066,
+                0.921,
+                0.101
+            ],
+            "angle": 0,
+            "content": "\\[\n\\mathbf {v} _ {c} = \\frac {v _ {\\parallel} ^ {2}}{\\Omega_ {\\alpha}} \\nabla \\times \\mathbf {b} _ {0}, \\tag {5}\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.632,
+                0.107,
+                0.921,
+                0.135
+            ],
+            "angle": 0,
+            "content": "\\[\n\\mathbf {v} _ {g} = - \\frac {\\mu}{m _ {\\alpha} \\Omega_ {\\alpha}} \\mathbf {b} _ {0} \\times \\nabla B _ {0}. \\tag {6}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.508,
+                0.145,
+                0.921,
+                0.219
+            ],
+            "angle": 0,
+            "content": "Since the Larmor radii of electrons are much smaller compared with the characteristic spatial scale of BAE which is of the same order of the thermal ion Larmor radius, the drift-kinetic limit is used for electrons \\( ^{25} \\) for simplicity while the finite Larmor effect is retained for the thermal ion.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.508,
+                0.22,
+                0.921,
+                0.395
+            ],
+            "angle": 0,
+            "content": "For thermal electrons, the transit frequency and bounce frequency are much higher than the BAE frequency, since the mess of electrons is very small. On the other hand, their precession frequency is much lower than the BAE frequency, since their energy is smaller compared with fast electrons. Due to the lack of effective resonance resources, the thermal electrons provide the little kinetic effect to the fast-electron driven BAE mode. For the low frequency mode  \\( \\omega \\ll k_{\\parallel}v_{e} \\) , the thermal electron is further simplified to the fluid-kinetic hybrid model, \\( ^{42,52} \\)  which consists of a lowest-order adiabatic part and a high-order non-adiabatic part with linear and nonlinear kinetic terms.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.508,
+                0.397,
+                0.922,
+                0.457
+            ],
+            "angle": 0,
+            "content": "In the lowest order of the fluid-kinetic hybrid model, by integrating Eq. (1) in the velocity space and keeping the first-order terms, the fluid continuity equation of thermal electrons can be described by",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.561,
+                0.467,
+                0.871,
+                0.502
+            ],
+            "angle": 0,
+            "content": "\\[\n\\frac {\\partial \\delta n _ {e}}{\\partial t} + B _ {0} \\mathbf {b} _ {0} \\cdot \\nabla \\left(\\frac {n _ {0 e} \\delta u _ {\\parallel e}}{B _ {0}}\\right) + B _ {0} \\mathbf {v} _ {E} \\cdot \\nabla \\left(\\frac {n _ {0 e}}{B _ {0}}\\right)\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.582,
+                0.504,
+                0.921,
+                0.534
+            ],
+            "angle": 0,
+            "content": "\\[\n- n _ {0 e} (\\mathbf {v} _ {*} + \\mathbf {v} _ {E}) \\cdot \\frac {\\nabla B _ {0}}{B _ {0}} = 0, \\tag {7}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.509,
+                0.544,
+                0.92,
+                0.649
+            ],
+            "angle": 0,
+            "content": "where \\(\\mathbf{v}_{*} = \\mathbf{b}_{0}\\times \\nabla (\\delta P_{e\\parallel} + \\delta P_{e\\perp}) / (n_{0e}m_{e}\\Omega_{e}),\\delta P_{e\\parallel} = \\int d\\mathbf{vm}v_{\\parallel}^{2}\\) \\(\\delta f_e,\\delta P_{e\\perp} = \\int d\\mathbf{v}\\mu B_0\\delta f_e.\\delta n_e = \\int d\\mathbf{v}\\delta f_e\\) is the perturbed thermal electron density, \\(n_{0e}\\delta u_{\\parallel e} = \\int d\\mathbf{v}v_{\\parallel}\\delta f_e\\) is the perturbed electron parallel velocity, \\(n_0e = \\int d\\mathbf{v}f_{0e},f_{0e}\\) is the equilibrium distribution function of the thermal electron, and \\(\\delta f_{e} = f_{e} - f_{0e}\\) is the perturbed distribution function of the thermal electron. Note that \\(\\int d\\mathbf{v} = \\int_0^{+\\infty}d\\mu \\int_{-\\infty}^{+\\infty}dv_\\parallel 2\\pi B_0 / m.\\)",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.508,
+                0.649,
+                0.92,
+                0.693
+            ],
+            "angle": 0,
+            "content": "The perturbed parallel velocity of the thermal electron in the above equation is calculated by inverting the parallel Ampère's law",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.561,
+                0.703,
+                0.921,
+                0.73
+            ],
+            "angle": 0,
+            "content": "\\[\ne n _ {0 e} \\delta u _ {\\parallel e} = \\frac {c}{4 \\pi} \\nabla_ {\\perp} ^ {2} A _ {\\parallel} + Z _ {i} n _ {0 i} \\delta u _ {\\parallel i} - e n _ {0 f e} \\delta u _ {\\parallel f e}. \\tag {8}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.509,
+                0.74,
+                0.92,
+                0.77
+            ],
+            "angle": 0,
+            "content": "The vector potential \\( A_{\\parallel} \\) in the above equation is obtained by using Faraday's law",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.559,
+                0.778,
+                0.921,
+                0.809
+            ],
+            "angle": 0,
+            "content": "\\[\n\\frac {1}{c} \\frac {\\partial A _ {\\parallel}}{\\partial t} = - \\mathbf {b} _ {0} \\cdot \\nabla \\phi - \\delta E _ {\\parallel} = \\mathbf {b} _ {0} \\cdot \\nabla (\\phi_ {e f f} - \\phi), \\tag {9}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.509,
+                0.819,
+                0.92,
+                0.848
+            ],
+            "angle": 0,
+            "content": "where an effective scalar potential \\(\\phi_{eff}\\) is defined to represent the parallel electric field,",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.575,
+                0.859,
+                0.855,
+                0.889
+            ],
+            "angle": 0,
+            "content": "\\[\n\\delta E _ {\\parallel} \\equiv - \\mathbf {b} _ {0} \\cdot \\nabla \\phi - \\frac {1}{c} \\frac {\\partial A _ {\\parallel}}{\\partial t} = - \\mathbf {b} _ {0} \\cdot \\nabla \\phi_ {e f f}.\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.509,
+                0.899,
+                0.921,
+                0.944
+            ],
+            "angle": 0,
+            "content": "In order to calculate the effective potential \\(\\phi_{eff}\\), Eq. (1) is expanded in terms of \\(\\delta_m \\equiv \\omega/(k_\\parallel v_e)\\) for thermal electrons. The leading order equation reads",
+            "merge_prev": false
+        },
+        {
+            "type": "aside_text",
+            "bbox": [
+                0.971,
+                0.455,
+                0.986,
+                0.548
+            ],
+            "angle": 90,
+            "content": "30 May 2026 05:51:23"
+        }
+    ],
+    [
+        {
+            "type": "header",
+            "bbox": [
+                0.077,
+                0.04,
+                0.235,
+                0.054
+            ],
+            "angle": 0,
+            "content": "092516-3 Cheng et al."
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.722,
+                0.04,
+                0.92,
+                0.054
+            ],
+            "angle": 0,
+            "content": "Phys. Plasmas 24, 092516 (2017)"
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.077,
+                0.071,
+                0.371,
+                0.216
+            ],
+            "angle": 0,
+            "content": "| r/a  | q     |\n| ---- | ----- |\n| 0.0  | 1.9   |\n| 0.2  | 2.0   |\n| 0.4  | 2.1   |\n| 0.6  | 2.2   |\n| 0.8  | 2.3   |\n| 1.0  | 2.4   |",
+            "sub_type": "line"
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.379,
+                0.069,
+                0.667,
+                0.217
+            ],
+            "angle": 0,
+            "content": "| r/a   | Value  |\n|-------|--------|\n| 0.0   | 0.050  |\n| 0.2   | 0.048  |\n| 0.4   | 0.040  |\n| 0.5   | 0.032  |\n| 0.6   | 0.028  |\n| 0.8   | 0.025  |\n| 1.0   | 0.025  |",
+            "sub_type": "line"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.102,
+                0.234,
+                0.486,
+                0.267
+            ],
+            "angle": 0,
+            "content": "\\[\nv _ {\\parallel} \\mathbf {b} _ {0} \\cdot \\delta f = - v _ {\\parallel} \\frac {\\delta B _ {0}}{B _ {0}} \\cdot \\nabla f _ {0 e} | _ {v _ {\\perp}} + v _ {\\parallel} \\frac {e f _ {0 e}}{T _ {e}} \\mathbf {b} _ {0} \\cdot \\nabla \\phi_ {e f f}. \\tag {10}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.076,
+                0.277,
+                0.45,
+                0.292
+            ],
+            "angle": 0,
+            "content": "The above Eq. (10) has a solution that can be written as",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.187,
+                0.302,
+                0.486,
+                0.337
+            ],
+            "angle": 0,
+            "content": "\\[\n\\delta f = \\frac {e f _ {0 e}}{T _ {e}} \\phi_ {e f f} + \\frac {\\partial f _ {0 e}}{\\partial \\psi_ {0}} \\bigg | _ {v _ {\\perp}} \\delta \\psi , \\tag {11}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.075,
+                0.347,
+                0.487,
+                0.482
+            ],
+            "angle": 0,
+            "content": "where  \\( \\psi_{0} \\)  and  \\( \\delta\\psi \\)  are the equilibrium and perturbed poloidal flux, respectively. Equation (11) describes the adiabatic response of thermal electrons, that is, thermal electrons are isothermal along the perturbed magnetic field line, with the Boltzmann response to scalar potential. In deriving Eq. (11), we assume an equilibrium Maxwellian distribution for the parallel velocity with no inhomogeneity along the field line  \\( b_{0} \\cdot \\nabla f_{0e} = 0 \\) . The notation  \\( \\nabla f|_{v_{\\perp}} \\)  means derivation taken at  \\( v_{\\perp} = const \\)  instead of  \\( \\mu = const \\) .",
+            "merge_prev": false
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.101,
+                0.504,
+                0.465,
+                0.704
+            ],
+            "angle": 0,
+            "content": "| √(ψ/ψ_w) | m=2    | m=3    | m=4    | m=5    | m=6    | m=7    | m=8    | m=9    | m=10   | m=11   | m=5    | m=6    | m=7    |\n| -------- | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |\n| 0.1      | 1.0    | 0.9    | 0.6    | 0.5    | 0.5    | 0.5    | 0.5    | 0.5    | 0.5    | 0.5    | 0.2    | 0.2    | 0.2    |\n| 0.2      | 1.1    | 1.0    | 0.5    | 0.6    | 0.6    | 0.6    | 0.6    | 0.6    | 0.6    | 0.6    | 0.2    | 0.2    | 0.2    |\n| 0.3      | 1.2    | 1.1    | 0.4    | 0.7    | 0.7    | 0.7    | 0.7    | 0.7    | 0.7    | 0.7    | 0.2    | 0.2    | 0.2    |\n| 0.4      | 1.3    | 1.2    | 0.3    | 0.8    | 0.8    | 0.8    | 0.8    | 0.8    | 0.8    | 0.8    | 0.2    | 0.2    | 0.2    |\n| 0.5      | 1.4    | 1.3    | 0.2    | 0.9    | 0.9    | 0.9    | 0.9    | 0.9    | 0.9    | 0.9    | 0.2    | 0.2    | 0.2    |\n| 0.6      | 1.3    | 1.2    | 0.3    | 1.0    | 1.0    | 1.0    | 1.0    | 1.0    | 1.0    | 1.0    | 0.2    | 0.2    | 0.2    |\n| 0.7      | 1.2    | 1.1    | 0.4    | 1.1    | 1.1    | 1.1    | 1.1    | 1.1    | 1.1    | 1.1    | 0.2    | 0.2    | 0.2    |\n| 0.8      | 1.1    | 1.0    | 0.5    | 1.2    | 1.2    | 1.2    | 1.2    | 1.2    | 1.2    | 1.2    | 0.2    | 0.2    | 0.2    |\n| 0.9      | 1.0    | 0.9    | 0.6    | 1.3    | 1.3    | 1.3    | 1.3    | 1.3    | 1.3    | 1.3    | 0.2    | 0.2    | 0.2    |",
+            "sub_type": "line"
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.074,
+                0.713,
+                0.487,
+                0.772
+            ],
+            "angle": 0,
+            "content": "FIG. 2. Alfvénic and acoustic continua for the most unstable toroidal mode n=3 are calculated using an eigenvalue code ALCON with poloidal harmonics  \\( m \\in [-20, 20] \\) . The thick lines are the Alfvénic branches and the thin ones are the acoustic branches. The BAE and BAAE spectral gaps are marked."
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.708,
+                0.114,
+                0.922,
+                0.175
+            ],
+            "angle": 0,
+            "content": "FIG. 1. Safety factor q profile (a) and fast electron density  \\( n_{fe} \\)  profile (b) in our simulations. The dashed lines correspond to the values around the rational surface q=2."
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.51,
+                0.235,
+                0.921,
+                0.265
+            ],
+            "angle": 0,
+            "content": "Integrating Eq. (11) over the velocity space, \\(\\phi_{eff}\\) can be expressed as",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.634,
+                0.275,
+                0.921,
+                0.31
+            ],
+            "angle": 0,
+            "content": "\\[\n\\frac {e \\phi_ {e f f}}{T _ {e}} = \\frac {\\delta n _ {e}}{n _ {0 e}} - \\frac {\\delta \\psi}{n _ {0 e}} \\frac {\\partial n _ {0 e}}{\\partial \\psi_ {0}}. \\tag {12}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.509,
+                0.319,
+                0.921,
+                0.378
+            ],
+            "angle": 0,
+            "content": "The poloidal flux  \\( \\partial\\delta\\psi/\\partial t=-c\\partial(\\phi_{eff}-\\phi)/\\partial\\alpha_{0} \\) , where  \\( \\alpha_{0}=q(\\psi_{0})\\theta-\\zeta \\)  is the magnetic field line label in terms of the poloidal angle  \\( \\theta \\)  and toroidal angle  \\( \\zeta \\)  in the magnetic coordinate.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.509,
+                0.38,
+                0.921,
+                0.409
+            ],
+            "angle": 0,
+            "content": "In the lowest order, the pressure term in Eq. (7) is written as",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.581,
+                0.42,
+                0.921,
+                0.453
+            ],
+            "angle": 0,
+            "content": "\\[\n\\delta P _ {e \\parallel} = \\delta P _ {e \\perp} = e n _ {0 e} \\phi_ {e f f} + \\frac {\\partial (n _ {0 e} T _ {e})}{\\partial \\psi_ {0}} \\delta \\psi . \\tag {13}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.509,
+                0.463,
+                0.921,
+                0.495
+            ],
+            "angle": 0,
+            "content": "The system can be closed with the gyro-kinetic Poisson's equation\\(^{53}\\)",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.615,
+                0.504,
+                0.921,
+                0.542
+            ],
+            "angle": 0,
+            "content": "\\[\n\\frac {Z _ {i} ^ {2} n _ {i}}{T _ {i}} (\\phi - \\tilde {\\phi}) = \\sum_ {\\alpha = e, i, f e} Z _ {\\alpha} \\delta n _ {\\alpha}, \\tag {14}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.509,
+                0.551,
+                0.92,
+                0.585
+            ],
+            "angle": 0,
+            "content": "where  \\( \\tilde{\\phi}=\\sum_{k}\\phi_{k}\\Gamma_{0}(k_{\\perp}^{2}\\rho_{i}^{2}) \\)  is the second gyro-phase-averaged electrostatic potential. \\( ^{54} \\)",
+            "merge_prev": false
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.51,
+                0.6,
+                0.794,
+                0.614
+            ],
+            "angle": 0,
+            "content": "III. PARAMETERS AND EQUILIBRIUM"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.509,
+                0.623,
+                0.922,
+                0.777
+            ],
+            "angle": 0,
+            "content": "In this work, an equilibrium with a concentric cross-section has been used for simplicity. The safety factor profile [Fig. 1(a)] is \\( q = 1.797 + 0.8(\\psi / \\psi_w) - 0.2(\\psi / \\psi_w)^2 \\), where \\( \\psi \\) is the poloidal flux, \\( \\psi = 0 \\) is on the magnetic axis, and \\( \\psi = \\psi_w \\) is at the plasma boundary. The inverse aspect ratio is \\( \\epsilon \\equiv a / R_0 = 0.333 \\) in terms of tokamak minor radius \\( a \\) at wall and on-axis major radius \\( R_0 \\). The \\( q = 2 \\) rational surface is located at the local minor radius \\( r = 0.5a \\). The thermal electron density \\( n_{0e} \\) is uniform and the fast electron density [Fig. 1(b)] is \\( n_{fe} = 0.05n_{0e}(1.0 + 0.25(\\tanh((0.2 - \\psi / \\psi_w) / 0.1) - 1.0)) \\),",
+            "merge_prev": false
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.077,
+                0.789,
+                0.371,
+                0.943
+            ],
+            "angle": 0,
+            "content": "| ω₀t | φ (black line) | φ (red line) |\n| --- | -------------- | ------------ |\n| 0   | 0.00           | 0.00         |\n| 5   | ~0.00          | ~0.00        |\n| 10  | ~0.08          | ~0.07        |\n| 15  | ~0.03          | ~0.04        |\n| 20  | ~0.01          | ~0.00        |",
+            "sub_type": "line"
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.391,
+                0.788,
+                0.667,
+                0.942
+            ],
+            "angle": 0,
+            "content": "| ω/ω₀ | a.u. |\n|------|------|\n| -2.0 | 0.0  |\n| -1.5 | 0.0  |\n| -1.0 | 0.0  |\n| -0.5 | 0.0  |\n| 0.0  | 0.0  |\n| 0.5  | 0.0  |\n| 1.0  | 1.0  |\n| 1.5  | 0.0  |\n| 2.0  | 0.0  |",
+            "sub_type": "line"
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.707,
+                0.819,
+                0.922,
+                0.915
+            ],
+            "angle": 0,
+            "content": "FIG. 3. Time history (a) and frequency spectrum (b). In panel (a), the black line is the real part and the red line is the imaginary part of electrostatic potential. In panel (b), the red line represents  \\( \\omega_{0} \\) , and the blue line represents  \\( 0.2\\omega_{0} \\) , which is around the BAAE frequency."
+        },
+        {
+            "type": "aside_text",
+            "bbox": [
+                0.971,
+                0.455,
+                0.986,
+                0.548
+            ],
+            "angle": 90,
+            "content": "30 May 2026 05:51:23"
+        }
+    ],
+    [
+        {
+            "type": "header",
+            "bbox": [
+                0.078,
+                0.04,
+                0.235,
+                0.053
+            ],
+            "angle": 0,
+            "content": "092516-4 Cheng et al."
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.722,
+                0.04,
+                0.92,
+                0.053
+            ],
+            "angle": 0,
+            "content": "Phys. Plasmas 24, 092516 (2017)"
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.082,
+                0.069,
+                0.484,
+                0.316
+            ],
+            "angle": 0,
+            "content": "| ω₀t | Value (a) | Value (B) |\n| --- | --------- | --------- |\n| 0   | ~0.9      | ~0.0      |\n| 5   | ~0.9      | ~0.0      |\n| 10  | ~1.5      | ~0.0      |\n| 15  | ~0.8      | ~0.06     |\n| 20  | ~0.1      | ~0.0       |",
+            "sub_type": "line"
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.075,
+                0.327,
+                0.489,
+                0.388
+            ],
+            "angle": 0,
+            "content": "FIG. 4. Time evolution of (a) amplitude of electrostatic potential  \\( |e\\phi/T_{e}| \\)  and dominant frequency  \\( \\omega \\)  (black) of wavelet analysis, and (b) frequency power spectrum. The left axis of panel (a) and (b) is  \\( \\omega/\\omega_{0} \\) . The right axis of panel (a) is in the arbitrary unit. The unit of the power intensity in panel (b) is arbitrary."
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.075,
+                0.403,
+                0.489,
+                0.493
+            ],
+            "angle": 0,
+            "content": "so the fast electron density gradient reaches its maximum with \\( R_0 / L_{nfe} = 10 \\) near the \\( q = 2 \\) surface, where \\( L_{nfe} \\) is the density gradient scale length of fast electron. The thermal ion density \\( n_{0i} \\) is obtained by the quasi-neutral condition \\( Z_i n_{0i} = n_{0e} + n_{fe} \\), where the thermal ion's charge number is \\( Z_i = 1 \\). The thermal plasma temperature is uniform with \\( T_i = T_e \\). The fast electrons",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.509,
+                0.069,
+                0.923,
+                0.329
+            ],
+            "angle": 0,
+            "content": "are loaded as a local Maxwellian distribution for simplicity with uniform temperature  \\( T_{fe}=25T_{e} \\) . The thermal plasma's on-axis beta is  \\( \\beta=4\\pi n_{0e}(T_{e}+T_{i})/B_{0}^{2}=0.01436 \\)  with  \\( B_{0} \\)  being the on-axis magnetic field. In the nonlinear simulations, a toroidal mode filter is used to select the most unstable mode n=3, which has  \\( k_{\\theta}\\rho_{i}=0.125 \\)  at the q=2 rational surface. Here,  \\( k_{\\theta}=nq/r \\)  is the poloidal wave-vector,  \\( \\rho_{i}=\\sqrt{m_{i}T_{i}}/eB_{0} \\)  is the thermal ion gyro-radius,  \\( a=477\\rho_{i} \\) , and  \\( m_{i} \\)  is the ion mass. The parallel wave number is defined as  \\( k_{\\parallel}=(nq-m)/qR \\)  in terms of major radius R, and it is almost zero at the rational surface. Given all these plasma equilibrium profiles, the frequency of the upper accumulation point of the BAE gap is  \\( \\omega_{0}=\\sqrt{11T_{i}/2m_{i}R_{0}^{2}}\\approx2.34v_{i}/R_{0} \\)  with the ion thermal velocity  \\( v_{i}=\\sqrt{T_{i}/m_{i}} \\)  and it can correspond to the continuum spectrum (Fig. 2) of the n=3 toroidal mode, which is obtained using an eigenvalue code called ALCON \\( ^{55} \\)  that solves the Alfvén continua with acoustic coupling.",
+            "merge_prev": true
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.51,
+                0.342,
+                0.729,
+                0.356
+            ],
+            "angle": 0,
+            "content": "IV. RESULTS AND ANALYSIS"
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.51,
+                0.364,
+                0.697,
+                0.38
+            ],
+            "angle": 0,
+            "content": "A. History and spectrum"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.509,
+                0.386,
+                0.923,
+                0.493
+            ],
+            "angle": 0,
+            "content": "The nonlinear simulation here is an initial value problem and starts with small amplitude random noise. The BAE instability is built-up around the q=2 rational surface, and its amplitude oscillates with a real frequency  \\( \\omega_{BAE}=0.85\\omega_{0} \\)  and grows with a rate  \\( \\gamma=0.11\\omega_{0} \\)  or  \\( \\gamma/\\omega_{BAE}=13\\% \\) , which means that this is a quite strongly driven case. Figure 3(a) shows the time evolution of the  \\( (n,m)=(3,6) \\)  mode at the mode rational",
+            "merge_prev": false
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.107,
+                0.508,
+                0.36,
+                0.688
+            ],
+            "angle": 0,
+            "content": "| x    | y     | value  |\n|------|-------|--------|\n| 0.8  | 0.2   | -0.10  |\n| 0.9  | 0.1   | -0.05  |\n| 1.0  | 0.0   | 0.00   |\n| 1.1  | -0.1  | 0.05   |\n| 1.2  | -0.2  | 0.10   |",
+            "sub_type": "heatmap"
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.373,
+                0.508,
+                0.625,
+                0.688
+            ],
+            "angle": 0,
+            "content": "| φ    | Value |\n|------|-------|\n| 0.8  | -0.04 |\n| 0.9  | -0.02 |\n| 1.0  | 0.00  |\n| 1.1  | 0.02  |\n| 1.2  | 0.04  |",
+            "sub_type": "radar"
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.64,
+                0.509,
+                0.892,
+                0.688
+            ],
+            "angle": 0,
+            "content": "| x    | y    | value  |\n|------|------|--------|\n| 0.8  | 0.2  | -0.10  |\n| 0.9  | 0.1  | -0.05  |\n| 1.0  | 0.0  | 0.00   |\n| 1.1  | -0.1 | 0.05   |\n| 1.2  | -0.2 | 0.10   |",
+            "sub_type": "heatmap"
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.104,
+                0.696,
+                0.359,
+                0.896
+            ],
+            "angle": 0,
+            "content": "| r/a   | m=5    | m=6    | m=7    |\n|-------|--------|--------|--------|\n| 0.2   | 0.0    | 0.0    | 0.0    |\n| 0.3   | 0.1    | 0.3    | 0.0    |\n| 0.4   | 0.2    | 0.8    | 0.1    |\n| 0.5   | 0.1    | 1.0    | 0.15   |\n| 0.6   | 0.0    | 0.8    | 0.1    |\n| 0.7   | 0.0    | 0.3    | 0.0    |\n| 0.8   | 0.0    | 0.0    | 0.0    |",
+            "sub_type": "line"
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.373,
+                0.696,
+                0.625,
+                0.896
+            ],
+            "angle": 0,
+            "content": "| r/a   | φ (a.u.) - Blue | φ (a.u.) - Black | φ (a.u.) - Green |\n|-------|-----------------|------------------|------------------|\n| 0.2   | ~0.0            | ~0.0             | ~0.0             |\n| 0.3   | ~0.1            | ~0.05            | ~0.05            |\n| 0.4   | ~0.8            | ~0.1             | ~0.1             |\n| 0.5   | ~1.0            | ~0.15            | ~0.15            |\n| 0.6   | ~0.7            | ~0.05            | ~0.05            |\n| 0.7   | ~0.3            | ~0.0             | ~0.0             |\n| 0.8   | ~0.1            | ~0.0             | ~0.0             |",
+            "sub_type": "line"
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.642,
+                0.696,
+                0.894,
+                0.896
+            ],
+            "angle": 0,
+            "content": "| r/a   | φ (a.u.) |\n|-------|----------|\n| 0.2   | 0.0      |\n| 0.3   | 0.1      |\n| 0.4   | 0.8      |\n| 0.5   | 1.0      |\n| 0.6   | 0.1      |\n| 0.7   | 0.0      |\n| 0.8   | 0.0      |",
+            "sub_type": "line"
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.074,
+                0.907,
+                0.924,
+                0.945
+            ],
+            "angle": 0,
+            "content": "FIG. 5. Poloidal mode structures (a)–(c) and radial profiles (d)–(f) of electrostatic potential  \\( e\\phi/T_{e} \\)  at three selected typical time points. The dotted circle in panel (a)–(c) is the q=2 rational surface. The x axis in panel (a)–(c) is the major radius  \\( R/R_{0} \\)  and the y axis is the vertical distance from the midplane. Time steps for each column from left to right are, respectively, labeled as A–C in Fig. 4."
+        },
+        {
+            "type": "aside_text",
+            "bbox": [
+                0.971,
+                0.455,
+                0.986,
+                0.548
+            ],
+            "angle": 90,
+            "content": "30 May 2026 05:51:23"
+        }
+    ],
+    [
+        {
+            "type": "header",
+            "bbox": [
+                0.077,
+                0.04,
+                0.235,
+                0.052
+            ],
+            "angle": 0,
+            "content": "092516-5 Cheng et al."
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.722,
+                0.04,
+                0.92,
+                0.053
+            ],
+            "angle": 0,
+            "content": "Phys. Plasmas 24, 092516 (2017)"
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.134,
+                0.072,
+                0.422,
+                0.277
+            ],
+            "angle": 0,
+            "content": "| Angle | Radius | Value |\n|-------|--------|-------|\n| 0°    | 0.0    | -0.04 |\n| 95°   | 0.0    | -0.02 |\n| 190°  | 0.0    | 0.00  |\n| 285°  | 0.0    | 0.02  |\n| 380°  | 0.0    | 0.04  |\n| 475°  | 0.0    | -0.02 |\n| 570°  | 0.0    | -0.04 |\n| 665°  | 0.0    | -0.02 |\n| 760°  | 0.0    | 0.00  |\n| 855°  | 0.0    | 0.02  |\n| 950°  | 0.0    | 0.04  |\n| 1045° | 0.0    | -0.02 |\n| 1140° | 0.0    | -0.04 |\n| 1235° | 0.0    | -0.02 |\n| 1330° | 0.0    | 0.00  |\n| 1425° | 0.0    | 0.02  |\n| 1520° | 0.0    | 0.04  |\n| 1615° | 0.0    | -0.02 |\n| 1710° | 0.0    | -0.04 |\n| 1805° | 0.0    | -0.02 |\n| 1900° | 0.0    | 0.00  |\n| 2005° | 0.0    | 0.02  |\n| 2110° | 0.0    | 0.04  |\n| 2215° | 0.0    | -0.02 |\n| 2310° | 0.0    | -0.04 |\n| 2415° | 0.0    | -0.02 |\n| 2510° | 0.0    | 0.00  |\n| 2615° | 0.0    | 0.02  |\n| 2710° | 0.0    | 0.04  |\n| 2815° | 0.0    | -0.02 |\n| 2910° | 0.0    | -0.04 |\n| 3015° | 0.0    | -0.02 |\n| 3110° | 0.0    | 0.00  |\n| 3215° | 0.0    | 0.02  |\n| 3310° | 0.0    | 0.04  |\n| 3415° | 0.0    | -0.02 |\n| 3510° | 0.0    | -0.04 |\n| 3615° | 0.0    | -0.02 |\n| 3710° | 0.0    | 0.00  |\n| 3815° | 0.0    | 0.02  |\n| 3910° | 0.0    | 0.04  |\n| 4015° | 0.0    | -0.02 |\n| 4110° | 0.0    | -0.04 |\n| 4215° | 0.0    | -0.02 |\n| 4315° | 0.1    | -         |\n| Note: The data is in a ring format with alternating color bands for each direction of rotation.",
+            "sub_type": "other"
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.075,
+                0.29,
+                0.489,
+                0.327
+            ],
+            "angle": 0,
+            "content": "FIG. 6. The evolution of the mode structure. The time point A, B, C corresponds to  \\( 200R_{0}/v_{i} \\) ,  \\( 310R_{0}/v_{i} \\) ,  \\( 375R_{0}/v_{i} \\)  in the video, respectively. Multimedia view: http://doi.org/10.1063/1.5004676.1"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.074,
+                0.342,
+                0.487,
+                0.566
+            ],
+            "angle": 0,
+            "content": "surface. The mode reaches a non-regular oscillation state after saturation with its amplitude being  \\( |e\\phi/T_{e}|=0.075 \\) . The Fourier analysis of the electrostatic potential  \\( \\phi \\)  in Fig. 3(b) shows that a new branch is found around  \\( \\omega\\approx0.2\\omega_{0} \\)  in the BAAE spectral gap besides the BAE frequency branch. In Fig. 2, the BAAE spectral gap resides in a frequency range which is lower than the BAE spectral gap, and these two modes may locate in the same neighboring region of the rational surface with the same dominant mode number. The wavelet analysis in Fig. 4 shows that there are two frequency regions. The lower region falls in the BAAE spectral gap and the higher region falls in the BAE spectral gap. The BAAE frequency branch is clearly evident right after the BAE instability is saturated. This indicates that BAE and BAAE co-exist in the nonlinear stage of our simulations.",
+            "merge_prev": false
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.076,
+                0.58,
+                0.281,
+                0.593
+            ],
+            "angle": 0,
+            "content": "B. Poloidal mode structure"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.074,
+                0.602,
+                0.487,
+                0.736
+            ],
+            "angle": 0,
+            "content": "Then, we choose mode structures at three typical time points for further investigation. In the linear stage (point A in Fig. 4), the mode structure has the same poloidal polarization [Fig. 5(d)] as the pure e-BAE.\\(^{25}\\) In the nonlinear stage (point B in Fig. 4) when BAE's amplitude is nearly minimum in the oscillation process, a new mode branch emerges on the larger radius side of original BAE and it has lower rotation velocity in the \\(\\theta\\) direction than the BAE branch during the evolution of mode structure (Fig. 6). Therefore, we",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.509,
+                0.07,
+                0.922,
+                0.129
+            ],
+            "angle": 0,
+            "content": "can infer that this new branch corresponds to BAAE. In the nonlinear stage (point C in Fig. 4) where BAE's amplitude is predominant again, the mode structure behaves like BAE again.",
+            "merge_prev": true
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.51,
+                0.142,
+                0.714,
+                0.159
+            ],
+            "angle": 0,
+            "content": "C.  \\( \\delta f \\)  and  \\( \\delta^{2}f \\)  in  \\( (E, \\lambda) \\)  space"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.509,
+                0.164,
+                0.923,
+                0.463
+            ],
+            "angle": 0,
+            "content": "Generally, the wave-particle resonance condition \\( ^{56} \\) for low-frequency waves is \\( \\omega - k_{\\parallel}v_{\\parallel} - p\\omega_{t} = 0 \\) for purely passing particles, and \\( \\omega - n\\omega_{pre} - p\\omega_{b} = 0 \\) for deeply trapped particles, where p is an integer number, and \\( \\omega_{t}, \\omega_{b} \\), and \\( \\omega_{pre} \\), are the guiding center transit, bounce, and procession frequency, respectively. The relative strength of resonances can be inferred from the square of the perturbed distribution function of the fast electron \\( \\delta f_{fe}^{2} \\) in the phase space. \\( ^{57,58} \\) \\( \\delta f_{fe}^{2} \\) is a function of the equilibrium constants of motion (E, \\( \\lambda \\)), where E is the guiding center kinetic energy and \\( \\lambda = \\mu B_{0}/E \\) is a measurement of pitch angle. In the linear stage, only the wave-particle resonance for BAE instability is visible in the \\( \\delta f^{2} \\) (Fig. 7(a)] and \\( \\delta f \\) [Fig. 8(a)] plots. In the early nonlinear stage, \\( \\delta f \\) [Fig. 8(b)] does not show BAAE frequency, but \\( \\delta f^{2} \\) [Fig. 7(b)] begins to show up the BAAE frequency. In the late nonlinear stage, the resonance region of BAAE is very clear for both \\( \\delta f^{2} \\) [Fig. 7(c)] and \\( \\delta f \\) [Fig. 8(c)]. The evolution of the phase space corresponds to wavelet analysis results—the co-existence of BAE and BAAE is found in the nonlinear stage.",
+            "merge_prev": false
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.51,
+                0.476,
+                0.791,
+                0.49
+            ],
+            "angle": 0,
+            "content": "V. DISCUSSION AND CONCLUSIONS"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.508,
+                0.498,
+                0.923,
+                0.737
+            ],
+            "angle": 0,
+            "content": "In this work, the co-existence phenomenon of BAE and BAAE is found in the nonlinear simulations by using GTC, which provides a new mechanism for BAAE excitation in the presence of strong damping for BAAE in tokamak. In our simulations, the Fourier analysis and wavelet analysis show that after the saturation of BAE, a new frequency branch in the BAAE spectral gap is observed. Next, the poloidal mode structures are investigated. It is found that in the nonlinear stage, a new mode branch emerges on the larger radius side of the original BAE, and this new mode branch has a lower rotation speed in the  \\( \\theta \\)  direction than the BAE branch during the evolution of mode structure, which is consistent with the frequency analysis. And the phase space structures of the fast electron perturbed distribution function show that a new resonance region corresponding to BAAE frequency appears after saturation of BAE. Therefore, all the",
+            "merge_prev": false
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.107,
+                0.753,
+                0.36,
+                0.907
+            ],
+            "angle": 0,
+            "content": "| λ    | E/Te  | Σδf²(λ, E) |\n|------|-------|------------|\n| 0.0  | 0     | 225.0      |\n| 0.2  | 0     | 208.3      |\n| 0.4  | 0     | 196.9      |\n| 0.6  | 0     | 184.3      |\n| 0.8  | 0     | 172.5      |\n| 1.0  | 150   | 168.8      |\n| 1.2  | 50    | 160.6      |\n| 1.4  | 0     | 152.0      |",
+            "sub_type": "heatmap"
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.371,
+                0.753,
+                0.625,
+                0.908
+            ],
+            "angle": 0,
+            "content": "| λ    | E/Te  | Σδf²(λ, E) |\n|------|-------|------------|\n| 0.0  | 0     | 0.000      |\n| 0.2  | 0     | 0.000      |\n| 0.4  | 0     | 0.000      |\n| 0.6  | 0     | 0.000      |\n| 0.8  | 0     | 0.000      |\n| 1.0  | 50    | 778.1      |\n| 1.2  | 100   | 933.8      |\n| 1.4  | 150   | 1245       |",
+            "sub_type": "heatmap"
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.639,
+                0.753,
+                0.892,
+                0.908
+            ],
+            "angle": 0,
+            "content": "| λ    | E/Te  | Σδf²(λ, E) |\n|------|-------|------------|\n| 0.0  | 0     | 0.000      |\n| 0.2  | 0     | 0.000      |\n| 0.4  | 0     | 0.000      |\n| 0.6  | 0     | 0.000      |\n| 0.8  | 50    | 165.0      |\n| 1.0  | 150   | 330.0      |\n| 1.2  | 50    | 495.0      |\n| 1.4  | 0     | 660.0      |\n| 1.6  | 0     | 825.0      |\n| 1.8  | 0     | 990.0      |\n| 2.0  | 0     | 1155.0     |\n| 2.2  | 0     | 1320.0     |",
+            "sub_type": "heatmap"
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.075,
+                0.919,
+                0.921,
+                0.945
+            ],
+            "angle": 0,
+            "content": "FIG. 7. Phase space  \\( (E, \\lambda) \\)  structures of  \\( \\delta f_{fe}^{2} \\) . Dot lines are the wave-particle resonance lines for trapped particles processional frequency  \\( \\omega_{BAE} = \\omega_{d} = n\\omega_{pre} \\) . Dotted-dashed lines are the resonance lines for trapped particles processional frequency  \\( \\omega_{BAAE} = \\omega_{d} = n\\omega_{pre} \\) . Time steps  \\( (a)-(c) \\)  are labeled as A–C in Fig. 4."
+        },
+        {
+            "type": "aside_text",
+            "bbox": [
+                0.971,
+                0.455,
+                0.986,
+                0.548
+            ],
+            "angle": 90,
+            "content": "30 May 2026 05:51:23"
+        }
+    ],
+    [
+        {
+            "type": "header",
+            "bbox": [
+                0.078,
+                0.04,
+                0.138,
+                0.052
+            ],
+            "angle": 0,
+            "content": "092516-6"
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.16,
+                0.04,
+                0.235,
+                0.053
+            ],
+            "angle": 0,
+            "content": "Cheng et al."
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.722,
+                0.04,
+                0.92,
+                0.053
+            ],
+            "angle": 0,
+            "content": "Phys. Plasmas 24, 092516 (2017)"
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.107,
+                0.071,
+                0.368,
+                0.228
+            ],
+            "angle": 0,
+            "content": "| λ    | E/Te | Σδf     |\n|------|------|---------|\n| 1.0  | 150  | 260.0   |\n| 1.2  | 50   | 173.5   |\n| 1.4  | 0    | 87.00   |",
+            "sub_type": "scatter"
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.387,
+                0.073,
+                0.631,
+                0.221
+            ],
+            "angle": 0,
+            "content": "| X Range | Y Range | Value |\n|---------|---------|-------|\n| 0.0-0.8 | 0-150   | -490.0 |\n| 0.8-1.2 | 0-150   | -270.0 |\n| 1.2-1.4 | 0-150   | -50.00 |\n| 1.2-1.4 | 50-150  | 170.0 |\n| 1.2-1.4 | 50-150  | 390.0 |\n| 1.2-1.4 | 50-150  | 610.0 |\n| 1.2-1.4 | 50-150  | 830.0 |\n| 1.2-1.4 | 50-150  | 1050.0 |\n| 1.2-1.4 | 50-150  | 1270.0 |",
+            "sub_type": "heatmap"
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.635,
+                0.072,
+                0.895,
+                0.229
+            ],
+            "angle": 0,
+            "content": "| λ    | E/Te | Σδf(λ, E) |\n|------|------|-----------|\n| 0.0  | 0    | -590.0    |\n| 0.2  | 0    | -355.0    |\n| 0.4  | 0    | -120.0    |\n| 0.6  | 0    | 115.0     |\n| 0.8  | 0    | 350.0     |\n| 1.0  | 150  | 585.0     |\n| 1.2  | 100  | 820.0     |\n| 1.4  | 50   | 1055.0    |\n| 1.6  | 25   | 1290.0    |",
+            "sub_type": "heatmap"
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.074,
+                0.24,
+                0.921,
+                0.266
+            ],
+            "angle": 0,
+            "content": "FIG. 8. Phase space  \\( (E, \\lambda) \\)  structures of  \\( \\delta f_{fe} \\) . Dot lines are the wave-particle resonance lines for trapped particles processional frequency  \\( \\omega_{BAE} = \\omega_{d} = n\\omega_{pre} \\) . Dotted-dashed lines are resonance lines for trapped particles processional frequency  \\( \\omega_{BAAE} = \\omega_{d} = n\\omega_{pre} \\) . Time steps  \\( (a)-(c) \\)  are labeled as A–C in Fig. 4."
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.074,
+                0.281,
+                0.486,
+                0.326
+            ],
+            "angle": 0,
+            "content": "above related aspects suggest that the new mode emerging in our nonlinear simulations is a BAAE branch, nonlinearly co-existing with the BAE branch.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.074,
+                0.326,
+                0.487,
+                0.538
+            ],
+            "angle": 0,
+            "content": "In addition, we change the profiles and successfully repeat the co-existence phenomenon, which indicates that there should be a certain physical mechanism. One possible intuitive idea is that the free energy excites BAAE instability after BAE absorbing enough free energy and being saturated. The latter is dominant at the beginning. Furthermore, the co-existence phenomenon is also found in the fast ion driven cases, which is not discussed in this paper. The co-existence of BAE and BAAE has been discussed and investigated through mode structures and phase space structures. This work has setup a useful case that can be used to investigate the nonlinear physics of the mode-mode coupling and mode overlap, which may lead to enhancement of particle, moment, and energy transport and will be presented in the near future.",
+            "merge_prev": false
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.076,
+                0.551,
+                0.251,
+                0.565
+            ],
+            "angle": 0,
+            "content": "ACKNOWLEDGMENTS"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.074,
+                0.574,
+                0.489,
+                0.862
+            ],
+            "angle": 0,
+            "content": "Authors gratefully acknowledge the useful discussions with Wei Chen, Xuantong Ding, Liming Yu, Yaqi Liu, Huashen Zhang, and Chenxi Zhang. This work was supported by the China National Magnetic Confinement Fusion Science Program under Grant Nos. 2013GB111003 and 2013GB112011, the National Natural Science Foundation of China under Grant Nos. 11675257 and 11675256, the Strategic Priority Research Program of Chinese Academy of Sciences under Grant No. XDB16010300, the Key Research Program of Frontier Science of Chinese Academy of Sciences under Grant No. QYZDJ-SSW-SYS016, and the External Cooperation Program of Chinese Academy of Sciences under Grant No. 112111KYSB20160039. This research used resources of the National Supercomputer Center in Tianjin (NSCC-TJ), the Oak Ridge Leadership Computing Facility at Oak Ridge National Laboratory (OLCF) (DOE Contract No. DE-AC05-00OR22725), and the National Energy Research Scientific Computing Center (NERSC) (DOE Contract No. DE-AC02-05CH11231).",
+            "merge_prev": false
+        },
+        {
+            "type": "list",
+            "bbox": [
+                0.08,
+                0.882,
+                0.486,
+                0.944
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.081,
+                0.882,
+                0.414,
+                0.895
+            ],
+            "angle": 0,
+            "content": "\\( ^{1} \\) G. Y. Fu and J. W. Van Dam, Phys. Fluids B 1, 1949 (1989)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.083,
+                0.896,
+                0.486,
+                0.918
+            ],
+            "angle": 0,
+            "content": "\\( ^{2} \\) W. W. Heidbrink, E. J. Strait, M. S. Chu, and A. D. Turnbull, Phys. Rev. Lett. 71, 855 (1993)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.084,
+                0.919,
+                0.487,
+                0.944
+            ],
+            "angle": 0,
+            "content": "\\( ^{3} \\) W. W. Heidbrink, E. Ruskov, E. M. Carolipio, J. Fang, M. A. van Zeeland, and R. A. James, Phys. Plasmas 6, 1147 (1999)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.511,
+                0.279,
+                0.922,
+                0.304
+            ],
+            "angle": 0,
+            "content": "\\( ^{4} \\) H. L. Berk, D. N. Borba, B. N. Breizman, S. D. Pinches, and S. E. Sharapov, Phys. Rev. Lett. 87, 185002 (2001)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.516,
+                0.305,
+                0.921,
+                0.327
+            ],
+            "angle": 0,
+            "content": "\\( ^{5} \\) B. N. Breizman, H. L. Berk, M. S. Pekker, S. D. Pinches, and S. E. Sharapov, Phys. Plasmas 10, 3649 (2003)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.517,
+                0.328,
+                0.921,
+                0.351
+            ],
+            "angle": 0,
+            "content": "\\( ^{6} \\) N. N. Gorelenkov, H. L. Berk, E. Fredrickson, S. E. Sharapov, and JET EFDA Contributors, Phys. Lett. A 370, 70 (2007)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.517,
+                0.352,
+                0.921,
+                0.399
+            ],
+            "angle": 0,
+            "content": "\\( ^{7} \\) N. N. Gorelenkov, H. L. Berk, N. A. Crocker, E. D. Fredrickson, S. Kaye, S. Kubota, H. Park, W. Peebles, S. A. Sabbagh, S. E. Sharapov, D. Stutmat, K. Tritz, F. M. Levinton, H. Yuh, and the NSTX Team and JET EFDA Contributors, Plasma Phys. Controlled Fusion 49, B371 (2007)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.517,
+                0.399,
+                0.921,
+                0.422
+            ],
+            "angle": 0,
+            "content": "\\( ^{8} \\) E. J. Strait, W. W. Heidbrink, A. D. Turnbull, M. S. Chu, and H. H. Duong, Nucl. Fusion 33, 1849 (1993)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.517,
+                0.423,
+                0.921,
+                0.457
+            ],
+            "angle": 0,
+            "content": "\\( ^{9} \\) M. Podestà, R. E. Bell, N. A. Crocker, E. D. Fredrickson, N. N. Gorelenkov, W. W. Heidbrink, S. Kubota, B. P. LeBlanc, and H. Yuh, Nucl. Fusion 51, 063035 (2011)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.514,
+                0.458,
+                0.921,
+                0.517
+            ],
+            "angle": 0,
+            "content": "\\( ^{10} \\) M. Garcia-Munoz, I. G. J. Classen, B. Geiger, W. W. Heidbrink, M. A. Van Zeeland, S. Äkäslompolo, R. Bilato, V. Bobkov, M. Brambilla, G. D. Conway, S. D. Graça, V. Igochine, P. Lauber, N. Luhmann, M. Maraschek, F. Meo, H. Park, M. Schneller, G. Tardini, and the ASDEX Upgrade Team, Nucl. Fusion 51, 103013 (2011)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.514,
+                0.518,
+                0.921,
+                0.54
+            ],
+            "angle": 0,
+            "content": "\\( ^{11} \\) M. S. Chu, J. M. Greene, L. L. Lao, A. D. Turnbull, and M. S. Chance, Phys. Fluids B 4, 3713 (1992)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.514,
+                0.541,
+                0.921,
+                0.564
+            ],
+            "angle": 0,
+            "content": "\\( ^{12} \\) F. Zonca, L. Chen, and R. A. Santoro, Plasma Phys. Controlled Fusion 38, 2011 (1996)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.514,
+                0.565,
+                0.921,
+                0.587
+            ],
+            "angle": 0,
+            "content": "\\( ^{13} \\) B. N. Breizman, M. S. Pekker, and S. E. Sharapov, Phys. Plasmas 12, 112506 (2005)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.514,
+                0.588,
+                0.921,
+                0.647
+            ],
+            "angle": 0,
+            "content": "\\( ^{14} \\) R. Nazikian, Z. Chang, E. D. Fredrickson, E. Mazzucato, S. H. Batha, R. Bell, R. Budny, C. E. Bush, C. Z. Cheng, A. Janos, F. Levinton, J. Manickam, D. K. Mansfield, H. K. Park, G. Rewoldt, S. Sabbagh, E. J. Synakowski, W. Tang, G. Taylor, and L. E. Zakharov, Phys. Plasmas 3, 593 (1996)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.514,
+                0.647,
+                0.921,
+                0.682
+            ],
+            "angle": 0,
+            "content": "\\( ^{15} \\) P. Buratti, P. Smeulders, F. Zonca, S. V. Annibaldi, M. D. Benedetti, H. Kroegler, G. Regnoli, O. Tudisco, and the FTU-Team, Nucl. Fusion 45, 1446 (2005)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.514,
+                0.683,
+                0.921,
+                0.718
+            ],
+            "angle": 0,
+            "content": "\\( ^{16} \\) W. Chen, X. Q. Ji, Q. W. Yang, X. T. Ding, Y. Liu, B. B. Feng, Y. Huang, W. Li, Y. Zhou, J. Zhou, X. M. Song, L. C. Li, X. R. Duan, and the HL-2A Team, J. Phys. Soc. Jpn. 79, 044501 (2010)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.514,
+                0.718,
+                0.921,
+                0.754
+            ],
+            "angle": 0,
+            "content": "\\( ^{17} \\) C. Nguyen, X. Garbet, R. Sabot, L. G. Eriksson, M. Goniche, P. Maget, V. Basiuk, J. Decker, D. Elbeze, T. A. Huysmans, A. Macor, J. L. Segui, and M. Schneider, Plasma Phys. Controlled Fusion 51, 095002 (2009)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.514,
+                0.755,
+                0.921,
+                0.777
+            ],
+            "angle": 0,
+            "content": "\\( ^{18} \\) H. S. Zhang, Z. Lin, and I. Holod, Phys. Rev. Lett. 109, 025001 (2012)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.514,
+                0.778,
+                0.921,
+                0.8
+            ],
+            "angle": 0,
+            "content": "\\( ^{19} \\) X. Wang, S. Briguglio, L. Chen, C. Di Troia, G. Fogaccia, G. Vlad, and F. Zonca, Phys. Rev. E 86, 045401 (2012)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.514,
+                0.801,
+                0.921,
+                0.824
+            ],
+            "angle": 0,
+            "content": "\\( ^{20} \\) W. Park, E. V. Belova, G. Y. Fu, X. Z. Tang, H. R. Strauss, and L. E. Sugiyama, Phys. Plasmas 6, 1796 (1999)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.514,
+                0.825,
+                0.921,
+                0.86
+            ],
+            "angle": 0,
+            "content": "\\( ^{21} \\) K. L. Wong, M. S. Chu, T. C. Luce, C. C. Petty, P. A. Politzer, R. Prater, L. Chen, R. W. Harvey, M. E. Austin, L. C. Johnson, R. J. La Haye, and R. T. Snider, Phys. Rev. Lett. 85, 996 (2000)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.514,
+                0.861,
+                0.921,
+                0.895
+            ],
+            "angle": 0,
+            "content": "\\( ^{22} \\) X. T. Ding, Y. Liu, G. C. Guo, E. Y. Wang, K. L. Wong, L. W. Yan, J. Q. Dong, J. Y. Cao, Y. Zhou, J. Rao, Y. Yuan, H. Xia, Y. Liu, and the HL-1M Group, Nucl. Fusion 42, 491 (2002)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.514,
+                0.895,
+                0.921,
+                0.943
+            ],
+            "angle": 0,
+            "content": "\\( ^{23} \\) W. Chen, X. T. Ding, Q. W. Yang, Y. Liu, X. Q. Ji, Y. P. Zhang, J. Zhou, G. L. Yuan, H. J. Sun, W. Li, Y. Zhou, Y. Huang, J. Q. Dong, B. B. Feng, X. M. Song, Z. B. Shi, Z. T. Liu, X. Y. Song, L. C. Li, X. R. Duan, Y. Liu, and HL-2A Team, Phys. Rev. Lett. 105, 185004 (2010)."
+        },
+        {
+            "type": "aside_text",
+            "bbox": [
+                0.971,
+                0.455,
+                0.986,
+                0.548
+            ],
+            "angle": 90,
+            "content": "30 May 2026 05:51:23"
+        }
+    ],
+    [
+        {
+            "type": "header",
+            "bbox": [
+                0.078,
+                0.04,
+                0.234,
+                0.053
+            ],
+            "angle": 0,
+            "content": "092516-7 Cheng et al."
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.722,
+                0.04,
+                0.92,
+                0.053
+            ],
+            "angle": 0,
+            "content": "Phys. Plasmas 24, 092516 (2017)"
+        },
+        {
+            "type": "list",
+            "bbox": [
+                0.076,
+                0.067,
+                0.489,
+                0.446
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.077,
+                0.068,
+                0.486,
+                0.117
+            ],
+            "angle": 0,
+            "content": "\\( ^{24} \\) W. Chen, X. T. Ding, Y. Liu, Q. W. Yang, X. Q. Ji, G. L. Yuan, Y. P. Zhang, M. Isobe, Y. B. Dong, Y. Huang, J. Zhou, Y. Zhou, W. Li, B. B. Feng, X. M. Song, J. Q. Dong, Z. B. Shi, X. R. Duan, and HL-2A Team, Nucl. Fusion 51, 063010 (2011)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.078,
+                0.117,
+                0.486,
+                0.14
+            ],
+            "angle": 0,
+            "content": "\\( ^{25} \\) J. Y. Cheng, W. L. Zhang, Z. Lin, I. Holod, D. Li, Y. Chen, and J. T. Cao, Phys. Plasmas 23, 052504 (2016)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.078,
+                0.14,
+                0.486,
+                0.175
+            ],
+            "angle": 0,
+            "content": "\\( ^{26} \\) N. N. Gorelenkov, M. A. Van Zeeland, H. L. Berk, N. A. Crocker, D. Darrow, E. Fredrickson, G. Y. Fu, W. W. Heidbrink, J. Menard, and R. Nazikian, Phys. Plasmas 16, 056107 (2009)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.078,
+                0.176,
+                0.392,
+                0.188
+            ],
+            "angle": 0,
+            "content": "\\( ^{27} \\) L. Chen and F. Zonca, Phys. Plasmas 24, 072511 (2017)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.078,
+                0.188,
+                0.486,
+                0.211
+            ],
+            "angle": 0,
+            "content": "\\( ^{28} \\) D. S. Darrow, E. D. Fredrickson, N. N. Gorelenkov, A. L. Roquemore, and K. Shinohara, Nucl. Fusion 48, 084004 (2008)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.078,
+                0.211,
+                0.486,
+                0.245
+            ],
+            "angle": 0,
+            "content": "\\( ^{29} \\) D. Curran, P. Lauber, P. J. Mc Carthy, S. da Graca, V. Igochine, and the ASDEX Upgrade Team, Plasma Phys. Controlled Fusion 54, 055001 (2012)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.078,
+                0.245,
+                0.486,
+                0.269
+            ],
+            "angle": 0,
+            "content": "\\( ^{30} \\) M. Isobe, K. Ogawa, A. Shimizu, M. Osakabe, S. Kubo, K. Toi, and the LHD Experiment Group, Plasma Sci. Technol. 17, 276 (2015)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.078,
+                0.269,
+                0.486,
+                0.304
+            ],
+            "angle": 0,
+            "content": "\\( ^{31} \\) C. B. Deng, D. L. Brower, B. N. Breizman, D. A. Spong, A. F. Almagri, D. T. Anderson, F. S. B. Anderson, W. X. Ding, W. Guttenfelder, K. M. Likin, and J. N. Talmadge, Phys. Rev. Lett. 103, 025003 (2009)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.078,
+                0.304,
+                0.486,
+                0.34
+            ],
+            "angle": 0,
+            "content": "\\( ^{32} \\) S. R. Haskey, B. D. Blackwell, C. Nuhrenberg, A. Konies, J. Bertram, C. Michael, M. J. Hole, and J. Howard, Plasma Phys. Controlled Fusion 57, 095011 (2015)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.078,
+                0.34,
+                0.486,
+                0.363
+            ],
+            "angle": 0,
+            "content": "\\( ^{33} \\) H. S. Zhang, Y. Q. Liu, Z. Lin, and W. L. Zhang, Phys. Plasmas 23, 042510 (2016)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.078,
+                0.363,
+                0.486,
+                0.387
+            ],
+            "angle": 0,
+            "content": "\\( ^{34} \\) Y. Q. Liu, Z. Lin, H. S. Zhang, and W. L. Zhang, Nucl. Fusion 57, 114001 (2017)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.078,
+                0.387,
+                0.486,
+                0.41
+            ],
+            "angle": 0,
+            "content": "\\( ^{35} \\) F. Zonca, A. Biancalani, I. Chavdarovski, L. Chen, C. Di Troia, and X. Wang, J. Phys.: Conf. Ser. 260, 012022 (2010)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.078,
+                0.41,
+                0.426,
+                0.422
+            ],
+            "angle": 0,
+            "content": "\\( ^{36} \\) D. Y. Eremin and A. Könies, Phys. Plasmas 17, 012108 (2010)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.078,
+                0.422,
+                0.44,
+                0.434
+            ],
+            "angle": 0,
+            "content": "37I. Chavdarovski1 and F. Zonca, Phys. Plasmas 21, 052506 (2014)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.078,
+                0.434,
+                0.461,
+                0.446
+            ],
+            "angle": 0,
+            "content": "\\( ^{38} \\) N. N. Gorelenkov and W. W. Heidbrink, Nucl. Fusion 42, 150 (2002)."
+        },
+        {
+            "type": "list",
+            "bbox": [
+                0.508,
+                0.065,
+                0.923,
+                0.447
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.511,
+                0.068,
+                0.921,
+                0.093
+            ],
+            "angle": 0,
+            "content": "\\( ^{39} \\) C. Z. Cheng, N. N. Gorelenkov, and C. T. Hsu, Nucl. Fusion 35, 1639 (1995)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.512,
+                0.093,
+                0.827,
+                0.105
+            ],
+            "angle": 0,
+            "content": "\\( ^{40} \\) See www.iter.org for improvement of device parameters."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.512,
+                0.105,
+                0.921,
+                0.128
+            ],
+            "angle": 0,
+            "content": "\\( ^{41} \\) Z. Lin, T. S. Hahm, W. W. Lee, W. M. Tang, and R. B. White, Science 281, 1835 (1998)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.512,
+                0.128,
+                0.921,
+                0.152
+            ],
+            "angle": 0,
+            "content": "\\( ^{42} \\) I. Holod, W. L. Zhang, Y. Xiao, and Z. Lin, Phys. Plasmas 16, 122307 (2009)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.512,
+                0.152,
+                0.921,
+                0.175
+            ],
+            "angle": 0,
+            "content": "\\( ^{43} \\) Y. Xiao, I. Holod, Z. X. Wang, Z. Lin, and T. G. Zhang, Phys. Plasmas 22, 022516 (2015)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.512,
+                0.176,
+                0.906,
+                0.188
+            ],
+            "angle": 0,
+            "content": "\\( ^{44} \\) W. L. Zhang, Z. Lin, and L. Chen, Phys. Rev. Lett. 101, 095001 (2008)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.512,
+                0.188,
+                0.827,
+                0.199
+            ],
+            "angle": 0,
+            "content": "\\( ^{45} \\) Y. Xiao and Z. Lin, Phys. Rev. Lett. 103, 085004 (2009)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.512,
+                0.199,
+                0.921,
+                0.222
+            ],
+            "angle": 0,
+            "content": "\\( ^{46} \\) W. L. Zhang, I. Holod, Z. Lin, and Y. Xiao, Phys. Plasmas 19, 022507 (2012)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.512,
+                0.222,
+                0.921,
+                0.245
+            ],
+            "angle": 0,
+            "content": "\\( ^{47} \\) J. McClenaghan, Z. Lin, I. Holod, W. J. Deng, and Z. X. Wang, Phys. Plasmas 21, 122519 (2014)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.512,
+                0.245,
+                0.921,
+                0.269
+            ],
+            "angle": 0,
+            "content": "\\( ^{48} \\) D. J. Liu, W. L. Zhang, J. McClenaghan, J. Q. Wang, and Z. Lin, Phys. Plasmas 21, 122520 (2014)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.512,
+                0.269,
+                0.921,
+                0.293
+            ],
+            "angle": 0,
+            "content": "\\( ^{49} \\) A. Kuley, Z. Lin, J. Bao, X. S. Wei, Y. Xiao, W. L. Zhang, G. Y. Sun, and N. J. Fisch, Phys. Plasmas 22, 102515 (2015)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.512,
+                0.293,
+                0.921,
+                0.316
+            ],
+            "angle": 0,
+            "content": "\\( ^{50} \\) J. Bao, Z. Lin, A. Kuley, and Z. X. Lu, Plasma Phys. Controlled Fusion 56, 095020 (2014)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.512,
+                0.316,
+                0.857,
+                0.328
+            ],
+            "angle": 0,
+            "content": "\\( ^{51} \\) A. J. Brizard and T. S. Hahm, Rev. Mod. Phys. 79, 421 (2007)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.512,
+                0.328,
+                0.792,
+                0.339
+            ],
+            "angle": 0,
+            "content": "\\( ^{52} \\) Z. Lin and L. Chen, Phys. Plasmas 8, 1447 (2001)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.512,
+                0.339,
+                0.764,
+                0.351
+            ],
+            "angle": 0,
+            "content": "\\( ^{53} \\) W. W. Lee, J. Comput. Phys. 72, 243 (1987)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.512,
+                0.351,
+                0.806,
+                0.363
+            ],
+            "angle": 0,
+            "content": "\\( ^{54} \\) Z. Lin and W. W. Lee, Phys. Rev. E 52, 5646 (1995)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.512,
+                0.363,
+                0.921,
+                0.387
+            ],
+            "angle": 0,
+            "content": "\\( ^{55} \\) W. Deng, Z. Lin, I. Holod, Z. Wang, Y. Xiao, and H. Zhang, Nucl. Fusion 52, 043006 (2012)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.512,
+                0.387,
+                0.921,
+                0.409
+            ],
+            "angle": 0,
+            "content": "\\( ^{56} \\) L. Chen, J. Geophys. Res. 104, 2421, doi:10.1029/1998JA900051 (1999)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.512,
+                0.409,
+                0.833,
+                0.422
+            ],
+            "angle": 0,
+            "content": "\\( ^{57} \\) H. S. Zhang and Z. Lin, Phys. Plasmas 17, 072502 (2010)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.512,
+                0.422,
+                0.921,
+                0.446
+            ],
+            "angle": 0,
+            "content": "\\( ^{58} \\) H. S. Zhang, Z. Lin, W. Deng, I. Holod, Z. X. Wang, Y. Xiao, and W. L. Zhang, Phys. Plasmas 20, 012510 (2013)."
+        },
+        {
+            "type": "aside_text",
+            "bbox": [
+                0.971,
+                0.455,
+                0.986,
+                0.547
+            ],
+            "angle": 90,
+            "content": "30 May 2026 05:51:23"
+        }
+    ]
+]

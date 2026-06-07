@@ -1,0 +1,4406 @@
+[
+    {
+        "type": "text",
+        "text": "Gyrokinetic simulation model for kinetic magnetohydrodynamic processes in magnetized plasmas ",
+        "text_level": 1,
+        "bbox": [
+            60,
+            157,
+            643,
+            226
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "To cite this article: W. Deng  2012  52 023005 ",
+        "bbox": [
+            60,
+            241,
+            438,
+            254
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "View the article online for updates and enhancements. ",
+        "bbox": [
+            60,
+            296,
+            389,
+            309
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "You may also like ",
+        "text_level": 1,
+        "bbox": [
+            673,
+            131,
+            836,
+            149
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Quantifying the role of higher orderneoclassical corrections to gyrokinetics in tokamak plasmas A V Dudkovskaia, J W Connor, D Dickinson et al. ",
+        "bbox": [
+            699,
+            157,
+            927,
+            205
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Dynamics of reversed shear Alfvéneigenmode and energetic particles during current ramp-up Tao Wang, Zhiyong Qiu, Fulvio Zonca et al. ",
+        "bbox": [
+            699,
+            213,
+            927,
+            261
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Computation of turbulence in magneticallyconfined plasmas Bruce D Scott ",
+        "bbox": [
+            699,
+            269,
+            931,
+            299
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            62,
+            43,
+            115,
+            74
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "header",
+        "text": "IAEA ",
+        "bbox": [
+            65,
+            76,
+            112,
+            89
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "header",
+        "text": "nuclear fusion ",
+        "bbox": [
+            114,
+            43,
+            278,
+            90
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "footer",
+        "text": "This content was downloaded from IP address 162.105.13.28 on 30/05/2026 at 08:22 ",
+        "bbox": [
+            242,
+            938,
+            754,
+            950
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Gyrokinetic simulation model for kinetic magnetohydrodynamic processes in magnetized plasmas ",
+        "text_level": 1,
+        "bbox": [
+            97,
+            124,
+            875,
+            227
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "W. Deng1, Z. Lin1,2,a and I. Holod1 ",
+        "bbox": [
+            95,
+            249,
+            381,
+            267
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "list",
+        "sub_type": "text",
+        "list_items": [
+            "1 Department of Physics and Astronomy, University of California, Irvine, CA 92697, USA ",
+            "2 Fusion Simulation Center, Peking University, Beijing 100871, People’s Republic of China "
+        ],
+        "bbox": [
+            95,
+            275,
+            626,
+            302
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "E-mail: zhihongl@uci.edu ",
+        "bbox": [
+            95,
+            306,
+            257,
+            319
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Received 17 October 2011, accepted for publication 16 December 2011 ",
+        "bbox": [
+            95,
+            329,
+            603,
+            344
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Published 12 January 2012 ",
+        "bbox": [
+            95,
+            344,
+            292,
+            357
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Online at stacks.iop.org/NF/52/023005 ",
+        "bbox": [
+            95,
+            357,
+            374,
+            370
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Abstract ",
+        "text_level": 1,
+        "bbox": [
+            95,
+            381,
+            168,
+            393
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A nonlinear gyrokinetic simulation model incorporating equilibrium current has been formulated for studying kinetic magnetohydrodynamic processes in magnetized plasmas. This complete formulation enables gyrokinetic simulation of both pressure-gradient-driven and current-driven instabilities as well as their nonlinear interactions in multiscale simulations. The gyrokinetic simulation model recovers the ideal magnetohydrodynamic theory in the linear long wavelength regime including ideal and kinetic ballooning modes, kink modes and shear Alfven waves. The ´ implementation of this model in the global gyrokinetic particle code has been verified for the simulation of the effects of equilibrium current on the reversed shear Alfven eigenmode in tokamaks. ´ ",
+        "bbox": [
+            95,
+            394,
+            905,
+            491
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "1. Introduction ",
+        "text_level": 1,
+        "bbox": [
+            97,
+            541,
+            218,
+            554
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Gyrokinetic simulation is useful for studying drift wave instabilities and kinetic magnetohydrodynamic (MHD) modes, such as interchange modes, kink modes and shear Alfven´ waves excited by energetic particles, where kinetic effects are important. With a recent electromagnetic upgrade [1], the global gyrokinetic toroidal code (GTC) [2] has been successfully applied to the simulations of various Alfven eigenmodes in tokamaks including toroidal Alfv ´ en´ eigenmodes (TAEs) [3], reversed shear Alfven eigenmodes ´ (RSAEs) [4] and beta-induced Alfven eigenmodes (BAEs) ´ [5]. Previous gyrokinetic simulations treat only pressuredriven instabilities. In this work we further extend the formulation of the gyrokinetic simulation model in GTC to include equilibrium current, which affects the existence condition of RSAE [4, 6] and excites current-driven modes such as the kink mode [7]. Nonlinear electron effects are also added in the electron continuity equation [1], which enables fully nonlinear electromagnetic simulations. In the linear and long wavelength limit, this gyrokinetic formulation is shown to reduce to the ideal MHD theory. The implementation of the equilibrium current is verified in RSAE simulations by comparing with the analytic theory. ",
+        "bbox": [
+            95,
+            567,
+            495,
+            865
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "This paper first presents the nonlinear gyrokinetic formulation with equilibrium current in section 2. Then the ",
+        "bbox": [
+            95,
+            866,
+            494,
+            892
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "formulation in the linear long wavelength limit is shown to reduce to the ideal MHD theory in section 3. The verification of the implementation of the equilibrium current in RSAE simulations is shown in section 4. The conclusions are given in section 5. ",
+        "bbox": [
+            505,
+            541,
+            905,
+            609
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "2. Nonlinear gyrokinetic formulation with equilibrium current ",
+        "text_level": 1,
+        "bbox": [
+            505,
+            636,
+            826,
+            665
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "In this gyrokinetic formulation used in GTC, the ions are described by the gyrokinetic equation [8]. Although GTC can do both δf and full-f simulations, in this work only δf simulation is considered. With quantities decomposed into equilibrium and perturbed components, and the parallel perturbed magnetic field δB\u0001 ignored for low-β plasmas, the gyrokinetic equation reads ",
+        "bbox": [
+            505,
+            678,
+            905,
+            778
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left(\\partial_ {t} + \\dot {\\boldsymbol {X}} \\cdot \\nabla + \\dot {v} _ {\\parallel} \\partial_ {v _ {\\parallel}}\\right) \\left[ f _ {0} (\\boldsymbol {X}, \\mu , v _ {\\parallel}) + \\delta f (\\boldsymbol {X}, \\mu , v _ {\\parallel}, t) \\right] = 0, \\tag {1}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            507,
+            785,
+            904,
+            818
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\dot {\\boldsymbol {X}} = v _ {\\parallel} \\frac {\\boldsymbol {B} _ {0} + \\langle \\delta \\boldsymbol {B} \\rangle_ {\\mathrm{c}}}{B _ {0}} + \\underbrace {\\frac {c \\boldsymbol {b} _ {0} \\times \\nabla \\langle \\phi \\rangle_ {\\mathrm{c}}}{B _ {0}}} _ {\\langle \\boldsymbol {v} _ {E} \\rangle_ {\\mathrm{c}}} + \\underbrace {\\frac {v _ {\\parallel} ^ {2}}{\\Omega} \\nabla \\times \\boldsymbol {b} _ {0}} _ {\\boldsymbol {v} _ {\\mathrm{c}}}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            507,
+            820,
+            823,
+            868
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n+ \\underbrace {\\frac {\\mu}{m \\Omega} \\boldsymbol {b} _ {0} \\times \\nabla B _ {0}} _ {v _ {\\mathrm{g}}}, \\tag {2}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            544,
+            870,
+            904,
+            912
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "header",
+        "text": "IOP PUBLISHING and INTERNATIONAL ATOMIC ENERGY AGENCY ",
+        "bbox": [
+            97,
+            77,
+            421,
+            89
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "header",
+        "text": "NUCLEAR FUSION ",
+        "bbox": [
+            811,
+            78,
+            904,
+            89
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "header",
+        "text": "Nucl. Fusion 52 (2012) 023005 (11pp) ",
+        "bbox": [
+            95,
+            93,
+            302,
+            105
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "header",
+        "text": "doi:10.1088/0029-5515/52/2/023005 ",
+        "bbox": [
+            710,
+            93,
+            904,
+            105
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "page_footnote",
+        "text": "a Author to whom any correspondence should be addressed. ",
+        "bbox": [
+            95,
+            901,
+            406,
+            913
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "footer",
+        "text": "0029-5515/12/023005+11\\$33.00 ",
+        "bbox": [
+            97,
+            925,
+            270,
+            936
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "page_number",
+        "text": "1 ",
+        "bbox": [
+            495,
+            926,
+            505,
+            936
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "footer",
+        "text": "© 2012 IAEA, Vienna Printed in the UK & the USA ",
+        "bbox": [
+            621,
+            925,
+            904,
+            936
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\dot {v} _ {\\parallel} = - \\frac {1}{m} \\frac {\\boldsymbol {B} _ {0} + \\frac {B _ {0} v _ {\\parallel}}{\\Omega} \\nabla \\times \\boldsymbol {b} _ {0} + \\langle \\delta \\boldsymbol {B} \\rangle_ {\\mathrm{c}}}{B _ {0}} \\cdot (\\mu \\nabla B _ {0} + Z \\nabla \\langle \\phi \\rangle_ {\\mathrm{c}}) \\\\ - \\frac {Z}{m c} \\partial_ {t} \\langle A _ {\\parallel} \\rangle_ {c}, \\tag {3} \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            95,
+            99,
+            492,
+            161
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "where $f _ { 0 }$ and $\\delta f$ denote the equilibrium and the perturbed distribution function, respectively; X, v\u0001, µ, m, Z and \u0005 denote the gyro-centre position, the parallel velocity, the magnetic moment, the mass, the electric charge and the cyclotron angular frequency, respectively; $B _ { 0 } ,$ , δB, $\\phi$ and $A _ { \\parallel }$ denote the equilibrium and the perturbed magnetic field, the electrostatic potential and the parallel vector potential, respectively; $b _ { 0 } \\equiv B _ { 0 } / B _ { 0 } ; v _ { E } , v _ { c }$ and $v _ { \\mathrm { g } }$ denote the $\\mathbfcal { E } \\times \\mathbfcal { B }$ drift velocity, the curvature drift velocity and the grad-B drift velocity, respectively; c and t denote the light speed and the time, respectively; ",
+        "bbox": [
+            95,
+            162,
+            492,
+            309
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\langle \\cdot \\rangle_ {\\mathrm{c}} \\equiv \\int \\frac {\\mathrm{d} \\vartheta_ {\\mathrm{c}}}{2 \\pi} \\mathrm{d} x \\delta (X + \\rho - x) \\tag {4}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            193,
+            317,
+            492,
+            346
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "denotes gyro-averaging with $\\vartheta _ { \\mathrm { c } }$ , x and $\\rho$ being the gyro-phase angle, the particle position and the gyro-radius vector. Here zero equilibrium electric field $( \\phi _ { 0 } = 0 )$ ) and time-independent equilibrium magnetic field $( \\partial _ { t } A _ { \\parallel 0 } = 0 )$ are assumed, so φ and $A _ { \\parallel }$ are used to denote the perturbed potentials including the zonal and nonzonal components: ",
+        "bbox": [
+            95,
+            351,
+            492,
+            432
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\phi = \\phi_ {0 0} + \\delta \\phi , \\quad A _ {\\parallel} = A _ {\\parallel 0 0} + \\delta A _ {\\parallel}, \\tag {5}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            166,
+            441,
+            492,
+            456
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "where φ00 and $\\scriptstyle A _ { \\parallel 0 0 }$ are zonal components, and δφ and $\\delta A _ { \\parallel }$ are nonzonal components. ",
+        "bbox": [
+            95,
+            464,
+            492,
+            489
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "The electromagnetic field is described by the gyrokinetic Poisson equation [9] and Ampere’s law [ \\` 1]: ",
+        "bbox": [
+            95,
+            489,
+            492,
+            517
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {Z _ {\\mathrm{i}} ^ {2} n _ {\\mathrm{i}}}{T _ {\\mathrm{i}}} (\\phi - \\tilde {\\phi}) = \\sum_ {\\alpha = \\mathrm{i}, \\mathrm{e}} Z _ {\\alpha}   \\delta n _ {\\alpha}, \\tag {6}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            200,
+            524,
+            492,
+            558
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n- \\frac {c}{4 \\pi} \\nabla_ {\\perp} ^ {2} A _ {\\parallel} = \\sum_ {\\alpha = \\mathrm{i}, \\mathrm{e}} \\delta J _ {\\parallel \\alpha}, \\tag {7}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            213,
+            568,
+            492,
+            599
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "where for the ion species [10], ",
+        "bbox": [
+            95,
+            602,
+            295,
+            615
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\delta \\tilde {\\phi} (\\boldsymbol {x}, t) = \\frac {1}{n _ {\\mathrm{i}}} \\int_ {\\boldsymbol {X} \\rightarrow \\boldsymbol {x}} \\mathrm{d} \\boldsymbol {v} f _ {\\mathrm{i}} (\\boldsymbol {X}, \\mu , v _ {\\parallel}, t) \\langle \\delta \\phi \\rangle_ {\\mathrm{c}} (\\boldsymbol {X}, t), \\tag {8}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            95,
+            619,
+            492,
+            648
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\delta n _ {\\mathrm{i}} (\\boldsymbol {x}, t) = \\int_ {X \\rightarrow x} \\mathrm{d} \\boldsymbol {v} \\delta f _ {\\mathrm{i}} (X, \\mu , v _ {\\parallel}, t), \\tag {9}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            95,
+            649,
+            492,
+            678
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\delta J _ {\\parallel \\mathrm{i}} (\\boldsymbol {x}, t) = \\int_ {\\boldsymbol {X} \\rightarrow \\boldsymbol {x}} \\mathrm{d} \\boldsymbol {v} Z _ {\\mathrm{i}} v _ {\\parallel} \\delta f _ {\\mathrm{i}} (\\boldsymbol {X}, \\mu , v _ {\\parallel}, t). \\tag {10}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            95,
+            678,
+            492,
+            708
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Here the integral symbol represents the integral over the gyrocentre velocity space and the transformation between the gyrocentre and the particle coordinates: ",
+        "bbox": [
+            95,
+            709,
+            492,
+            749
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {X \\rightarrow x} \\mathrm{d} v \\equiv \\int \\frac {2 \\pi B _ {0}}{m} \\mathrm{d} \\mu \\mathrm{d} v _ {\\parallel} \\int \\frac {\\mathrm{d} \\vartheta_ {\\mathrm{c}}}{2 \\pi} \\mathrm{d} X \\delta (X + \\rho - x). \\tag {11}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            97,
+            752,
+            492,
+            781
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "For electrons, the particle position and the gyro-centre position are not distinguished because of their small gyro-radii $( k _ { \\perp } \\rho _ { \\mathrm { e } } \\ll 1$ , where $k _ { \\perp } = | \\nabla _ { \\perp } | )$ in the drift-kinetic limit, so their density and current are simply just $( Z _ { \\mathrm { e } } = - e ) \\colon$ ",
+        "bbox": [
+            95,
+            783,
+            492,
+            837
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\delta n _ {\\mathrm{e}} = \\int_ {\\mathrm{GC}} \\mathrm{d} v \\delta f _ {\\mathrm{e}}, \\tag {12}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            233,
+            844,
+            492,
+            873
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\delta J _ {\\parallel \\mathrm{e}} = - e \\int_ {\\mathrm{GC}} \\mathrm{d} v v _ {\\parallel} \\delta f _ {\\mathrm{e}}, \\tag {13}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            211,
+            879,
+            492,
+            909
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "where ",
+        "bbox": [
+            507,
+            99,
+            552,
+            111
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {\\mathrm{GC}} \\mathrm{d} v \\equiv \\int \\frac {2 \\pi B _ {0}}{m} \\mathrm{d} \\mu \\mathrm{d} v _ {\\parallel}. \\tag {14}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            616,
+            109,
+            904,
+            139
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "To obtain good numerical properties in ion scale simulations, the electrons are simulated using a fluid-kinetic hybrid model [1, 11] in GTC. In section 2.1, the electron continuity equation is extended to include the equilibrium current and nonlinear effects. ",
+        "bbox": [
+            505,
+            143,
+            904,
+            209
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "GTC solves the ion gyrokinetic equation and the kinetic part of the electron hybrid model using the particle-in-cell method. The perturbed distribution function is carried by the marker particle weight w. For ions, $w _ { \\mathrm { i } } \\equiv \\delta f _ { \\mathrm { i } } / f _ { \\mathrm { i } }$ . For electrons, $w _ { \\mathrm { e } } \\equiv \\delta h _ { \\mathrm { e } } / f _ { \\mathrm { e } }$ , where $\\delta h _ { \\mathrm { e } }$ is the nonadiabatic part of the electron perturbed distribution function. In section 2.2, the weight evolution equations are extended to include the equilibrium current. ",
+        "bbox": [
+            505,
+            211,
+            905,
+            319
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "2.1. Electron continuity equation ",
+        "text_level": 1,
+        "bbox": [
+            507,
+            338,
+            722,
+            351
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Since electron’s gyro-radius is much smaller than ion’s, we take the drift-kinetic limit of (1) for electrons by removing the gyro-averaging operator $\\langle \\cdot \\rangle _ { \\mathrm { c } } .$ . Integrating (1) in the driftkinetic limit over the guiding centre velocity space $\\textstyle \\int _ { \\mathrm { G C } } \\mathrm { d } \\boldsymbol { v }$ , we get an equilibrium equation and a perturbed equation. The equilibrium continuity equation writes: ",
+        "bbox": [
+            505,
+            359,
+            904,
+            441
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\boldsymbol {B} _ {0} \\cdot \\nabla \\left(\\frac {n _ {0} u _ {\\parallel 0}}{B _ {0}}\\right) + \\frac {c \\nabla \\times \\boldsymbol {b} _ {0}}{Z} \\cdot \\nabla \\left(\\frac {P _ {\\parallel 0}}{B _ {0}}\\right) \\\\ + \\frac {c \\boldsymbol {b} _ {0} \\times \\nabla B _ {0}}{Z} \\cdot \\nabla \\left(\\frac {P _ {\\perp 0}}{B _ {0} ^ {2}}\\right) + \\frac {c \\nabla \\times \\boldsymbol {b} _ {0} \\cdot \\nabla B _ {0}}{Z B _ {0} ^ {2}} P _ {\\perp 0} = 0, \\tag {15} \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            507,
+            445,
+            902,
+            523
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "where ",
+        "bbox": [
+            507,
+            529,
+            552,
+            541
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\nn _ {0} = \\int_ {\\mathrm{GC}} \\mathrm{d} \\boldsymbol {v} f _ {0}, \\tag {16}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            650,
+            539,
+            904,
+            568
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\nu _ {\\parallel 0} = \\frac {1}{n _ {0}} \\int_ {\\mathrm{GC}} \\mathrm{d} v v _ {\\parallel} f _ {0}, \\tag {17}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            630,
+            574,
+            904,
+            602
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\nP _ {\\parallel 0} = \\int_ {\\mathrm{GC}} \\mathrm{d} v m v _ {\\parallel} ^ {2} f _ {0}, \\tag {18}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            635,
+            609,
+            904,
+            638
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\nP _ {\\perp 0} = \\int_ {\\mathrm{GC}} \\mathrm{d} v \\mu B _ {0} f _ {0}. \\tag {19}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            635,
+            644,
+            904,
+            671
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "The neoclassical equilibrium flow $u _ { \\parallel 0 }$ in (15) is determined by the neoclassical theory [12]. The perturbed continuity equation is ",
+        "bbox": [
+            505,
+            678,
+            905,
+            718
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n0 = \\partial_ {t} \\delta n + \\delta \\boldsymbol {B} \\cdot \\nabla \\left(\\frac {n _ {0} u _ {\\parallel 0}}{B _ {0}}\\right) + B _ {0} \\boldsymbol {v} _ {E} \\cdot \\nabla \\left(\\frac {n _ {0}}{B _ {0}}\\right)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            507,
+            722,
+            816,
+            753
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n+ \\boldsymbol {B} _ {0} \\cdot \\nabla \\left(\\frac {n _ {0} \\delta u _ {\\parallel}}{B _ {0}}\\right) + \\frac {c \\nabla \\times \\boldsymbol {b} _ {0}}{Z} \\cdot \\nabla \\left(\\frac {\\delta P _ {\\parallel}}{B _ {0}}\\right)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            542,
+            755,
+            816,
+            785
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n+ \\frac {c \\boldsymbol {b} _ {0} \\times \\nabla B _ {0}}{Z} \\cdot \\nabla \\left(\\frac {\\delta P _ {\\perp}}{B _ {0} ^ {2}}\\right) + \\frac {c \\nabla \\times \\boldsymbol {b} _ {0} \\cdot \\nabla B _ {0}}{Z B _ {0} ^ {2}} \\delta P _ {\\perp}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            542,
+            787,
+            853,
+            816
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n+ \\frac {c \\nabla \\times \\boldsymbol {b} _ {0}}{B _ {0}} \\cdot n _ {0} \\nabla \\phi + \\delta \\boldsymbol {B} \\cdot \\nabla \\left(\\frac {n _ {0} \\delta u _ {\\parallel}}{B _ {0}}\\right)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            542,
+            819,
+            788,
+            848
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n+ B _ {0} \\boldsymbol {v} _ {E} \\cdot \\nabla \\left(\\frac {\\delta n}{B _ {0}}\\right) + \\frac {c \\delta n}{B _ {0} ^ {2}} \\boldsymbol {b} _ {0} \\times \\nabla B _ {0} \\cdot \\nabla \\phi\n$$",
+        "text_format": "latex",
+        "bbox": [
+            542,
+            850,
+            805,
+            881
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n+ \\frac {c \\delta n}{B _ {0} ^ {2}} \\nabla \\times \\boldsymbol {B} _ {0} \\cdot \\nabla \\phi , \\tag {20}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            542,
+            883,
+            904,
+            913
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "Nucl. Fusion 52 (2012) 023005 ",
+        "bbox": [
+            97,
+            80,
+            265,
+            92
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "W. Deng et al ",
+        "bbox": [
+            828,
+            80,
+            905,
+            93
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "page_number",
+        "text": "2 ",
+        "bbox": [
+            495,
+            925,
+            507,
+            936
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} 0 = \\partial_ {t} \\delta n + \\delta \\boldsymbol {B} \\cdot \\nabla \\left(\\frac {n _ {0} u _ {\\parallel 0}}{B _ {0}}\\right) + \\boldsymbol {B} _ {0} \\cdot \\nabla \\left(\\frac {n _ {0} \\delta u _ {\\parallel}}{B _ {0}}\\right) \\\\ + B _ {0} \\boldsymbol {v} _ {E} \\cdot \\nabla \\left(\\frac {n _ {0}}{B _ {0}}\\right) - n _ {0} (\\delta \\boldsymbol {v} _ {*} + \\boldsymbol {v} _ {E}) \\cdot \\frac {\\nabla B _ {0}}{B _ {0}} \\\\ + \\frac {c \\nabla \\times \\boldsymbol {B} _ {0}}{Z B _ {0} ^ {2}} \\cdot \\nabla \\delta P _ {\\parallel} + \\frac {c \\nabla \\times \\boldsymbol {B} _ {0} \\cdot \\nabla B _ {0}}{Z B _ {0} ^ {3}} (\\delta P _ {\\perp} - \\delta P _ {\\parallel}) \\\\ + n _ {0} \\frac {c \\nabla \\times \\boldsymbol {B} _ {0}}{B _ {0} ^ {2}} \\cdot \\nabla \\phi + \\delta \\boldsymbol {B} \\cdot \\nabla \\left(\\frac {n _ {0} \\delta u _ {\\parallel}}{B _ {0}}\\right) \\\\ + B _ {0} \\boldsymbol {v} _ {E} \\cdot \\nabla \\left(\\frac {\\delta n}{B _ {0}}\\right) + \\frac {c \\delta n}{B _ {0} ^ {2}} \\boldsymbol {b} _ {0} \\times \\nabla B _ {0} \\cdot \\nabla \\phi \\\\ + \\frac {c \\delta n}{B _ {0} ^ {2}} \\nabla \\times \\boldsymbol {B} _ {0} \\cdot \\nabla \\phi , \\tag {21} \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            95,
+            99,
+            492,
+            291
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "where ",
+        "bbox": [
+            97,
+            293,
+            142,
+            305
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\delta n = \\int_ {\\mathrm{GC}} \\mathrm{d} v \\delta f, \\tag {22}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            226,
+            313,
+            492,
+            341
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\delta u _ {\\parallel} = \\frac {1}{n _ {0}} \\int_ {\\mathrm{GC}} \\mathrm{d} \\boldsymbol {v} v _ {\\parallel} \\delta f, \\tag {23}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            221,
+            343,
+            492,
+            372
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\delta P _ {\\parallel} = \\int_ {\\mathrm{GC}} \\mathrm{d} v m v _ {\\parallel} ^ {2} \\delta f, \\tag {24}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            220,
+            374,
+            492,
+            401
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\delta P _ {\\perp} = \\int_ {\\mathrm{GC}} \\mathrm{d} v \\mu B _ {0} \\delta f, \\tag {25}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            216,
+            403,
+            492,
+            432
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "and ",
+        "bbox": [
+            97,
+            439,
+            126,
+            451
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\delta \\boldsymbol {v} _ {*} = \\frac {c}{n _ {0} Z B _ {0}} \\boldsymbol {b} _ {0} \\times \\nabla (\\delta P _ {\\perp} + \\delta P _ {\\parallel}) \\tag {26}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            184,
+            448,
+            492,
+            474
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "is the perturbed diamagnetic drift velocity. Apply (20) and (21) to the electrons $( Z _ { \\mathrm { e } } = - e ) \\colon$ ",
+        "bbox": [
+            95,
+            478,
+            492,
+            504
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n0 = \\partial_ {t} \\delta n _ {\\mathrm{e}} + \\delta \\boldsymbol {B} \\cdot \\nabla \\left(\\frac {n _ {0 \\mathrm{e}} u _ {\\parallel 0 \\mathrm{e}}}{B _ {0}}\\right) + B _ {0} \\boldsymbol {v} _ {E} \\cdot \\nabla \\left(\\frac {n _ {0 \\mathrm{e}}}{B _ {0}}\\right)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            95,
+            508,
+            423,
+            538
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n+ \\boldsymbol {B} _ {0} \\cdot \\nabla \\left(\\frac {n _ {\\mathrm{0e}} \\delta u _ {\\parallel \\mathrm{e}}}{B _ {0}}\\right) - \\frac {c \\nabla \\times \\boldsymbol {b} _ {0}}{e} \\cdot \\nabla \\left(\\frac {\\delta P _ {\\parallel \\mathrm{e}}}{B _ {0}}\\right)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            127,
+            539,
+            418,
+            569
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n- \\frac {c \\boldsymbol {b} _ {0} \\times \\nabla B _ {0}}{e} \\cdot \\nabla \\left(\\frac {\\delta P _ {\\perp \\mathrm{e}}}{B _ {0} ^ {2}}\\right) - \\frac {c \\nabla \\times \\boldsymbol {b} _ {0} \\cdot \\nabla B _ {0}}{e B _ {0} ^ {2}} \\delta P _ {\\perp \\mathrm{e}}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            127,
+            571,
+            455,
+            601
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n+ \\frac {c \\nabla \\times \\boldsymbol {b} _ {0}}{B _ {0}} \\cdot n _ {\\mathrm{0e}} \\nabla \\phi + \\delta \\boldsymbol {B} \\cdot \\nabla \\left(\\frac {n _ {\\mathrm{0e}} \\delta u _ {\\parallel \\mathrm{e}}}{B _ {0}}\\right)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            127,
+            602,
+            388,
+            634
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n+ B _ {0} \\boldsymbol {v} _ {E} \\cdot \\nabla \\left(\\frac {\\delta n _ {\\mathrm{e}}}{B _ {0}}\\right) + \\frac {c \\delta n _ {\\mathrm{e}}}{B _ {0} ^ {2}} \\boldsymbol {b} _ {0} \\times \\nabla B _ {0} \\cdot \\nabla \\phi\n$$",
+        "text_format": "latex",
+        "bbox": [
+            127,
+            636,
+            400,
+            665
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n+ \\frac {c \\delta n _ {\\mathrm{e}}}{B _ {0} ^ {2}} \\nabla \\times \\boldsymbol {B} _ {0} \\cdot \\nabla \\phi , \\tag {27}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            127,
+            668,
+            492,
+            697
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n0 = \\partial_ {t} \\delta n _ {\\mathrm{e}} + \\boldsymbol {B} _ {0} \\cdot \\nabla \\left(\\frac {n _ {0 \\mathrm{e}} \\delta u _ {\\parallel \\mathrm{e}}}{B _ {0}}\\right) + B _ {0} \\boldsymbol {v} _ {E} \\cdot \\nabla \\left(\\frac {n _ {0 \\mathrm{e}}}{B _ {0}}\\right)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            95,
+            700,
+            426,
+            728
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n- n _ {0 \\mathrm{e}} \\left(\\delta \\boldsymbol {v} _ {* \\mathrm{e}} + \\boldsymbol {v} _ {E}\\right) \\cdot \\frac {\\nabla B _ {0}}{B _ {0}} + \\delta \\boldsymbol {B} \\cdot \\nabla \\left(\\frac {n _ {0 \\mathrm{e}} u _ {\\| 0 \\mathrm{e}}}{B _ {0}}\\right)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            127,
+            732,
+            416,
+            760
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n+ \\frac {c \\nabla \\times \\boldsymbol {B} _ {0}}{B _ {0} ^ {2}} \\cdot \\left[ - \\frac {\\nabla \\delta P _ {\\parallel \\mathrm{e}}}{e} - \\frac {(\\delta P _ {\\perp \\mathrm{e}} - \\delta P _ {\\parallel \\mathrm{e}}) \\nabla B _ {0}}{e B _ {0}} + n _ {0 \\mathrm{e}} \\nabla \\phi \\right]\n$$",
+        "text_format": "latex",
+        "bbox": [
+            127,
+            762,
+            485,
+            793
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n+ \\delta \\boldsymbol {B} \\cdot \\nabla \\left(\\frac {n _ {0 \\mathrm{e}} \\delta u _ {\\parallel \\mathrm{e}}}{B _ {0}}\\right) + B _ {0} \\boldsymbol {v} _ {E} \\cdot \\nabla \\left(\\frac {\\delta n _ {\\mathrm{e}}}{B _ {0}}\\right)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            127,
+            796,
+            384,
+            825
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n+ \\frac {c \\delta n _ {\\mathrm{e}}}{B _ {0} ^ {2}} \\boldsymbol {b} _ {0} \\times \\nabla B _ {0} \\cdot \\nabla \\phi + \\frac {c \\delta n _ {\\mathrm{e}}}{B _ {0} ^ {2}} \\nabla \\times \\boldsymbol {B} _ {0} \\cdot \\nabla \\phi . \\tag {28}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            127,
+            827,
+            492,
+            857
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "The first four terms in (28) are identical to the electron continuity equation (10) in [1]. The fifth and the sixth terms are introduced by the parallel equilibrium flow $u _ { \\parallel 0 e }$ and finite $\\nabla \\times B _ { 0 } .$ . The last four terms are nonlinear terms. The parallel equilibrium flow and current terms are verified in RSAE simulations shown in section 4. The nonlinear terms will be verified in future nonlinear Alfven eigenmode simulations. ´ ",
+        "bbox": [
+            95,
+            859,
+            492,
+            914
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            505,
+            99,
+            905,
+            140
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "2.2. Particle weight evolution equations ",
+        "text_level": 1,
+        "bbox": [
+            507,
+            158,
+            768,
+            172
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "We assume that the equilibrium distribution is a shifted Maxwellian for all particle species: ",
+        "bbox": [
+            505,
+            180,
+            905,
+            206
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf _ {0 \\alpha} = \\frac {n _ {0 \\alpha}}{(2 \\pi v _ {\\mathrm{th} , \\alpha} ^ {2}) ^ {3 / 2}} \\exp \\left[ \\frac {- (v _ {\\parallel} - u _ {\\parallel 0 \\alpha}) ^ {2} - \\frac {2 \\mu B _ {0}}{m _ {\\alpha}}}{2 v _ {\\mathrm{th} , \\alpha} ^ {2}} \\right]\n$$",
+        "text_format": "latex",
+        "bbox": [
+            507,
+            212,
+            826,
+            250
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\alpha = \\mathrm{i}, \\mathrm{e}, \\tag {29}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            537,
+            250,
+            902,
+            263
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "where $u _ { \\parallel 0 \\alpha }$ is the parallel equilibrium flow velocity, and $v _ { \\mathrm { t h } , \\alpha } = \\sqrt { T _ { \\alpha } / m _ { \\alpha } }$ is the thermal velocity. The weight evolution equation for ions reads [1]: ",
+        "bbox": [
+            507,
+            269,
+            905,
+            312
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {\\mathrm{d} w _ {\\mathrm{i}}}{\\mathrm{d} t} = \\left(1 - w _ {\\mathrm{i}}\\right) \\left\\{- \\left(v _ {\\parallel} \\frac {\\delta \\boldsymbol {B}}{B _ {0}} + \\boldsymbol {v} _ {E}\\right) \\cdot \\kappa_ {\\mathrm{i}} + \\frac {u _ {\\parallel 0 \\mathrm{i}} \\mu}{T _ {\\mathrm{i}}} \\frac {\\delta \\boldsymbol {B}}{B _ {0}} \\cdot \\nabla B _ {0} \\right.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            509,
+            317,
+            889,
+            353
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n- \\frac {Z _ {\\mathrm{i}}}{T _ {\\mathrm{i}}} (v _ {\\parallel} - u _ {\\parallel 0 \\mathrm{i}}) \\left(\\boldsymbol {b} _ {0} \\cdot \\nabla \\phi + \\frac {1}{c} \\partial_ {t} A _ {\\parallel}\\right)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            557,
+            355,
+            791,
+            384
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left. - \\frac {Z _ {\\mathrm{i}}}{T _ {\\mathrm{i}}} \\left[ v _ {\\mathrm{g}} + \\left(1 - \\frac {u _ {\\parallel 0 \\mathrm{i}}}{v _ {\\parallel}}\\right) v _ {\\mathrm{c}} \\right] \\cdot \\nabla \\phi \\right\\}. \\tag {30}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            557,
+            386,
+            902,
+            423
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "The weight evolution equation for electrons reads [1] ",
+        "bbox": [
+            509,
+            426,
+            850,
+            441
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {\\mathrm{d} w _ {\\mathrm{e}}}{\\mathrm{d} t} = \\left(1 + \\frac {\\delta f _ {\\mathrm{e}} ^ {(0)}}{f _ {0 \\mathrm{e}}} + w _ {\\mathrm{e}}\\right) \\left\\{- \\boldsymbol {v} _ {\\mathrm{E}} \\cdot \\boldsymbol {\\kappa} _ {\\mathrm{e}} - \\partial_ {t} \\frac {\\delta f _ {\\mathrm{e}} ^ {(0)}}{f _ {0 \\mathrm{e}}} \\right.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            510,
+            445,
+            821,
+            483
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n- \\left(\\boldsymbol {v} _ {\\mathrm{g}} + \\boldsymbol {v} _ {\\mathrm{c}}\\right) \\cdot \\nabla \\frac {\\delta f _ {\\mathrm{e}} ^ {(0)}}{f _ {0 \\mathrm{e}}} + \\frac {e}{T _ {\\mathrm{e}}} \\left[ \\boldsymbol {v} _ {\\mathrm{g}} + \\boldsymbol {v} _ {\\mathrm{c}} \\left(1 - \\frac {u _ {\\parallel 0 \\mathrm{e}}}{v _ {\\parallel}}\\right) \\right] \\cdot \\nabla \\phi\n$$",
+        "text_format": "latex",
+        "bbox": [
+            559,
+            485,
+            899,
+            517
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n- \\frac {c \\boldsymbol {b} _ {0} \\times \\nabla \\phi_ {0 0}}{B _ {0}} \\cdot \\nabla \\frac {\\delta f _ {\\mathrm{e}} ^ {(0)}}{f _ {0 \\mathrm{e}}} + (v _ {\\parallel} - u _ {\\parallel 0 \\mathrm{e}}) \\frac {e}{c T _ {\\mathrm{e}}} \\partial_ {t} A _ {\\parallel 0 0}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            559,
+            519,
+            868,
+            550
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left. - \\frac {e}{T _ {\\mathrm{e}}} u _ {\\| 0 \\mathrm{e}} \\delta E _ {\\|} + u _ {\\| 0 \\mathrm{e}} \\frac {\\mu}{T _ {\\mathrm{e}}} \\frac {\\delta B}{B _ {0}} \\cdot \\nabla B _ {0} \\right\\}, \\tag {31}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            559,
+            552,
+            902,
+            589
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "where $\\delta f _ { \\mathrm { e } } ^ { ( 0 ) }$ is the adiabatic component of the electron perturbed distribution function, $\\delta E _ { \\parallel }$ is the nonzonal component of the parallel electric field. In (30) and (31), $\\kappa _ { \\alpha }$ is given by ",
+        "bbox": [
+            505,
+            595,
+            905,
+            637
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\kappa_ {\\alpha} = \\frac {\\nabla n _ {0 \\alpha}}{n _ {0 \\alpha}} + \\left[ \\frac {\\mu B _ {0}}{T _ {\\alpha}} + \\frac {m _ {\\alpha} (v _ {\\parallel} - u _ {\\parallel 0 \\alpha}) ^ {2}}{2 T _ {\\alpha}} - \\frac {3}{2} \\right] \\frac {\\nabla T _ {\\alpha}}{T _ {\\alpha}}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            507,
+            642,
+            838,
+            673
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n+ \\frac {m (v _ {\\parallel} - u _ {\\parallel 0 \\alpha}) \\nabla u _ {\\parallel 0 \\alpha}}{T _ {\\alpha}}. \\tag {32}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            547,
+            675,
+            902,
+            703
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "The curvature drift operator in (30) and (31) reads ",
+        "bbox": [
+            536,
+            707,
+            858,
+            721
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\boldsymbol {v} _ {\\mathrm{c}} \\cdot \\nabla = \\frac {m _ {\\alpha} c v _ {\\parallel} ^ {2}}{Z _ {\\alpha} B _ {0} ^ {3}} \\boldsymbol {B} _ {0} \\times \\nabla B _ {0} \\cdot \\nabla + \\frac {m _ {\\alpha} c v _ {\\parallel} ^ {2}}{Z _ {\\alpha} B _ {0} ^ {2}} \\nabla \\times \\boldsymbol {B} _ {0} \\cdot \\nabla . \\tag {33}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            519,
+            730,
+            904,
+            765
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "In previous implementation, the second term on the righthand side in (33) is dropped because it is on the order of $k _ { \\parallel } / k _ { \\perp }$ compared with the first term. Here this term is retained for consistency as all the $\\nabla \\times B _ { 0 }$ terms are retained in this formulation. Also implemented is the parallel Ampere law\\` ",
+        "bbox": [
+            505,
+            774,
+            905,
+            843
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\nZ _ {\\mathrm{i}} n _ {0 \\mathrm{i}} u _ {\\parallel 0 \\mathrm{i}} - e n _ {0 \\mathrm{e}} u _ {\\parallel 0 \\mathrm{e}} = \\frac {c}{4 \\pi} \\boldsymbol {b} _ {0} \\cdot \\nabla \\times \\boldsymbol {B} _ {0} \\tag {34}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            576,
+            852,
+            904,
+            877
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "being enforced on the equilibrium flows of all species for a given $\\scriptstyle { B _ { 0 } }$ from equilibrium solver such as EFIT. ",
+        "bbox": [
+            505,
+            885,
+            905,
+            914
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "header",
+        "text": "Nucl. Fusion 52 (2012) 023005 ",
+        "bbox": [
+            97,
+            80,
+            265,
+            92
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "header",
+        "text": "W. Deng et al ",
+        "bbox": [
+            828,
+            80,
+            905,
+            93
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "page_number",
+        "text": "",
+        "bbox": [
+            495,
+            926,
+            505,
+            936
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "3. Reduction of gyrokinetic formulation to linear ideal MHD ",
+        "text_level": 1,
+        "bbox": [
+            95,
+            99,
+            468,
+            127
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "In this section, we prove that in the linear and long wavelength limit, the gyrokinetic formulation described in section 2 reduces to the ideal MHD eigenmode equation (A.9) in appendix A. ",
+        "bbox": [
+            95,
+            140,
+            494,
+            196
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "3.1. Reduction of gyrokinetic Poisson’s equation and Ampere’s law \\` ",
+        "text_level": 1,
+        "bbox": [
+            95,
+            215,
+            440,
+            242
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "The integral $\\scriptstyle \\int _ { X \\to x }$ dv in (8) has two parts as can be seen in (11). The first part, which is over the gyro-centre velocity space, is the same as $\\scriptstyle \\int _ { \\mathrm { G C } }$ dv defined in (14). The second part of the integral, which is the transformation between the gyrocentre coordinates and the particle coordinates, gives rise to an operator $\\Im _ { 0 } ( k _ { \\perp } \\rho )$ , where J () is the Bessel function. In GTC, this $\\Im _ { 0 } ( k _ { \\perp } \\rho )$ is implemented accurately in the charge scattering from each particle’s gyro-centre to its gyro-orbit when collecting charges from the particles [9]. Note that the gyro-averaging on the perturbed field quantities also gives rise to an operator $\\Im _ { 0 } ( k _ { \\perp } \\rho ) [ 1 3 ]$ : ",
+        "bbox": [
+            95,
+            250,
+            497,
+            403
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\langle \\delta \\phi \\rangle_ {\\mathrm{c}} = \\mathfrak {J} _ {0} (k _ {\\perp} \\rho)   \\delta \\phi . \\tag {35}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            226,
+            414,
+            494,
+            430
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "In the long wavelength limit of $k _ { \\perp } \\rho _ { \\mathrm { i } } < 1$ , for comparison with ideal MHD theory, we can expand the $\\Im _ { 0 } ^ { 2 }$ operator and keep terms up to $O ( k _ { \\perp } ^ { 2 } \\rho ^ { 2 } )$ : ",
+        "bbox": [
+            95,
+            441,
+            494,
+            483
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\mathfrak {J} _ {0} ^ {2} (k _ {\\perp} \\rho_ {\\mathrm{i}}) = \\mathfrak {J} _ {0} ^ {2} \\left(k _ {\\perp} \\frac {\\sqrt {2 \\mu B _ {0} / m _ {\\mathrm{i}}}}{\\Omega_ {\\mathrm{i}}}\\right) \\\\ \\approx 1 - \\frac {\\mu m _ {\\mathrm{i}} c ^ {2}}{Z _ {\\mathrm{i}} ^ {2} B _ {0}} k _ {\\perp} ^ {2} \\\\ = 1 + \\frac {\\mu m _ {\\mathrm{i}} c ^ {2}}{Z _ {\\mathrm{i}} ^ {2} B _ {0}} \\nabla_ {\\perp} ^ {2}. \\tag {36} \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            169,
+            494,
+            494,
+            593
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Then $\\delta \\tilde { \\phi } _ { \\mathrm { i } }$ becomes [9] ",
+        "bbox": [
+            97,
+            604,
+            242,
+            619
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\delta \\tilde {\\phi} \\approx \\delta \\phi + \\frac {m _ {\\mathrm{i}} c ^ {2} T _ {\\mathrm{i}}}{Z _ {\\mathrm{i}} ^ {2} B _ {0} ^ {2}} \\nabla_ {\\perp} ^ {2} \\delta \\phi . \\tag {37}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            210,
+            629,
+            494,
+            662
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Equation (6) reduces to ",
+        "bbox": [
+            97,
+            671,
+            250,
+            686
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\sum_ {\\alpha = \\mathrm{i}, \\mathrm{e}} Z _ {\\alpha} \\delta n _ {\\alpha} = \\frac {Z _ {\\mathrm{i}} ^ {2} n _ {\\mathrm{i}}}{T _ {\\mathrm{i}}} (\\delta \\phi - \\delta \\tilde {\\phi}) \\\\ \\approx - \\frac {n _ {\\mathrm{0i}} m _ {\\mathrm{i}} c ^ {2}}{B _ {0} ^ {2}} \\nabla_ {\\perp} ^ {2} \\delta \\phi \\\\ = - \\frac {c ^ {2}}{4 \\pi v _ {\\mathrm{A}} ^ {2}} \\nabla_ {\\perp} ^ {2} \\delta \\phi , \\tag {38} \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            188,
+            696,
+            494,
+            800
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "where ",
+        "bbox": [
+            97,
+            810,
+            141,
+            821
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\nv _ {\\mathrm{A}} ^ {2} = \\frac {B _ {0} ^ {2}}{4 \\pi n _ {0 \\mathrm{i}} m _ {\\mathrm{i}}}. \\tag {39}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            243,
+            821,
+            494,
+            852
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "In the ideal MHD limit, the parallel electric field is zero, $\\delta E _ { \\parallel } = 0$ , and as a result: ",
+        "bbox": [
+            95,
+            858,
+            492,
+            885
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\partial_ {t} \\delta A _ {\\parallel} = - c \\boldsymbol {b} _ {0} \\cdot \\nabla \\delta \\phi . \\tag {40}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            220,
+            898,
+            494,
+            913
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "We combine (38), (7) and (40), and take the linear normal mode theory substitutions $\\partial _ { t }  -$ iω and $b _ { 0 } \\cdot \\nabla \\to \\mathrm { i } k _ { \\| }$ to get a reduced equation: ",
+        "bbox": [
+            505,
+            99,
+            904,
+            139
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\frac {\\omega^ {2}}{v _ {\\mathrm{A}} ^ {2}} \\nabla_ {\\perp} ^ {2} \\delta \\phi + \\mathrm{i} B _ {0} \\cdot \\nabla \\left[ \\frac {\\nabla_ {\\perp} ^ {2} (k _ {\\parallel} \\delta \\phi)}{B _ {0}} \\right] \\\\ + \\mathrm{i} \\omega \\frac {4 \\pi}{c ^ {2}} \\sum_ {\\alpha} (- \\mathrm{i} \\omega Z _ {\\alpha}   \\delta n _ {\\alpha} + \\nabla \\cdot \\delta J _ {\\parallel \\alpha}) = 0. \\tag {41} \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            507,
+            142,
+            904,
+            208
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "3.2. Reduction of ion gyrokinetic equation ",
+        "text_level": 1,
+        "bbox": [
+            507,
+            222,
+            781,
+            236
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "To obtain an equation describing $\\delta n _ { \\mathrm { i } }$ and $\\delta J _ { \\parallel \\mathrm { i } }$ for the ion species, we operate $\\scriptstyle \\int _ { X \\to x }$ dv on the gyrokinetic equation (1). Similar to (35), the gyro-averaging gives rise to a $\\Im _ { 0 } ( k _ { \\perp } \\rho _ { \\mathrm { i } } )$ operator: ",
+        "bbox": [
+            505,
+            243,
+            904,
+            294
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\langle \\delta B \\rangle_ {\\mathrm{c}} = \\mathfrak {J} _ {0} (k _ {\\perp} \\rho_ {\\mathrm{i}})   \\delta B, \\tag {42}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            630,
+            296,
+            904,
+            311
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\langle A _ {\\parallel} \\rangle_ {c} = \\mathfrak {J} _ {0} (k _ {\\perp} \\rho_ {i}) A _ {\\parallel}. \\tag {43}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            636,
+            315,
+            904,
+            330
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "We integrate the gyrokinetic equation in the linear limit, ",
+        "bbox": [
+            507,
+            332,
+            870,
+            347
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} 0 = \\int_ {\\boldsymbol {X} \\rightarrow \\boldsymbol {x}} \\mathrm{d} \\boldsymbol {v} \\left(\\partial_ {t} + \\dot {\\boldsymbol {X}} \\cdot \\nabla + \\dot {v} _ {\\parallel} \\partial_ {v _ {\\parallel}}\\right)\\left(f _ {0 \\mathrm{i}} + \\delta f _ {\\mathrm{i}}\\right) \\\\ = B _ {0} \\cdot \\nabla \\left(\\frac {n _ {\\mathrm{0i}} u _ {\\parallel 0 \\mathrm{i}}}{B _ {0}}\\right) + \\frac {c \\nabla \\times b _ {0}}{Z _ {\\mathrm{i}}} \\cdot \\nabla \\left(\\frac {P _ {\\parallel 0 \\mathrm{i}}}{B _ {0}}\\right) \\\\ + \\frac {c \\boldsymbol {b} _ {0} \\times \\nabla B _ {0}}{Z _ {\\mathrm{i}}} \\cdot \\nabla \\left(\\frac {P _ {\\perp 0 \\mathrm{i}}}{B _ {0} ^ {2}}\\right) + \\frac {c \\nabla \\times \\boldsymbol {b} _ {0} \\cdot \\nabla B _ {0}}{Z _ {\\mathrm{i}} B _ {0} ^ {2}} P _ {\\perp 0 \\mathrm{i}} \\\\ + \\partial_ {t} \\delta n _ {\\mathrm{i}} + \\delta \\boldsymbol {B} \\cdot \\nabla \\left(\\frac {n _ {0 \\mathrm{i}} u _ {\\parallel 0 \\mathrm{i}}}{B _ {0}}\\right) + B _ {0} \\boldsymbol {v} _ {E} \\cdot \\nabla \\left(\\frac {n _ {0 \\mathrm{i}}}{B _ {0}}\\right) \\\\ + B _ {0} \\cdot \\nabla \\left(\\frac {n _ {0 \\mathrm{i}} \\delta u _ {\\parallel \\mathrm{i}}}{B _ {0}}\\right) + \\frac {c \\nabla \\times \\boldsymbol {b} _ {0}}{Z _ {\\mathrm{i}}} \\cdot \\nabla \\left(\\frac {\\delta P _ {\\parallel \\mathrm{i}}}{B _ {0}}\\right) \\\\ + \\frac {c \\boldsymbol {b} _ {0} \\times \\nabla B _ {0}}{Z _ {\\mathrm{i}}} \\cdot \\nabla \\left(\\frac {\\delta P _ {\\perp \\mathrm{i}}}{B _ {0} ^ {2}}\\right) + \\frac {c \\nabla \\times \\boldsymbol {b} _ {0} \\cdot \\nabla B _ {0}}{Z _ {\\mathrm{i}} B _ {0} ^ {2}} \\delta P _ {\\perp \\mathrm{i}} \\\\ + \\frac {c \\nabla \\times \\boldsymbol {b} _ {0}}{B _ {0}} \\cdot n _ {0 \\mathrm{i}} \\nabla \\delta \\phi + \\frac {m _ {\\mathrm{i}} c ^ {2}}{Z _ {\\mathrm{i}} ^ {2} B _ {0}} (\\nabla_ {\\perp} ^ {2} \\delta \\boldsymbol {B}) \\cdot \\nabla \\left(\\frac {P _ {0 \\mathrm{i}} u _ {\\parallel 0 \\mathrm{i}}}{B _ {0} ^ {2}}\\right) \\\\ - \\frac {m _ {\\mathrm{i}} c ^ {3} \\boldsymbol {b} _ {0} \\times \\nabla P _ {0 \\mathrm{i}}}{Z _ {\\mathrm{i}} ^ {2} B _ {0} ^ {2}} \\cdot \\nabla \\frac {\\nabla_ {\\perp} ^ {2} \\delta \\phi}{B _ {0}} \\\\ + \\frac {m _ {\\mathrm{i}} c ^ {3} P _ {0 \\mathrm{i}} (3 \\boldsymbol {b} _ {0} \\times \\nabla B _ {0} + \\nabla \\times \\boldsymbol {B} _ {0})}{Z _ {\\mathrm{i}} ^ {2} B _ {0} ^ {3}} \\cdot \\nabla \\frac {\\nabla_ {\\perp} ^ {2} \\delta \\phi}{B _ {0}}. \\tag {44} \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            505,
+            348,
+            905,
+            639
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "This equation can be separated into the equilibrium continuity equation: ",
+        "bbox": [
+            505,
+            640,
+            902,
+            668
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\boldsymbol {B} _ {0} \\cdot \\nabla \\left(\\frac {n _ {0 \\mathrm{i}} u _ {\\parallel 0 \\mathrm{i}}}{B _ {0}}\\right) + \\frac {c \\nabla \\times \\boldsymbol {b} _ {0}}{Z _ {\\mathrm{i}}} \\cdot \\nabla \\left(\\frac {P _ {\\parallel 0 \\mathrm{i}}}{B _ {0}}\\right) \\\\ + \\frac {c \\boldsymbol {b} _ {0} \\times \\nabla B _ {0}}{Z _ {\\mathrm{i}}} \\cdot \\nabla \\left(\\frac {P _ {\\perp 0 \\mathrm{i}}}{B _ {0} ^ {2}}\\right) + \\frac {c \\nabla \\times \\boldsymbol {b} _ {0} \\cdot \\nabla B _ {0}}{Z _ {\\mathrm{i}} B _ {0} ^ {2}} P _ {\\perp 0 \\mathrm{i}} = 0, \\tag {45} \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            507,
+            670,
+            904,
+            747
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "and the linear continuity equation: ",
+        "bbox": [
+            507,
+            751,
+            731,
+            765
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n0 = \\partial_ {t} \\delta n _ {\\mathrm{i}} + \\delta \\boldsymbol {B} \\cdot \\nabla \\left(\\frac {n _ {0 \\mathrm{i}} u _ {\\parallel 0 \\mathrm{i}}}{B _ {0}}\\right) + B _ {0} \\boldsymbol {v} _ {E} \\cdot \\nabla \\left(\\frac {n _ {0 \\mathrm{i}}}{B _ {0}}\\right)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            507,
+            768,
+            830,
+            797
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n+ \\boldsymbol {B} _ {0} \\cdot \\nabla \\left(\\frac {n _ {\\mathrm{0i}} \\delta u _ {\\parallel \\mathrm{i}}}{B _ {0}}\\right) + \\frac {c \\nabla \\times \\boldsymbol {b} _ {0}}{Z _ {\\mathrm{i}}} \\cdot \\nabla \\left(\\frac {\\delta P _ {\\parallel \\mathrm{i}}}{B _ {0}}\\right)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            537,
+            799,
+            821,
+            829
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n+ \\frac {c \\boldsymbol {b} _ {0} \\times \\nabla B _ {0}}{Z _ {\\mathrm{i}}} \\cdot \\nabla \\left(\\frac {\\delta P _ {\\perp \\mathrm{i}}}{B _ {0} ^ {2}}\\right) + \\frac {c \\nabla \\times \\boldsymbol {b} _ {0} \\cdot \\nabla B _ {0}}{Z _ {\\mathrm{i}} B _ {0} ^ {2}} \\delta P _ {\\perp \\mathrm{i}}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            537,
+            831,
+            855,
+            860
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n+ \\frac {c \\nabla \\times \\boldsymbol {b} _ {0}}{B _ {0}} \\cdot n _ {0 \\mathrm{i}} \\nabla \\delta \\phi \\underbrace {+ \\frac {m _ {\\mathrm{i}} c ^ {2}}{Z _ {\\mathrm{i}} ^ {2} B _ {0}} (\\nabla_ {\\perp} ^ {2} \\delta \\boldsymbol {B}) \\cdot \\nabla \\left(\\frac {P _ {0 \\mathrm{i}} u _ {\\parallel 0 \\mathrm{i}}}{B _ {0} ^ {2}}\\right)} _ {\\{\\mathrm{i} \\}}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            537,
+            864,
+            873,
+            912
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "header",
+        "text": "Nucl. Fusion 52 (2012) 023005 ",
+        "bbox": [
+            97,
+            80,
+            265,
+            92
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "header",
+        "text": "W. Deng et al ",
+        "bbox": [
+            828,
+            80,
+            904,
+            93
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "page_number",
+        "text": "4 ",
+        "bbox": [
+            495,
+            926,
+            507,
+            936
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\underbrace {- \\frac {m _ {\\mathrm{i}} c ^ {3} \\boldsymbol {b} _ {0} \\times \\nabla P _ {0 \\mathrm{i}}}{Z _ {\\mathrm{i}} ^ {2} B _ {0} ^ {2}} \\cdot \\nabla \\frac {\\nabla_ {\\perp} ^ {2} \\delta \\phi}{B _ {0}}} _ {\\{\\text {ii} \\}}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            124,
+            99,
+            310,
+            149
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\underbrace {+ \\frac {m _ {\\mathrm{i}} c ^ {3} P _ {0 \\mathrm{i}} (3 b _ {0} \\times \\nabla B _ {0} + \\nabla \\times B _ {0})}{Z _ {\\mathrm{i}} ^ {2} B _ {0} ^ {3}} \\cdot \\nabla \\frac {\\nabla_ {\\perp} ^ {2} \\delta \\phi}{B _ {0}}} _ {\\{\\text { iii } \\}}. \\tag {46}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            124,
+            151,
+            492,
+            200
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "These two equations are the same as those of the electrons (15) and (20) in the linear limit except for the last three terms in (46), which are introduced by the ion finite Larmor radius (FLR) effects. In the $k _ { \\perp } L _ { B _ { 0 } } \\sim k _ { \\perp } R _ { 0 } \\gg 1$ limit (but still $k _ { \\perp } \\rho _ { \\mathrm { i } } \\ll 1 )$ , the term {ii} becomes: ",
+        "bbox": [
+            95,
+            202,
+            495,
+            269
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\mathrm {\\{ii\\}} \\approx - \\frac {m _ {\\mathrm{i}} c ^ {2} n _ {0 \\mathrm{i}}}{Z _ {\\mathrm{i}} B _ {0} ^ {2}} \\frac {c b _ {0} \\times \\nabla P _ {0 \\mathrm{i}}}{Z _ {\\mathrm{i}} B _ {0} n _ {0 \\mathrm{i}}} \\cdot \\nabla \\nabla_ {\\perp} ^ {2} \\delta \\phi \\\\ = - \\frac {m _ {\\mathrm{i}} c ^ {2} n _ {0 \\mathrm{i}}}{Z _ {\\mathrm{i}} B _ {0} ^ {2}} \\boldsymbol {v} _ {* \\mathrm{i}} \\cdot \\nabla \\nabla_ {\\perp} ^ {2} \\delta \\phi , \\tag {47} \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            124,
+            271,
+            492,
+            336
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "where ",
+        "bbox": [
+            97,
+            337,
+            142,
+            348
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\boldsymbol {v} _ {* \\mathrm{i}} = \\frac {c \\boldsymbol {b} _ {0} \\times \\nabla P _ {0 \\mathrm{i}}}{Z _ {\\mathrm{i}} B _ {0} n _ {0 \\mathrm{i}}}. \\tag {48}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            231,
+            344,
+            492,
+            375
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "This term is responsible for producing the kinetic ballooning mode [14]. We compare the ordering of this term with the other two FLR terms: ",
+        "bbox": [
+            95,
+            376,
+            492,
+            414
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\nO \\left(\\frac {\\{\\mathrm{iii} \\}}{\\{\\mathrm{ii} \\}}\\right) \\sim \\frac {L _ {P _ {0 \\mathrm{i}}}}{L _ {B _ {0}}}, \\tag {49}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            231,
+            418,
+            492,
+            449
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\nO \\left(\\frac {\\{\\mathrm{i} \\}}{\\{\\mathrm{ii} \\}}\\right) \\sim \\frac {k _ {\\parallel} u _ {\\parallel 0 \\mathrm{i}}}{\\omega} \\left(1 + \\frac {L _ {P _ {0 \\mathrm{i}}}}{L _ {u _ {\\parallel 0 \\mathrm{i}}}} - 2 \\frac {L _ {P _ {0 \\mathrm{i}}}}{L _ {B _ {0}}}\\right), \\tag {50}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            157,
+            453,
+            492,
+            485
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "where $L _ { \\mathrm { ( \\cdot ) } } \\equiv 1 / | \\nabla \\ln ( \\cdot ) |$ denotes the characteristic gradient length. In the case of $L _ { P _ { \\mathrm { 0 i } } } < L _ { B _ { 0 } } , L _ { P _ { \\mathrm { 0 i } } } \\lesssim L _ { u _ { \\parallel } \\mathrm { 0 i } }$ and $k _ { \\parallel } u _ { \\parallel 0 \\mathrm { i } } \\ll \\omega ,$ the terms {i} and {iii} are not important and can be dropped. For typical tokamak scalings, $L _ { B _ { 0 } } \\sim R _ { 0 } , L _ { P _ { 0 i } } \\sim a , L _ { u _ { \\parallel 0 i } } \\gtrsim a$ and $u _ { \\parallel 0 \\mathrm { i } } \\ll v _ { A } \\sim \\omega / k _ { \\parallel } , \\mathrm { s o } \\ L _ { P _ { 0 \\mathrm { i } } } \\ < \\ L _ { B _ { 0 } } , L _ { P _ { 0 \\mathrm { i } } } \\lesssim L _ { u _ { \\parallel 0 \\mathrm { i } } }$ and $k _ { \\parallel } u _ { \\parallel 0 \\mathrm { i } } \\ll$ ω are usually satisfied. Keeping term {ii} as the only FLR effect, the ion continuity equation becomes ",
+        "bbox": [
+            95,
+            486,
+            492,
+            579
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} Z _ {\\mathrm{i}} \\partial_ {t} \\delta n _ {\\mathrm{i}} + B _ {0} \\cdot \\nabla \\left(\\frac {Z _ {\\mathrm{i}} n _ {0 \\mathrm{i}} \\delta u _ {\\parallel \\mathrm{i}}}{B _ {0}}\\right) = - \\mathrm{i} \\omega Z _ {\\mathrm{i}} \\delta n _ {\\mathrm{i}} + \\nabla \\cdot \\delta J _ {\\parallel \\mathrm{i}} \\\\ \\approx - \\delta \\boldsymbol {B} \\cdot \\nabla \\left(\\frac {J _ {\\parallel 0 \\mathrm{i}}}{B _ {0}}\\right) - B _ {0} \\boldsymbol {v} _ {E} \\cdot \\nabla \\left(\\frac {Z _ {\\mathrm{i}} n _ {0 \\mathrm{i}}}{B _ {0}}\\right) \\\\ + \\frac {m _ {\\mathrm{i}} c ^ {2} n _ {0 \\mathrm{i}}}{B _ {0} ^ {2}} \\boldsymbol {v} _ {* \\mathrm{i}} \\cdot \\nabla \\nabla_ {\\perp} ^ {2} \\delta \\phi - c \\nabla \\times \\boldsymbol {b} _ {0} \\cdot \\nabla \\left(\\frac {\\delta P _ {\\parallel \\mathrm{i}}}{B _ {0}}\\right) \\\\ - c \\boldsymbol {b} _ {0} \\times \\nabla B _ {0} \\cdot \\nabla \\left(\\frac {\\delta P _ {\\perp \\mathrm{i}}}{B _ {0} ^ {2}}\\right) - \\frac {c \\nabla \\times \\boldsymbol {b} _ {0} \\cdot \\nabla B _ {0}}{B _ {0} ^ {2}} \\delta P _ {\\perp \\mathrm{i}} \\\\ - \\frac {c \\nabla \\times \\boldsymbol {b} _ {0}}{B _ {0}} \\cdot Z _ {\\mathrm{i}} n _ {0 \\mathrm{i}} \\nabla \\delta \\phi . \\tag {51} \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            95,
+            581,
+            492,
+            739
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "3.3. Reduction to linear ideal MHD ",
+        "text_level": 1,
+        "bbox": [
+            97,
+            751,
+            331,
+            764
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "The electron continuity equation (27) in the linear limit is ",
+        "bbox": [
+            97,
+            772,
+            468,
+            785
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} - e \\partial_ {t} \\delta n _ {\\mathrm{e}} - \\boldsymbol {B} _ {0} \\cdot \\nabla \\left(\\frac {e n _ {0 \\mathrm{e}} \\delta u _ {\\parallel \\mathrm{e}}}{B _ {0}}\\right) = \\mathrm{i} \\omega e \\delta n _ {\\mathrm{e}} + \\nabla \\cdot \\delta \\boldsymbol {J} _ {\\parallel \\mathrm{e}} \\\\ = - \\delta \\boldsymbol {B} \\cdot \\nabla \\left(\\frac {J _ {\\parallel 0 \\mathrm{e}}}{B _ {0}}\\right) + B _ {0} \\boldsymbol {v} _ {E} \\cdot \\nabla \\left(\\frac {e n _ {0 \\mathrm{e}}}{B _ {0}}\\right) \\\\ - c \\nabla \\times \\boldsymbol {b} _ {0} \\cdot \\nabla \\left(\\frac {\\delta P _ {\\parallel \\mathrm{e}}}{B _ {0}}\\right) - c \\boldsymbol {b} _ {0} \\times \\nabla B _ {0} \\cdot \\nabla \\left(\\frac {\\delta P _ {\\perp \\mathrm{e}}}{B _ {0} ^ {2}}\\right) \\\\ - \\frac {c \\nabla \\times \\boldsymbol {b} _ {0} \\cdot \\nabla B _ {0}}{B _ {0} ^ {2}} \\delta P _ {\\perp \\mathrm{e}} + \\frac {c \\nabla \\times \\boldsymbol {b} _ {0}}{B _ {0}} \\cdot e n _ {0 \\mathrm{e}} \\nabla \\delta \\phi . \\tag {52} \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            97,
+            788,
+            492,
+            913
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Plugging (52) and (51) into (41), and considering (39), quasineutrality $\\begin{array} { r } { \\sum _ { \\alpha } Z _ { \\alpha } n _ { 0 \\alpha } = 0 } \\end{array}$ and Ampere’s law for equilibrium \\` $\\begin{array} { r } { \\sum _ { \\alpha } J _ { \\parallel 0 \\alpha } = \\frac { c } { 4 \\pi } \\boldsymbol { b } _ { 0 } \\cdot \\nabla \\times \\boldsymbol { B } _ { 0 } , } \\end{array}$ we obtain: ",
+        "bbox": [
+            505,
+            99,
+            905,
+            142
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n0 = \\frac {\\omega (\\omega - \\omega_ {* \\mathrm{P}})}{v _ {\\mathrm{A}} ^ {2}} \\nabla_ {\\perp} ^ {2} \\delta \\phi + \\mathrm{i} B _ {0} \\cdot \\nabla \\left[ \\frac {\\nabla_ {\\perp} ^ {2} (k _ {\\parallel} \\delta \\phi)}{B _ {0}} \\right]\n$$",
+        "text_format": "latex",
+        "bbox": [
+            507,
+            146,
+            816,
+            179
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n- \\mathrm{i} \\nabla (k _ {\\parallel} \\delta \\phi) \\times \\boldsymbol {b} _ {0} \\cdot \\nabla \\left(\\frac {\\boldsymbol {b} _ {0} \\cdot \\nabla \\times \\boldsymbol {B} _ {0}}{B _ {0}}\\right)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            537,
+            180,
+            781,
+            210
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n- \\mathrm{i} \\omega \\frac {4 \\pi}{c} \\left[ \\nabla \\times \\boldsymbol {b} _ {0} \\cdot \\nabla \\left(\\frac {\\delta P _ {\\parallel}}{B _ {0}}\\right) + \\boldsymbol {b} _ {0} \\times \\nabla B _ {0} \\cdot \\nabla \\left(\\frac {\\delta P _ {\\perp}}{B _ {0} ^ {2}}\\right) \\right.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            537,
+            212,
+            885,
+            247
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left. + \\frac {\\nabla \\times \\boldsymbol {b} _ {0} \\cdot \\nabla B _ {0}}{B _ {0} ^ {2}} \\delta P _ {\\perp} \\right], \\tag {53}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            537,
+            249,
+            902,
+            286
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "where $\\begin{array} { r } { \\delta P _ { \\parallel } = \\sum _ { \\alpha } \\delta P _ { \\parallel \\alpha } , \\delta P _ { \\perp } = \\sum _ { \\alpha } \\delta P _ { \\perp \\alpha } . } \\end{array}$ , and ",
+        "bbox": [
+            507,
+            290,
+            806,
+            306
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\omega_ {* \\mathrm{P}} = - \\mathrm{i} \\boldsymbol {v} _ {* \\mathrm{i}} \\cdot \\nabla \\tag {54}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            650,
+            316,
+            902,
+            330
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "is the ion diamagnetic frequency. Note that $\\omega _ { * \\mathrm { P } }$ only operates on perturbed quantities. ",
+        "bbox": [
+            505,
+            341,
+            902,
+            368
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Now the first three terms of (53) match those of the ideal MHD eigenmode equation (A.9) in appendix A. The last term of (53), i.e. the pressure term, looks different from the corresponding term of (A.9). In appendices B and C, we show that the difference is negligible. Therefore, the gyrokinetic formulation reduces to the ideal MHD theory in the linear and long wavelength limit. ",
+        "bbox": [
+            505,
+            368,
+            904,
+            463
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "The first term in (53) is the inertial term, with the $\\omega _ { * \\mathrm { P } }$ term responsible for the kinetic ballooning mode. The second term is the field line bending term responsible for the shear Alfven wave. The third term is the current ´ driving term. Most previous gyrokinetic simulations drop this current driving term. Retaining this term in this formulation gives the capability to simulate current-driven modes such as the kink mode. The last term is the pressure gradient term responsible for pressure-driven instabilities such as the interchange instability and the ideal ballooning mode. Equation (53) shows that gyrokinetic simulation can be used to study kinetic MHD modes including interchange modes, kink modes and shear Alfven waves excited by energetic particles, ´ where kinetic effects are important. ",
+        "bbox": [
+            505,
+            463,
+            905,
+            653
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "4. Parallel equilibrium current effects on RSAE ",
+        "text_level": 1,
+        "bbox": [
+            505,
+            671,
+            870,
+            686
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "The gyrokinetic simulation model with equilibrium current and nonlinear terms has been implemented in GTC. The implementation details are given in appendices D and E. In this section, we verify the simulation model by demonstrating the effects of equilibrium current on RSAE as predicted by theory. ",
+        "bbox": [
+            505,
+            697,
+            905,
+            778
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "4.1. Analytic calculation ",
+        "text_level": 1,
+        "bbox": [
+            507,
+            796,
+            670,
+            809
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "In a reversed shear tokamak with concentric-circular flux surfaces, in a uniform plasma and zero-β limit, (53) for one n and m harmonic $\\delta \\phi ( r , \\theta , \\zeta ) = \\delta \\hat { \\phi } ( r ) \\exp [ \\mathrm { i } ( n \\zeta - m \\theta ) ]$ near the $q _ { \\mathrm { m i n } }$ surface becomes [4] ",
+        "bbox": [
+            505,
+            818,
+            904,
+            873
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {1}{r} \\frac {\\mathrm{d}}{\\mathrm{d} r} \\left(r \\Lambda \\frac {\\mathrm{d}}{\\mathrm{d} r} \\delta \\hat {\\phi}\\right) - \\frac {m ^ {2}}{r ^ {2}} \\Lambda   \\delta \\hat {\\phi} - \\frac {D}{r} \\delta \\hat {\\phi} = 0, \\tag {55}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            564,
+            882,
+            904,
+            913
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "header",
+        "text": "Nucl. Fusion 52 (2012) 023005 ",
+        "bbox": [
+            97,
+            80,
+            265,
+            92
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "header",
+        "text": "W. Deng et al ",
+        "bbox": [
+            828,
+            80,
+            905,
+            93
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "page_number",
+        "text": "5 ",
+        "bbox": [
+            495,
+            925,
+            505,
+            936
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "chart",
+        "img_path": "images/f3f2a06e12d6f59e5f6ce6f801e8d58c7bbb9c4b51985207b3faffa089edac02.jpg",
+        "content": "| x    | y     |\n| ---- | ----- |\n| min  | 1.69  |",
+        "chart_caption": [],
+        "chart_footnote": [],
+        "sub_type": "line",
+        "bbox": [
+            119,
+            99,
+            472,
+            234
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "chart",
+        "img_path": "images/fdbc732008ff1775bd50298bf6a7dc8ea78d1356ffd98b000f723fb221032279.jpg",
+        "content": "| r/a  | ωA/(vA/R0) for m=6 | ωA/(vA/R0) for m=7 |\n|------|---------------------|---------------------|\n| 0.0  | 0.8                 | 0.2                 |\n| 0.1  | 0.7                 | 0.15                |\n| 0.2  | 0.6                 | 0.1                 |\n| 0.3  | 0.5                 | 0.05                |\n| 0.4  | 0.45                | 0.0                 |\n| 0.5  | 0.4                 | 0.1                 |\n| 0.6  | 0.45                | 0.15                |\n| 0.7  | 0.5                 | 0.2                 |\n| 0.8  | 0.6                 | 0.3                 |\n| 0.9  | 0.7                 | 0.4                 |\n| 1.0  | 0.8                 | 0.5                 |",
+        "chart_caption": [
+            "Figure 1. (a) Safety factor q-profile. (b) Alfven continua of ´ $n = 4 , m = 6$ and $n = 4 , m = 7$ in the ideal MHD limit and without linear toroidal coupling; RSAE∗: frequency of m = 6 RSAE without equilibrium current (0.448 $v _ { \\mathrm { A 0 } } / R _ { 0 } )$ . "
+        ],
+        "chart_footnote": [],
+        "sub_type": "line",
+        "bbox": [
+            117,
+            236,
+            473,
+            394
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "where ",
+        "bbox": [
+            97,
+            466,
+            142,
+            478
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\Lambda = \\frac {\\omega^ {2}}{v _ {\\mathrm{A}} ^ {2}} - k _ {\\parallel} ^ {2}, \\tag {56}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            243,
+            474,
+            492,
+            507
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "and D represents contributions from fast ion pressure [6], background plasma pressure gradient [15], toroidal coupling [16], magnetic shear, etc. The first two terms of (55) give the Alfven continuum. The last term determines whether an´ eigenmode exists near the Alfven continuum extremum. Here´ we only consider the magnetic shear effect to examine the effects of the parallel equilibrium current $\\boldsymbol { b } _ { 0 } \\cdot \\nabla \\times \\boldsymbol { B } _ { 0 }$ . When the parallel equilibrium current is ignored, ",
+        "bbox": [
+            95,
+            511,
+            492,
+            619
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\nD = k _ {\\parallel} k _ {\\parallel} ^ {\\prime} + r k _ {\\parallel} k _ {\\parallel} ^ {\\prime \\prime}. \\tag {57}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            233,
+            627,
+            492,
+            646
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "The prime symbol (\u000e ) in this section denotes the derivative with respect to r . At the $q _ { \\mathrm { m i n } }$ surface, noting that $k _ { \\parallel } ^ { \\prime } = 0$ and $k _ { \\parallel } ^ { \\prime \\prime } \\neq 0 , D$ is nonzero and an RSAE exists as can be shown by numerically solving (55). With the inclusion of parallel equilibrium current [6], ",
+        "bbox": [
+            95,
+            652,
+            492,
+            721
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\nD = - 2 k _ {\\parallel} k _ {\\parallel} ^ {\\prime}, \\tag {58}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            247,
+            730,
+            492,
+            747
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "which is zero at the $q _ { \\mathrm { m i n } }$ surface and thus eigenmode does not exist. Note that other effects contributing to D mentioned above can also form an eigenmode. ",
+        "bbox": [
+            95,
+            753,
+            492,
+            796
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "4.2. Verification in simulation ",
+        "text_level": 1,
+        "bbox": [
+            97,
+            810,
+            292,
+            824
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "To verify the implementation of the equilibrium current, we simulate a tokamak case with concentric-circular flux surfaces. The parameters are taken from [4]. The q-profile is shown in figure 1(a), whose corresponding Alfven continua of ´ n = $4 , m = 6$ and $n = 4 , m = 7$ without linear toroidal coupling are shown in figure 1(b). The $n = 4 , m = 6$ mode is studied here to avoid complication by the toroidal coupling effect, because the toroidal coupling effect cannot make an RSAE below the continuum minimum [16]. In the ideal MHD limit, RSAE exists when the equilibrium current is not taken into account. ",
+        "bbox": [
+            95,
+            832,
+            495,
+            914
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            505,
+            99,
+            904,
+            165
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "The differences between the simulations without and with the equilibrium current can be seen in the contour plots of δφ in the radial-time space in figure 2. Figure 2(a) corresponds to the case without the equilibrium current. An eigenmode exists and the mode structures are horizontal, indicating that δφ at different radial locations oscillates at the same eigenmode frequency. For the case with the equilibrium current shown in figure 2(b), where no eigenmode exists, δφ at every radial location oscillates at the local continuum frequency, leading to the bending of the mode structures or the so-called phase mixing. The fast damping of the mode amplitude due to the phase mixing in figure 2(b) also indicates that there is no eigenmode in this case. Therefore, the simulation results are consistent with the analytic calculation in section 4.1. ",
+        "bbox": [
+            505,
+            165,
+            905,
+            351
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "5. Conclusion ",
+        "text_level": 1,
+        "bbox": [
+            507,
+            369,
+            616,
+            382
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "A nonlinear gyrokinetic simulation model incorporating equilibrium current has been formulated for studying kinetic magnetohydrodynamic processes in magnetized plasmas. This complete formulation enables gyrokinetic simulation of both pressure-gradient-driven and current-driven instabilities as well as their nonlinear interactions in multi-scale simulations. The gyrokinetic simulation model recovers the ideal magnetohydrodynamic theory in the linear long wavelength regime including ideal and kinetic ballooning modes, kink modes and shear Alfven waves. The implementation of this ´ model in the global gyrokinetic particle code has been verified for the simulation of the effects of equilibrium current on the reversed shear Alfven eigenmode in tokamaks.´ ",
+        "bbox": [
+            505,
+            394,
+            905,
+            568
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Acknowledgments ",
+        "text_level": 1,
+        "bbox": [
+            507,
+            583,
+            650,
+            599
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "The authors acknowledge useful discussions with L. Chen, P. Porazik, Z. Wang, Y. Xiao and H. Zhang. This work was supported by the US Department of Energy (DOE) SciDAC GSEP center and, in part, by the NSF. Simulations were performed using supercomputers at NERSC and ORNL. ",
+        "bbox": [
+            505,
+            609,
+            904,
+            677
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Appendix A. Linear ideal MHD theory with equilibrium current ",
+        "text_level": 1,
+        "bbox": [
+            505,
+            692,
+            840,
+            721
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "We begin with the single-fluid linearized momentum equation of the ideal MHD theory [17]. ",
+        "bbox": [
+            505,
+            731,
+            904,
+            759
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\nn _ {0 \\mathrm{i}} m _ {\\mathrm{i}} (\\partial_ {t} + \\boldsymbol {v} _ {0} \\cdot \\nabla) \\delta \\boldsymbol {v} + \\nabla \\cdot \\delta \\mathbb {P} = \\frac {1}{c} (\\delta \\boldsymbol {J} _ {\\perp} \\times \\boldsymbol {B} _ {0} + \\boldsymbol {J} _ {0} \\times \\delta \\boldsymbol {B}), (A. 1)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            514,
+            764,
+            904,
+            791
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "where the leading order of the equilibrium velocity is the ion diamagnetic velocity: ",
+        "bbox": [
+            505,
+            796,
+            904,
+            822
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\boldsymbol {v} _ {0} = \\boldsymbol {v} _ {*}, \\tag {A.2}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            673,
+            832,
+            904,
+            845
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "with $\\pmb { v } _ { \\ast \\mathrm { i } }$ defined in (48). The leading order of the perturbed velocity is the $\\mathbfcal { E } \\times \\mathbfcal { B }$ drift: ",
+        "bbox": [
+            505,
+            852,
+            904,
+            879
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\delta \\boldsymbol {v} _ {\\perp} = \\frac {c \\boldsymbol {b} _ {0} \\times \\nabla \\delta \\phi}{B _ {0}}. \\tag {A.3}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            638,
+            884,
+            904,
+            914
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "header",
+        "text": "Nucl. Fusion 52 (2012) 023005 ",
+        "bbox": [
+            97,
+            80,
+            265,
+            92
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "header",
+        "text": "W. Deng et al ",
+        "bbox": [
+            828,
+            80,
+            905,
+            93
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "page_number",
+        "text": "6 ",
+        "bbox": [
+            495,
+            926,
+            505,
+            936
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "chart",
+        "img_path": "images/28456d509a35e4f18e7a5890b43676a9ebd36302f1febd653b48b15afbdf3264.jpg",
+        "content": "| r/a   | u(R₀/v_A0) |\n|-------|------------|\n| 0.3   | 0          |\n| 0.4   | 50         |\n| 0.5   | 100        |\n| 0.6   | 150        |\n| 0.7   | 200        |",
+        "chart_caption": [],
+        "chart_footnote": [],
+        "sub_type": "heatmap",
+        "bbox": [
+            211,
+            101,
+            519,
+            307
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "chart",
+        "img_path": "images/6359558f18913f4f6b2374ab0c4d98828f70d67ac11361f22206e30ae55e4969.jpg",
+        "content": "| r/a   | Value |\n|-------|-------|\n| 0.3   | Low   |\n| 0.4   | Medium|\n| 0.5   | High  |\n| 0.6   | Medium|\n| 0.7   | Low   |",
+        "chart_caption": [
+            "Figure 2. Contour plots of $\\sqrt { \\langle \\delta \\phi ^ { 2 } \\rangle _ { \\mathrm { f s } } }$ in the radial-time space in RSAE simulations, where $\\langle \\cdot \\rangle _ { \\mathrm { f s } }$ indicates flux surface averaging: (a) without equilibrium current; (b) with the inclusion of equilibrium current. The time is normalized to $R _ { 0 } / v _ { \\mathrm { A 0 } } .$ , where $v _ { \\mathrm { A 0 } }$ is the on-axis Alfven´ velocity. "
+        ],
+        "chart_footnote": [],
+        "sub_type": "heatmap",
+        "bbox": [
+            522,
+            101,
+            791,
+            307
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "In (A.1), the δv $\\nabla \\ b { v } _ { 0 }$ term is dropped due to being higher order compared with $\\pmb { v } _ { 0 } \\cdot \\nabla \\delta \\pmb { v }$ . ",
+        "bbox": [
+            95,
+            369,
+            494,
+            395
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "In the following derivation, linear normal mode substitutions $( \\partial _ { t }  - \\mathrm { i } \\omega , b _ { 0 } \\cdot \\nabla  \\mathrm { i } k _ { \\parallel } )$ will be applied. By taking $B _ { 0 } \\times \\left( \\mathrm { A . 1 } \\right)$ and considering (A.3), we obtain: ",
+        "bbox": [
+            95,
+            395,
+            494,
+            438
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\delta \\boldsymbol {J} _ {\\perp} = \\frac {\\mathrm{i} (\\omega - \\omega_ {* \\mathrm{P}}) c ^ {2}}{4 \\pi v _ {\\mathrm{A}} ^ {2}} \\nabla_ {\\perp} \\delta \\phi + \\frac {c \\boldsymbol {b} _ {0}}{B _ {0}} \\times \\nabla \\cdot \\delta \\mathbb {P} \\\\ - \\frac {\\boldsymbol {b} _ {0}}{B _ {0}} \\times (J _ {\\parallel 0} \\boldsymbol {b} _ {0} \\times \\delta \\boldsymbol {B} _ {\\perp}) \\\\ = \\frac {\\mathrm{i} (\\omega - \\omega_ {* \\mathrm{P}}) c ^ {2}}{4 \\pi v _ {\\mathrm{A}} ^ {2}} \\nabla_ {\\perp} \\delta \\phi + \\frac {c b _ {0}}{B _ {0}} \\times \\nabla \\cdot \\delta \\mathbb {P} + \\frac {J _ {\\parallel 0}}{B _ {0}} \\delta B _ {\\perp}. \\tag {A.4} \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            95,
+            442,
+            494,
+            552
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "In the $\\delta E _ { \\parallel } = 0$ and $\\delta B _ { \\parallel } = 0$ limit, we have (40) and ",
+        "bbox": [
+            95,
+            558,
+            435,
+            573
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\delta \\boldsymbol {B} _ {\\perp} = \\nabla \\times (\\delta A _ {\\parallel} \\boldsymbol {b} _ {0}) \\simeq \\nabla \\delta A _ {\\parallel} \\times \\boldsymbol {b} _ {0}. \\tag {A.5}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            174,
+            583,
+            494,
+            599
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "By plugging the parallel Ampere law: \\` ",
+        "bbox": [
+            95,
+            609,
+            342,
+            624
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\delta J _ {\\parallel} = \\frac {c}{4 \\pi} \\boldsymbol {b} _ {0} \\cdot \\nabla \\times \\delta \\boldsymbol {B} _ {\\perp}, \\tag {A.6}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            210,
+            632,
+            494,
+            657
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\nJ _ {\\parallel 0} = \\frac {c}{4 \\pi} \\boldsymbol {b} _ {0} \\cdot \\nabla \\times \\boldsymbol {B} _ {0}, \\tag {A.7}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            218,
+            668,
+            494,
+            693
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "and (A.4) into the quasi-neutrality and charge conservation equation, we obtain: ",
+        "bbox": [
+            95,
+            697,
+            492,
+            725
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} 0 = \\nabla \\cdot \\delta \\boldsymbol {J} = \\nabla \\cdot \\delta \\boldsymbol {J} _ {\\perp} + \\nabla \\cdot \\delta \\boldsymbol {J} _ {\\parallel} \\\\ = \\frac {\\mathrm{i} (\\omega - \\omega_ {* \\mathrm{P}}) c ^ {2}}{4 \\pi} \\nabla \\cdot \\left(\\frac {1}{v _ {\\mathrm{A}} ^ {2}} \\nabla_ {\\perp} \\delta \\phi\\right) + c \\nabla \\cdot \\left(\\frac {\\boldsymbol {b} _ {0}}{B _ {0}} \\times \\nabla \\cdot \\delta \\mathbb {P}\\right) \\\\ + \\nabla \\cdot \\left(\\frac {J _ {\\parallel 0}}{B _ {0}} \\delta B _ {\\perp}\\right) + \\nabla \\cdot \\left(\\frac {\\delta J _ {\\parallel}}{B _ {0}} B _ {0}\\right) \\\\ = \\frac {\\mathrm{i} (\\omega - \\omega_ {* \\mathrm{P}}) c ^ {2}}{4 \\pi} \\nabla \\cdot \\left(\\frac {1}{v _ {\\mathrm{A}} ^ {2}} \\nabla_ {\\perp} \\delta \\phi\\right) + c \\nabla \\cdot \\left(\\frac {\\boldsymbol {b} _ {0}}{B _ {0}} \\times \\nabla \\cdot \\delta \\mathbb {P}\\right) \\\\ + \\delta B _ {\\perp} \\cdot \\nabla \\left(\\frac {J _ {\\parallel 0}}{B _ {0}}\\right) + \\frac {J _ {\\parallel 0}}{B _ {0}} \\nabla \\cdot \\delta B _ {\\perp} \\\\ + \\boldsymbol {B} _ {0} \\cdot \\nabla \\left(\\frac {\\delta J _ {\\parallel}}{B _ {0}}\\right) + \\frac {\\delta J _ {\\parallel}}{B _ {0}} \\nabla \\cdot \\boldsymbol {B} _ {0} \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            100,
+            733,
+            489,
+            915
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} = \\frac {\\mathrm{i} (\\omega - \\omega_ {* \\mathrm{P}}) c ^ {2}}{4 \\pi} \\nabla \\cdot \\left(\\frac {1}{v _ {\\mathrm{A}} ^ {2}} \\nabla_ {\\perp} \\delta \\phi\\right) + c \\nabla \\cdot \\left(\\frac {\\boldsymbol {b} _ {0}}{B _ {0}} \\times \\nabla \\cdot \\delta \\mathbb {P}\\right) \\\\ + \\frac {c ^ {2}}{4 \\pi \\omega} \\nabla (k _ {\\parallel} \\delta \\phi) \\times \\boldsymbol {b} _ {0} \\cdot \\nabla \\left(\\frac {\\boldsymbol {b} _ {0} \\cdot \\nabla \\times \\boldsymbol {B} _ {0}}{B _ {0}}\\right) \\\\ - \\frac {c ^ {2}}{4 \\pi \\omega} \\boldsymbol {B} _ {0} \\cdot \\nabla \\left[ \\frac {\\nabla_ {\\perp} ^ {2} (k _ {\\parallel} \\delta \\phi)}{B _ {0}} \\right]. \\tag {A.8} \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            524,
+            368,
+            905,
+            468
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "In the $L _ { v _ { \\mathrm { A } } } \\gg L _ { \\delta \\phi }$ limit, rewrite (A.8) to get the ideal MHD equation with equilibrium current: ",
+        "bbox": [
+            505,
+            476,
+            905,
+            506
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\frac {\\omega (\\omega - \\omega_ {* \\mathrm{P}})}{v _ {\\mathrm{A}} ^ {2}} \\nabla_ {\\perp} ^ {2} \\delta \\phi + \\mathrm{i} B _ {0} \\cdot \\nabla \\left[ \\frac {\\nabla_ {\\perp} ^ {2} (k _ {\\parallel} \\delta \\phi)}{B _ {0}} \\right] \\\\ - \\mathrm{i} \\nabla (k _ {\\parallel} \\delta \\phi) \\times \\boldsymbol {b} _ {0} \\cdot \\nabla \\left(\\frac {\\boldsymbol {b} _ {0} \\cdot \\nabla \\times \\boldsymbol {B} _ {0}}{B _ {0}}\\right) \\\\ - \\mathrm{i} \\omega \\frac {4 \\pi}{c} \\nabla \\cdot \\left(\\frac {\\boldsymbol {b} _ {0}}{B _ {0}} \\times \\nabla \\cdot \\delta \\mathbb {P}\\right) = 0. \\tag {A.9} \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            507,
+            512,
+            905,
+            608
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "In section 3, we showed that in the long wavelength limit, the gyrokinetic formulation used in GTC reduces to this equation. ",
+        "bbox": [
+            505,
+            614,
+            905,
+            642
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Appendix B. The pressure term mismatch between gyrokinetic and MHD theory is negligible ",
+        "text_level": 1,
+        "bbox": [
+            505,
+            665,
+            890,
+            693
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "For comparison, we write down the pressure terms (with the −iω4π/c coefficients removed) from the two different approaches of MHD and gyrokinetic: ",
+        "bbox": [
+            505,
+            706,
+            905,
+            747
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{PT} _ {\\mathrm{MHD}} = \\nabla \\cdot \\left(\\frac {\\boldsymbol {b} _ {0}}{B _ {0}} \\times \\nabla \\cdot \\delta \\mathbb {P}\\right), \\tag {B.1}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            507,
+            755,
+            904,
+            785
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{PT} _ {\\mathrm{GK}} = \\nabla \\times \\boldsymbol {b} _ {0} \\cdot \\nabla \\left(\\frac {\\delta P _ {\\parallel}}{B _ {0}}\\right) + \\boldsymbol {b} _ {0} \\times \\nabla B _ {0} \\cdot \\nabla \\left(\\frac {\\delta P _ {\\perp}}{B _ {0} ^ {2}}\\right)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            507,
+            787,
+            847,
+            818
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n+ \\frac {\\nabla \\times \\boldsymbol {b} _ {0} \\cdot \\nabla B _ {0}}{B _ {0} ^ {2}} \\delta P _ {\\perp}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            552,
+            819,
+            687,
+            848
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n= \\frac {\\boldsymbol {b} _ {0} \\times \\nabla B _ {0}}{B _ {0} ^ {2}} \\cdot \\nabla (\\delta P _ {\\perp} + \\delta P _ {\\parallel}) + \\frac {\\nabla \\times \\boldsymbol {B} _ {0}}{B _ {0} ^ {2}} \\cdot \\nabla \\delta P _ {\\parallel}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            537,
+            850,
+            845,
+            881
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n+ \\frac {\\nabla \\times \\boldsymbol {B} _ {0} \\cdot \\nabla B _ {0}}{B _ {0} ^ {3}} (\\delta P _ {\\perp} - \\delta P _ {\\parallel}). \\tag {B.2}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            552,
+            883,
+            902,
+            913
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "header",
+        "text": "Nucl. Fusion 52 (2012) 023005 ",
+        "bbox": [
+            97,
+            80,
+            265,
+            92
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "header",
+        "text": "W. Deng et al ",
+        "bbox": [
+            828,
+            80,
+            905,
+            93
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "page_number",
+        "text": "7 ",
+        "bbox": [
+            495,
+            925,
+            505,
+            936
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Assuming δP is diagonal, which can be justified in the long wavelength limit $( k _ { \\perp } \\rho _ { \\mathrm { i } } \\ll 1 )$ : ",
+        "bbox": [
+            95,
+            99,
+            494,
+            127
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\delta \\mathbb {P} = \\delta P _ {\\parallel} \\boldsymbol {b} _ {0} \\boldsymbol {b} _ {0} + \\delta P _ {\\perp} (\\mathbb {I} - \\boldsymbol {b} _ {0} \\boldsymbol {b} _ {0}) \\\\ = \\delta P _ {\\perp} \\mathbb {I} + (\\delta P _ {\\parallel} - \\delta P _ {\\perp}) \\boldsymbol {b} _ {0} \\boldsymbol {b} _ {0}, \\tag {B.3} \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            124,
+            131,
+            492,
+            165
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "we have: ",
+        "bbox": [
+            97,
+            171,
+            159,
+            181
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\mathrm{PT} _ {\\mathrm{MHD}} = \\frac {\\nabla \\times \\boldsymbol {B} _ {0} + \\boldsymbol {b} _ {0} \\times \\nabla B _ {0}}{B _ {0} ^ {2}} \\cdot \\nabla \\delta P _ {\\perp} + \\frac {\\boldsymbol {b} _ {0} \\times \\nabla B _ {0}}{B _ {0} ^ {2}} \\cdot \\nabla \\delta P _ {\\parallel} \\\\ + \\frac {(\\nabla \\times \\boldsymbol {B} _ {0}) _ {\\perp}}{B _ {0}} \\cdot \\nabla \\left(\\frac {\\delta P _ {\\parallel} - \\delta P _ {\\perp}}{B _ {0}}\\right) \\\\ + \\frac {\\delta P _ {\\parallel} - \\delta P _ {\\perp}}{B _ {0}} \\left\\{\\nabla \\cdot \\left[ \\frac {(\\nabla \\times \\boldsymbol {B} _ {0}) _ {\\perp}}{B _ {0}} \\right] - \\frac {\\nabla \\times \\boldsymbol {B} _ {0} \\cdot \\nabla B _ {0}}{B _ {0} ^ {2}} \\right\\}. \\tag {B.4} \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            95,
+            185,
+            490,
+            296
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "From a first glance, (B.4) seems to differ from (B.2). We calculate the mismatch: ",
+        "bbox": [
+            95,
+            303,
+            494,
+            329
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\mathrm{PT} _ {\\mathrm{MHD}} - \\mathrm{PT} _ {\\mathrm{GK}} = \\nabla \\cdot \\left(\\frac {b _ {0}}{B _ {0}} \\times \\nabla \\cdot \\delta \\mathbb {P}\\right) \\\\ - \\left[ \\underbrace {\\frac {\\boldsymbol {b} _ {0} \\times \\nabla B _ {0}}{B _ {0} ^ {2}} \\cdot \\nabla (\\delta P _ {\\perp} + \\delta P _ {\\parallel})} _ {\\{1 \\}} \\right. \\\\ \\underbrace {+ \\frac {\\nabla \\times \\boldsymbol {B} _ {0}}{B _ {0} ^ {2}} \\cdot \\nabla \\delta P _ {\\parallel}} _ {\\{2 \\}} \\underbrace {+ \\frac {\\nabla \\times \\boldsymbol {B} _ {0} \\cdot \\nabla B _ {0}}{B _ {0} ^ {3}} (\\delta P _ {\\perp} - \\delta P _ {\\parallel})} _ {\\{3 \\}} \\Bigg ] \\\\ = \\frac {\\nabla \\times \\boldsymbol {B} _ {0}}{B _ {0} ^ {2}} \\cdot \\nabla \\delta P _ {\\perp} - \\frac {(\\nabla \\times \\boldsymbol {B} _ {0}) _ {\\parallel}}{B _ {0}} \\cdot \\nabla \\left(\\frac {\\delta P _ {\\parallel}}{B _ {0}}\\right) \\\\ - \\frac {(\\nabla \\times \\boldsymbol {B} _ {0}) _ {\\perp}}{B _ {0}} \\cdot \\nabla \\left(\\frac {\\delta P _ {\\perp}}{B _ {0}}\\right) \\\\ + \\frac {\\delta P _ {\\parallel}}{B _ {0}} \\left\\{\\nabla \\cdot \\left[ \\frac {(\\nabla \\times \\boldsymbol {B} _ {0}) _ {\\perp}}{B _ {0}} \\right] - \\frac {\\nabla \\times \\boldsymbol {B} _ {0} \\cdot \\nabla B _ {0}}{B _ {0} ^ {2}} \\right\\} \\\\ - \\frac {\\delta P _ {\\perp}}{B _ {0}} \\nabla \\cdot \\frac {(\\nabla \\times \\boldsymbol {B} _ {0}) _ {\\perp}}{B _ {0}} \\\\ = \\underbrace {\\frac {(\\nabla \\times \\boldsymbol {B} _ {0}) _ {\\parallel}}{B _ {0} ^ {2}} \\cdot \\nabla (\\delta P _ {\\perp} - \\delta P _ {\\parallel})} _ {\\{4 \\}} \\\\ \\underbrace {+ 2 \\frac {(\\nabla \\times \\boldsymbol {B} _ {0}) _ {\\perp} \\cdot \\nabla B _ {0}}{B _ {0} ^ {3}} (\\delta P _ {\\perp} - \\delta P _ {\\parallel})} _ {\\{5 \\}} \\\\ \\underbrace {+ \\frac {\\nabla \\cdot [ (\\nabla \\times \\boldsymbol {B} _ {0}) _ {\\perp} ]}{B _ {0} ^ {2}} (\\delta P _ {\\parallel} - \\delta P _ {\\perp})} _ {\\{6 \\}}. \\tag {B.5} \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            95,
+            332,
+            460,
+            746
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "It can be immediately seen that if $\\delta P _ { \\perp } = \\delta P _ { \\| }$ , e.g. in the isotropic or adiabatic limit, the mismatch vanishes. In the case of $\\delta P _ { \\perp } \\ne \\delta P _ { \\| }$ , assuming ${ \\cal O } ( \\delta P _ { \\perp } ) \\sim { \\cal O } ( \\delta P _ { \\| } ) \\sim { \\cal O } ( \\delta P _ { \\perp } \\pm$ $\\delta P _ { \\| } )$ , the mismatch is shown below to be small compared with the pressure term as follows. ",
+        "bbox": [
+            95,
+            752,
+            494,
+            819
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Here we use the scalings of ${ \\cal O } ( k _ { \\parallel } / k _ { \\perp } ) \\sim { \\cal O } [ 1 / ( k _ { \\perp } R _ { 0 } ) ] \\sim$ $O ( a / R _ { 0 } ) \\sim O ( \\epsilon ) , O ( \\beta R _ { 0 } / L _ { P _ { 0 } } ) \\sim 1$ and $O [ ( 2 - s ) / q ] \\sim 1 .$ . We first estimate the order of the terms of {1}, {2} and {3} to find out the leading order of the pressure term. ",
+        "bbox": [
+            95,
+            820,
+            494,
+            875
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\nO (\\{1 \\}) \\sim \\frac {k _ {\\perp}}{R _ {0}} \\frac {\\delta P _ {\\perp , \\parallel}}{B _ {0}}, \\tag {B.6}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            226,
+            884,
+            492,
+            914
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\nO (\\{2 \\}) \\sim \\left(\\frac {\\beta k _ {\\perp}}{2 L _ {P _ {0}}} + \\frac {2 - s}{q} \\frac {k _ {\\parallel}}{R _ {0}}\\right) \\frac {\\delta P _ {\\perp , \\parallel}}{B _ {0}}, \\tag {B.7}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            579,
+            99,
+            904,
+            130
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\nO (\\{3 \\}) \\sim \\frac {\\beta}{2 L _ {P _ {0}} R _ {0}} \\frac {\\delta P _ {\\perp , \\parallel}}{B _ {0}}, \\tag {B.8}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            620,
+            133,
+            904,
+            162
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\nO \\left(\\frac {\\{2 \\}}{\\{1 \\}}\\right) \\sim \\frac {\\beta R _ {0}}{2 L _ {P _ {0}}} + \\frac {2 - s}{q} \\frac {k _ {\\parallel}}{k _ {\\perp}} \\sim 1, \\tag {B.9}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            589,
+            165,
+            904,
+            196
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\nO \\left(\\frac {\\{3 \\}}{\\{1 \\}}\\right) \\sim \\frac {\\beta R _ {0}}{2 L _ {P _ {0}}} \\frac {1}{k _ {\\perp} R _ {0}} \\sim O (\\epsilon). \\tag {B.10}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            596,
+            199,
+            904,
+            230
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "The terms {1} and {2} are the leading order terms. Next we only need to compare the mismatch with one of the leading order terms {1}. Using (C.5) and (C.6) in appendix C, we obtain ",
+        "bbox": [
+            505,
+            231,
+            904,
+            273
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\nO (\\{4 \\}) \\sim \\frac {2 - s}{q B _ {0} R _ {0}} k _ {\\parallel} \\delta P _ {\\perp , \\parallel}, \\tag {B.11}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            616,
+            279,
+            904,
+            309
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\nO (\\{5 \\}) \\sim O (\\{6 \\}) \\sim \\frac {\\beta}{L _ {P _ {0}} R _ {0}} \\frac {\\delta P _ {\\perp , \\parallel}}{B _ {0}} \\tag {B.12}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            594,
+            313,
+            904,
+            344
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\nO \\left(\\frac {\\{4 \\}}{\\{1 \\}}\\right) \\sim \\frac {2 - s}{q} \\frac {k _ {\\parallel}}{k _ {\\perp}} \\sim O (\\epsilon), \\tag {B.13}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            601,
+            347,
+            904,
+            378
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\nO \\left(\\frac {\\{5 \\}}{\\{1 \\}}\\right) \\sim O \\left(\\frac {\\{6 \\}}{\\{1 \\}}\\right) \\sim \\frac {\\beta R _ {0} / L _ {P _ {0}}}{k _ {\\perp} R _ {0}} \\sim O (\\epsilon). \\tag {B.14}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            539,
+            380,
+            904,
+            411
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Hence, the mismatch is not important even in the presence of anisotropic perturbed pressure. Therefore, the gyrokinetic model reduces to the ideal MHD model in the long wavelength and linear limit. ",
+        "bbox": [
+            505,
+            413,
+            904,
+            466
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Appendix C. Estimation of some magnetic field parameters in a tokamak ",
+        "text_level": 1,
+        "bbox": [
+            505,
+            483,
+            863,
+            511
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "This appendix is to provide the derivation of the estimation of some quantities used in appendix B. ",
+        "bbox": [
+            505,
+            521,
+            904,
+            549
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Noting that the safety factor q $\\approx r B _ { \\zeta } / ( R _ { 0 } B _ { \\theta } ) = \\epsilon B _ { \\zeta } / B _ { \\theta }$ where $\\epsilon = r / R _ { 0 }$ , the equilibrium magnetic field reads ",
+        "bbox": [
+            505,
+            549,
+            902,
+            576
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\boldsymbol {B} _ {0} = B _ {\\theta} \\hat {\\boldsymbol {\\theta}} + B _ {\\zeta} \\hat {\\boldsymbol {\\zeta}}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            536,
+            577,
+            650,
+            595
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n= B _ {\\zeta} \\left(\\frac {\\epsilon}{q} \\hat {\\boldsymbol {\\theta}} + \\hat {\\boldsymbol {\\zeta}}\\right),\n$$",
+        "text_format": "latex",
+        "bbox": [
+            563,
+            596,
+            677,
+            626
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "where $B _ { \\theta }$ and $B _ { \\zeta }$ are the poloidal and toroidal components, respectively, while $\\hat { \\pmb { \\theta } }$ and $\\hat { \\boldsymbol { \\zeta } }$ are the unit vectors in the poloidal and toroidal directions, respectively. The toroidal vacuum field writes ",
+        "bbox": [
+            505,
+            627,
+            904,
+            680
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\nB _ {\\zeta} = \\frac {B _ {\\mathrm{a}} R _ {0}}{R} = \\frac {B _ {\\mathrm{a}}}{1 + \\epsilon \\cos \\theta}. \\tag {C.1}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            616,
+            678,
+            904,
+            706
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "This can be used to estimate the parallel component of $\\nabla \\times \\mathbf { } B _ { 0 }$ ",
+        "bbox": [
+            507,
+            708,
+            902,
+            722
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n(\\nabla \\times \\boldsymbol {B} _ {0}) _ {\\parallel} \\approx \\frac {\\hat {\\zeta}}{r} \\left[ \\partial_ {r} \\left(r \\frac {\\epsilon}{q} B _ {\\zeta}\\right) \\right]\n$$",
+        "text_format": "latex",
+        "bbox": [
+            536,
+            724,
+            739,
+            756
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\approx \\hat {\\zeta} \\frac {B _ {0}}{q R _ {0}} (2 - s), \\tag {C.2}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            611,
+            758,
+            904,
+            785
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "where ",
+        "bbox": [
+            507,
+            788,
+            552,
+            799
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\ns = \\frac {r}{q} \\frac {\\mathrm{d} q}{\\mathrm{d} r} \\tag {C.3}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            670,
+            797,
+            904,
+            827
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "is the magnetic shear. For the perpendicular component of $\\nabla \\times \\boldsymbol { B } _ { 0 }$ , the force balance equation is used: ",
+        "bbox": [
+            507,
+            829,
+            904,
+            856
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\nabla P _ {0} = \\frac {1}{c} \\boldsymbol {J} _ {0} \\times \\boldsymbol {B} _ {0}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            536,
+            858,
+            658,
+            885
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n= \\frac {1}{4 \\pi} (\\nabla \\times \\boldsymbol {B} _ {0}) \\times \\boldsymbol {B} _ {0}. \\tag {C.4}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            571,
+            887,
+            904,
+            914
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "header",
+        "text": "Nucl. Fusion 52 (2012) 023005 ",
+        "bbox": [
+            97,
+            80,
+            265,
+            92
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "header",
+        "text": "W. Deng et al ",
+        "bbox": [
+            828,
+            80,
+            904,
+            93
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "page_number",
+        "text": "8 ",
+        "bbox": [
+            495,
+            925,
+            505,
+            936
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Take $b _ { 0 } \\times ( \\mathrm { C . 4 } )$ to obtain: ",
+        "bbox": [
+            97,
+            99,
+            265,
+            112
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n(\\nabla \\times \\boldsymbol {B} _ {0}) _ {\\perp} = \\frac {4 \\pi}{B _ {0}} \\boldsymbol {b} _ {0} \\times \\nabla P _ {0}. \\tag {C.5}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            200,
+            123,
+            494,
+            152
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Meanwhile, ",
+        "bbox": [
+            97,
+            161,
+            179,
+            174
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\nabla \\cdot [ (\\nabla \\times \\boldsymbol {B} _ {0}) _ {\\perp} ] = 4 \\pi \\nabla \\cdot \\left(\\frac {\\boldsymbol {b} _ {0}}{B _ {0}} \\times \\nabla P _ {0}\\right)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            95,
+            179,
+            364,
+            209
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n= \\frac {4 \\pi}{B _ {0} ^ {2}} (\\nabla \\times \\boldsymbol {B} _ {0} + 2 \\boldsymbol {b} _ {0} \\times \\nabla B _ {0}) \\cdot \\nabla P _ {0}. \\tag {C.6}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            127,
+            211,
+            494,
+            241
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "It is also straightforward to estimate these quantities: ",
+        "bbox": [
+            95,
+            246,
+            438,
+            260
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\nabla B _ {0} \\approx - \\frac {B _ {\\mathrm{a}} R _ {0}}{R ^ {2}} \\hat {\\boldsymbol {R}} \\approx - \\frac {B _ {\\mathrm{a}} R _ {0}}{R ^ {2}} (\\hat {\\boldsymbol {r}} \\cos \\theta - \\hat {\\boldsymbol {\\theta}} \\sin \\theta), \\tag {C.7}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            119,
+            269,
+            494,
+            297
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\boldsymbol {b} _ {0} \\times \\nabla B _ {0} \\approx \\frac {B _ {\\mathrm{a}} R _ {0}}{R ^ {2}} \\left[ - \\hat {\\boldsymbol {r}} \\sin \\theta - \\hat {\\boldsymbol {\\theta}} \\cos \\theta + \\hat {\\zeta} \\frac {\\epsilon}{q} \\cos \\theta \\right] \\tag {C.8}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            107,
+            307,
+            494,
+            338
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Appendix D. Implementation of the equilibrium current terms ",
+        "text_level": 1,
+        "bbox": [
+            95,
+            356,
+            460,
+            384
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "In this appendix, we first apply the parallel Ampere law \\` constraint to the electron parallel equilibrium flow, then write the equilibrium current terms in magnetic coordinates, and finally normalize them so that they can be straightforwardly implemented into GTC. ",
+        "bbox": [
+            95,
+            395,
+            494,
+            464
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "D.1. Electron equilibrium flow constrained by Ampere’s law \\` ",
+        "text_level": 1,
+        "bbox": [
+            95,
+            483,
+            487,
+            498
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Using the parallel Ampere law ( \\` 34), (28) becomes: ",
+        "bbox": [
+            97,
+            505,
+            426,
+            520
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n0 = \\partial_ {t} \\delta n _ {\\mathrm{e}} + \\boldsymbol {B} _ {0} \\cdot \\nabla \\left(\\frac {n _ {0 \\mathrm{e}} \\delta u _ {\\parallel \\mathrm{e}}}{B _ {0}}\\right) + B _ {0} \\boldsymbol {v} _ {E} \\cdot \\nabla \\left(\\frac {n _ {0 \\mathrm{e}}}{B _ {0}}\\right)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            95,
+            524,
+            428,
+            555
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n- n _ {0 \\mathrm{e}} (\\delta \\boldsymbol {v} _ {* \\mathrm{e}} + \\boldsymbol {v} _ {E}) \\cdot \\frac {\\nabla B _ {0}}{B _ {0}}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            132,
+            556,
+            290,
+            585
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n+ \\delta \\boldsymbol {B} \\cdot \\nabla \\left(\\sum_ {\\alpha \\neq \\mathrm{e}} \\frac {Z _ {\\alpha} n _ {0 \\alpha} u _ {\\parallel 0 \\alpha}}{e B _ {0}} - \\frac {c}{4 \\pi e B _ {0}} \\boldsymbol {b} _ {0} \\cdot \\nabla \\times \\boldsymbol {B} _ {0}\\right)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            132,
+            587,
+            458,
+            629
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n+ \\frac {c \\nabla \\times \\boldsymbol {B} _ {0}}{B _ {0} ^ {2}} \\cdot \\left[ \\underbrace {- \\frac {\\nabla \\delta P _ {\\parallel \\mathrm{e}}}{e}} _ {\\{\\mathrm{I} \\}} \\underbrace {- \\frac {(\\delta P _ {\\perp \\mathrm{e}} - \\delta P _ {\\parallel \\mathrm{e}}) \\nabla B _ {0}}{e B _ {0}}} _ {\\{\\mathrm{II} \\}} + n _ {0 \\mathrm{e}} \\nabla \\phi \\right]\n$$",
+        "text_format": "latex",
+        "bbox": [
+            132,
+            631,
+            492,
+            695
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n+ \\delta \\boldsymbol {B} \\cdot \\nabla \\left(\\frac {n _ {0 \\mathrm{e}} \\delta u _ {\\parallel \\mathrm{e}}}{B _ {0}}\\right) + B _ {0} \\boldsymbol {v} _ {E} \\cdot \\nabla \\left(\\frac {\\delta n _ {\\mathrm{e}}}{B _ {0}}\\right)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            132,
+            697,
+            391,
+            726
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n+ \\frac {c \\delta n _ {\\mathrm{e}}}{B _ {0} ^ {2}} \\boldsymbol {b} _ {0} \\times \\nabla B _ {0} \\cdot \\nabla \\phi + \\frac {c \\delta n _ {\\mathrm{e}}}{B _ {0} ^ {2}} \\nabla \\times \\boldsymbol {B} _ {0} \\cdot \\nabla \\phi . \\tag {D.1}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            132,
+            728,
+            497,
+            758
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Term {II} compared with term {I} is of order $1 / ( k _ { \\perp } R _ { 0 } ) \\ll 1 _ { : }$ , so it can be dropped. ",
+        "bbox": [
+            95,
+            763,
+            494,
+            791
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "D.2. Equilibrium current terms in magnetic coordinates ",
+        "text_level": 1,
+        "bbox": [
+            95,
+            809,
+            460,
+            822
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "The magnetic coordinates [1, 18] are used in GTC, so the equilibrium magnetic field is expressed as ",
+        "bbox": [
+            95,
+            831,
+            494,
+            859
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\boldsymbol {B} _ {0} = g (\\psi) \\nabla \\zeta + I (\\psi) \\nabla \\theta + \\delta (\\psi , \\theta) \\nabla \\psi \\tag {D.2}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            164,
+            870,
+            494,
+            885
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n= q \\nabla \\psi \\times \\nabla \\theta - \\nabla \\psi \\times \\nabla \\zeta . \\tag {D.3}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            191,
+            887,
+            492,
+            902
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "The Jacobian is ",
+        "bbox": [
+            507,
+            99,
+            613,
+            112
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathcal {J} ^ {- 1} = \\nabla \\psi \\cdot \\nabla \\theta \\times \\nabla \\zeta = \\frac {B _ {0} ^ {2}}{g q + I}. \\qquad \\mathrm{(D.4)}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            593,
+            122,
+            905,
+            153
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "The curl of the magnetic field then reads ",
+        "bbox": [
+            536,
+            162,
+            800,
+            175
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\nabla \\times \\boldsymbol {B} _ {0} = g ^ {\\prime} \\nabla \\psi \\times \\nabla \\zeta + (I ^ {\\prime} - \\partial_ {\\theta} \\delta) \\nabla \\psi \\times \\nabla \\theta , \\tag {D.5}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            532,
+            187,
+            905,
+            203
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "where the prime symbol (\u000e ) denotes the derivative with respect to $\\psi .$ . The parallel component writes ",
+        "bbox": [
+            505,
+            214,
+            905,
+            242
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\boldsymbol {b} _ {0} \\cdot \\nabla \\times \\boldsymbol {B} _ {0} = B _ {0} \\frac {g (I ^ {\\prime} - \\partial_ {\\theta} \\delta) - I g ^ {\\prime}}{g q + I}. \\tag {D.6}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            583,
+            250,
+            904,
+            282
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "The fifth term of (D.1) can be expanded into two components: ",
+        "bbox": [
+            505,
+            292,
+            905,
+            319
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\frac {Z _ {\\alpha}}{e} \\delta \\boldsymbol {B} \\cdot \\nabla \\left(\\frac {n _ {0 \\alpha} u _ {\\parallel 0 \\alpha}}{B _ {0}}\\right) \\\\ \\approx \\frac {Z _ {\\alpha}}{e} \\nabla \\delta A _ {\\parallel} \\times \\boldsymbol {b} _ {0} \\cdot \\nabla \\left(\\frac {n _ {0 \\alpha} u _ {\\parallel 0 \\alpha}}{B _ {0}}\\right) \\\\ = \\frac {\\mathcal {J} ^ {- 1}}{B _ {0}} \\bigg [ (g \\partial_ {\\theta} \\delta A _ {\\parallel} - I \\partial_ {\\zeta} \\delta A _ {\\parallel}) \\partial_ {\\psi} \\left(\\frac {n _ {0 \\alpha} u _ {\\parallel 0 \\alpha}}{B _ {0}}\\right) \\\\ + (\\delta \\partial_ {\\zeta} \\delta A _ {\\parallel} - g \\partial_ {\\psi} \\delta A _ {\\parallel}) \\partial_ {\\theta} \\left(\\frac {n _ {0 \\alpha} u _ {\\parallel 0 \\alpha}}{B _ {0}}\\right) \\\\ \\left. + \\left(I \\partial_ {\\psi} \\delta A _ {\\parallel} - \\delta \\partial_ {\\theta} \\delta A _ {\\parallel}\\right) \\partial_ {\\zeta} \\left(\\frac {n _ {0 \\alpha} u _ {\\parallel 0 \\alpha}}{B _ {0}}\\right) \\right], \\tag {D.7} \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            507,
+            323,
+            905,
+            483
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} - \\frac {c}{4 \\pi e} \\delta \\boldsymbol {B} \\cdot \\nabla \\left(\\frac {\\boldsymbol {b} _ {0} \\cdot \\nabla \\times \\boldsymbol {B} _ {0}}{B _ {0}}\\right) \\\\ \\approx - \\frac {c}{4 \\pi e} \\nabla \\delta A _ {\\parallel} \\times \\boldsymbol {b} _ {0} \\cdot \\nabla \\left[ \\frac {g (I ^ {\\prime} - \\partial_ {\\theta} \\delta) - I g ^ {\\prime}}{g q + I} \\right] \\\\ = \\frac {c}{4 \\pi e} \\frac {\\mathcal {J} ^ {- 1}}{B _ {0}} \\left[ - g (\\partial_ {\\psi} S) (\\partial_ {\\theta} \\delta A _ {\\parallel}) \\right. \\\\ \\left. + \\left(I \\partial_ {\\psi} S + \\frac {g \\delta \\partial_ {\\theta} ^ {2} \\delta}{g q + I}\\right) \\left(\\partial_ {\\zeta} \\delta A _ {\\parallel}\\right) - \\frac {g ^ {2} \\partial_ {\\theta} ^ {2} \\delta}{g q + I} \\left(\\partial_ {\\psi} \\delta A _ {\\parallel}\\right) \\right], \\tag {D.8} \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            507,
+            493,
+            905,
+            646
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "where ",
+        "bbox": [
+            507,
+            655,
+            552,
+            665
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\partial_ {\\psi} S = \\partial_ {\\psi} \\left[ \\frac {g (I ^ {\\prime} - \\partial_ {\\theta} \\delta) - I g ^ {\\prime}}{g q + I} \\right] \\\\ = \\frac {g (I ^ {\\prime \\prime} - \\partial_ {\\psi} \\partial_ {\\theta} \\delta) - g ^ {\\prime} \\partial_ {\\theta} \\delta - I g ^ {\\prime \\prime}}{g q + I} \\\\ - \\frac {[ g (I ^ {\\prime} - \\partial_ {\\theta} \\delta) - I g ^ {\\prime} ] (g ^ {\\prime} q + g q ^ {\\prime} + I ^ {\\prime})}{(g q + I) ^ {2}}. \\tag {D.9} \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            536,
+            670,
+            905,
+            763
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "The sixth term of (D.1) becomes the summation of these two terms: ",
+        "bbox": [
+            505,
+            768,
+            905,
+            793
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} - \\frac {c \\nabla \\times \\boldsymbol {B} _ {0}}{e B _ {0} ^ {2}} \\cdot \\nabla \\delta P _ {\\parallel e} \\\\ = - \\frac {c}{e (g q + I)} [ - g ^ {\\prime} \\partial_ {\\theta} \\delta P _ {\\parallel \\mathrm{e}} + (I ^ {\\prime} - \\partial_ {\\theta} \\delta) \\partial_ {\\zeta} \\delta P _ {\\parallel \\mathrm{e}} ]. \\tag {D.10} \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            507,
+            797,
+            905,
+            857
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\nn _ {0 \\mathrm{e}} \\frac {c \\nabla \\times \\boldsymbol {B} _ {0}}{B _ {0} ^ {2}} \\cdot \\nabla \\delta \\phi = \\frac {n _ {0 \\mathrm{e}} c}{g q + I} [ - g ^ {\\prime} \\partial_ {\\theta} \\delta \\phi + (I ^ {\\prime} - \\partial_ {\\theta} \\delta) \\partial_ {\\zeta} \\delta \\phi ]. \\tag {D.11}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            507,
+            868,
+            904,
+            913
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "header",
+        "text": "Nucl. Fusion 52 (2012) 023005 ",
+        "bbox": [
+            97,
+            80,
+            265,
+            92
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "header",
+        "text": "W. Deng et al ",
+        "bbox": [
+            828,
+            80,
+            905,
+            93
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "page_number",
+        "text": "9 ",
+        "bbox": [
+            495,
+            925,
+            507,
+            936
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "The last term of (D.1) reads ",
+        "bbox": [
+            97,
+            99,
+            278,
+            112
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n+ \\frac {c \\delta n _ {\\mathrm{e}}}{B _ {0} ^ {2}} \\nabla \\times \\boldsymbol {B} _ {0} \\cdot \\nabla \\phi = \\frac {c \\delta n _ {\\mathrm{e}}}{g q + I} \\left[ - g ^ {\\prime} \\partial_ {\\theta} \\phi + \\left(I ^ {\\prime} - \\partial_ {\\theta} \\delta\\right) \\partial_ {\\zeta} \\phi \\right]. \\tag {D.12}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            109,
+            121,
+            492,
+            162
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "The $\\nabla \\times \\boldsymbol { B } _ { 0 }$ term in (33) becomes ",
+        "bbox": [
+            124,
+            164,
+            351,
+            177
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {m _ {\\alpha} c v _ {\\parallel} ^ {2}}{Z _ {\\alpha} B _ {0} ^ {2}} \\nabla \\times \\boldsymbol {B} _ {0} \\cdot \\nabla = \\frac {m _ {\\alpha} c v _ {\\parallel} ^ {2}}{Z _ {\\alpha} B _ {0} ^ {2}} \\mathcal {J} ^ {- 1} \\left[ - g ^ {\\prime} \\partial_ {\\theta} + \\left(I ^ {\\prime} - \\partial_ {\\theta} \\delta\\right) \\partial_ {\\zeta} \\right]. \\tag {D.13}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            110,
+            186,
+            492,
+            231
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "D.3. Normalization of the equilibrium current terms ",
+        "text_level": 1,
+        "bbox": [
+            97,
+            249,
+            435,
+            262
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "The normalization units and symbols in [1] are used. Normalize (D.1) to be ",
+        "bbox": [
+            95,
+            269,
+            492,
+            296
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} 0 = \\partial_ {t} \\delta n _ {\\mathrm{e}} + \\boldsymbol {B} _ {0} \\cdot \\nabla \\left(\\frac {n _ {0 \\mathrm{e}} \\delta u _ {\\parallel \\mathrm{e}}}{B _ {0}}\\right) + B _ {0} \\boldsymbol {v} _ {E} \\cdot \\nabla \\left(\\frac {n _ {0 \\mathrm{e}}}{B _ {0}}\\right) \\\\ - n _ {0 \\mathrm{e}} (\\delta \\boldsymbol {v} _ {* \\mathrm{e}} + \\boldsymbol {v} _ {E}) \\cdot \\frac {\\nabla B _ {0}}{B _ {0}} \\\\ + \\sum_ {\\alpha \\neq \\mathrm{e}} Z _ {\\alpha}   \\delta B \\cdot \\nabla \\left(\\frac {n _ {0 \\alpha} u _ {\\parallel 0 \\alpha}}{B _ {0}}\\right) \\\\ - \\frac {2}{\\beta_ {a}} \\frac {\\rho_ {a} ^ {2}}{R _ {0} ^ {2}} \\delta \\boldsymbol {B} \\cdot \\nabla \\left(\\frac {\\boldsymbol {b} _ {0} \\cdot \\nabla \\times \\boldsymbol {B} _ {0}}{B _ {0}}\\right) \\\\ + \\frac {\\nabla \\times \\boldsymbol {B} _ {0}}{B _ {0} ^ {2}} \\cdot \\left[ - \\nabla \\delta P _ {\\parallel \\mathrm{e}} - \\frac {\\left(\\delta P _ {\\perp \\mathrm{e}} - \\delta P _ {\\parallel \\mathrm{e}}\\right) \\nabla B _ {0}}{B _ {0}} + n _ {0 \\mathrm{e}} \\cdot \\nabla \\phi \\right] \\\\ + \\delta \\boldsymbol {B} \\cdot \\nabla \\left(\\frac {n _ {0 \\mathrm{e}} \\delta u _ {\\parallel \\mathrm{e}}}{B _ {0}}\\right) + B _ {0} \\boldsymbol {v} _ {E} \\cdot \\nabla \\left(\\frac {\\delta n _ {\\mathrm{e}}}{B _ {0}}\\right) \\\\ + \\frac {\\delta n _ {\\mathrm{e}}}{B _ {0} ^ {2}} \\boldsymbol {b} _ {0} \\times \\nabla B _ {0} \\cdot \\nabla \\phi + \\frac {\\delta n _ {\\mathrm{e}}}{B _ {0} ^ {2}} \\nabla \\times \\boldsymbol {B} _ {0} \\cdot \\nabla \\phi , \\tag {D.14} \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            95,
+            300,
+            492,
+            527
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "where ",
+        "bbox": [
+            97,
+            531,
+            141,
+            542
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\beta_ {\\mathrm{a}} = \\frac {8 \\pi n _ {\\mathrm{a}} T _ {\\mathrm{a}}}{B _ {\\mathrm{a}} ^ {2}}, \\tag {D.15}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            243,
+            539,
+            492,
+            570
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\rho_ {\\mathrm{a}} ^ {2} = \\frac {T _ {\\mathrm{a}}}{m _ {\\mathrm{p}} \\Omega_ {\\mathrm{p}} ^ {2}}, \\tag {D.16}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            250,
+            576,
+            492,
+            607
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "with $T _ { \\mathrm { a } }$ being the electron on-axis temperature. Normalize (D.7)–(D.12) to obtain: ",
+        "bbox": [
+            95,
+            611,
+            492,
+            638
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} Z _ {\\alpha} \\delta \\boldsymbol {B} \\cdot \\nabla \\left(\\frac {n _ {0 \\alpha} u _ {\\parallel 0 \\alpha}}{B _ {0}}\\right) \\\\ = \\frac {\\mathcal {J} ^ {- 1}}{B _ {0}} \\left[ \\left(g \\partial_ {\\theta} \\delta A _ {\\parallel} - I \\partial_ {\\zeta} \\delta A _ {\\parallel}\\right) \\partial_ {\\psi} \\left(\\frac {n _ {0 \\alpha} u _ {\\parallel 0 \\alpha}}{B _ {0}}\\right) \\right. \\\\ + (\\delta \\partial_ {\\zeta} \\delta A _ {\\parallel} - g \\partial_ {\\psi} \\delta A _ {\\parallel}) \\partial_ {\\theta} \\left(\\frac {n _ {0 \\alpha} u _ {\\parallel 0 \\alpha}}{B _ {0}}\\right) \\\\ \\left. + \\left(I \\partial_ {\\psi} \\delta A _ {\\parallel} - \\delta \\partial_ {\\theta} \\delta A _ {\\parallel}\\right) \\partial_ {\\zeta} \\left(\\frac {n _ {0 \\alpha} u _ {\\parallel 0 \\alpha}}{B _ {0}}\\right) \\right], \\tag {D.17} \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            95,
+            643,
+            492,
+            781
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} - \\frac {2}{\\beta_ {\\mathrm{a}}} \\frac {\\rho_ {\\mathrm{a}} ^ {2}}{R _ {0} ^ {2}} \\delta \\boldsymbol {B} \\cdot \\nabla \\left(\\frac {\\boldsymbol {b} _ {0} \\cdot \\nabla \\times \\boldsymbol {B} _ {0}}{B _ {0}}\\right) \\\\ = \\frac {2}{\\beta_ {\\mathrm{a}}} \\frac {\\rho_ {\\mathrm{a}} ^ {2}}{R _ {0} ^ {2}} \\frac {\\mathcal {J} ^ {- 1}}{B _ {0}} \\left[ - g (\\partial_ {\\psi} S) (\\partial_ {\\theta} \\delta A _ {\\parallel}) \\right. \\\\ \\left. + \\left(I \\partial_ {\\psi} S + \\frac {g \\delta \\partial_ {\\theta} ^ {2} \\delta}{g q + I}\\right) \\left(\\partial_ {\\zeta} \\delta A _ {\\parallel}\\right) - \\frac {g ^ {2} \\partial_ {\\theta} ^ {2} \\delta}{g q + I} \\left(\\partial_ {\\psi} \\delta A _ {\\parallel}\\right) \\right], \\tag {D.18} \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            97,
+            790,
+            492,
+            913
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\partial_ {\\psi} S = \\partial_ {\\psi} \\left[ \\frac {g (I ^ {\\prime} - \\partial_ {\\theta} \\delta) - I g ^ {\\prime}}{g q + I} \\right] \\\\ = \\frac {g (I ^ {\\prime \\prime} - \\partial_ {\\psi} \\partial_ {\\theta} \\delta) - g ^ {\\prime} \\partial_ {\\theta} \\delta - I g ^ {\\prime \\prime}}{g q + I} \\\\ - \\frac {[ g (I ^ {\\prime} - \\partial_ {\\theta} \\delta) - I g ^ {\\prime} ] (g ^ {\\prime} q + g q ^ {\\prime} + I ^ {\\prime})}{(g q + I) ^ {2}}, \\tag {D.19} \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            507,
+            99,
+            904,
+            192
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n- \\frac {\\nabla \\times \\boldsymbol {B} _ {0}}{B _ {0} ^ {2}} \\cdot \\nabla \\delta P _ {\\parallel \\mathrm{e}} = - \\frac {1}{g q + I} \\left[ - g ^ {\\prime} \\partial_ {\\theta} \\delta P _ {\\parallel \\mathrm{e}} + \\left(I ^ {\\prime} - \\partial_ {\\theta} \\delta\\right) \\partial_ {\\zeta} \\delta P _ {\\parallel \\mathrm{e}} \\right], \\tag {D.20}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            507,
+            196,
+            905,
+            237
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\nn _ {0 \\mathrm{e}} \\frac {\\nabla \\times \\boldsymbol {B} _ {0}}{B _ {0} ^ {2}} \\cdot \\nabla \\phi = \\frac {n _ {0 \\mathrm{e}}}{g q + I} [ - g ^ {\\prime} \\partial_ {\\theta} \\phi + (I ^ {\\prime} - \\partial_ {\\theta} \\delta) \\partial_ {\\zeta} \\phi ], \\tag {D.21}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            515,
+            237,
+            902,
+            267
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {\\delta n _ {\\mathrm{e}}}{B _ {0} ^ {2}} \\nabla \\times \\boldsymbol {B} _ {0} \\cdot \\nabla \\phi = \\frac {\\delta n _ {\\mathrm{e}}}{g q + I} \\left[ - g ^ {\\prime} \\partial_ {\\theta} \\phi + \\left(I ^ {\\prime} - \\partial_ {\\theta} \\delta\\right) \\partial_ {\\zeta} \\phi \\right]. \\tag {D.22}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            517,
+            271,
+            902,
+            302
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "Appendix E. Magnetic field model with finite $\\nabla \\times B _ { 0 }$ ",
+        "text_level": 1,
+        "bbox": [
+            507,
+            318,
+            845,
+            346
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "In this appendix we keep the normalized quantities. All quantities in this appendix are equilibrium quantities, so the equilibrium subscript 0 for the magnetic field is omitted. The equilibrium geometry in GTC can either be taken from EFIT [19] as numerical accurate representation [20], or specified as the analytic approximate model. A simple analytic equilibrium in GTC for the magnetic field model is ",
+        "bbox": [
+            505,
+            357,
+            904,
+            453
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\nB = 1 - \\epsilon \\cos \\theta + O (\\epsilon^ {2}), \\tag {E.1}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            620,
+            463,
+            902,
+            479
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\nI = 0 + O (\\epsilon^ {2}), \\tag {E.2}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            653,
+            488,
+            902,
+            504
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\ng = 1 + O (\\epsilon^ {2}), \\tag {E.3}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            653,
+            510,
+            902,
+            525
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\delta = 0 + O (\\epsilon), \\tag {E.4}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            657,
+            532,
+            902,
+            546
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\theta = \\theta_ {0} + O (\\epsilon), \\tag {E.5}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            653,
+            552,
+            902,
+            568
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\zeta = \\zeta_ {0} + O (\\epsilon), \\tag {E.6}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            653,
+            575,
+            902,
+            588
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "where $\\epsilon = r / R _ { 0 }$ is the normalized radial coordinate, $\\theta _ { 0 }$ and $\\zeta _ { 0 }$ are the geometric poloidal and toroidal angles, and θ and $\\zeta$ are the corresponding magnetic coordinates. Such a field model makes all the derivatives of $g$ and I in (D.2) zero, thus leading to zero equilibrium current. Here we extend this simple field model to a higher order one to recover the equilibrium current. ",
+        "bbox": [
+            505,
+            595,
+            904,
+            676
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "We assume concentric circular magnetic surfaces. ",
+        "bbox": [
+            536,
+            677,
+            857,
+            690
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n^ \\prime = \\frac {\\mathrm{d}}{\\mathrm{d} \\psi} = \\frac {\\mathrm{d} \\epsilon}{\\mathrm{d} \\psi} \\frac {\\mathrm{d}}{\\mathrm{d} \\epsilon} = \\frac {q}{\\epsilon} \\frac {\\mathrm{d}}{\\mathrm{d} \\epsilon}, \\tag {E.7}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            613,
+            699,
+            902,
+            728
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "In the large-aspect-ratio limit, we expand the field related quantities with respect to \u000e: ",
+        "bbox": [
+            505,
+            738,
+            904,
+            765
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\nB = 1 - \\epsilon \\cos \\theta_ {0} + \\epsilon^ {2} B _ {2} + \\epsilon^ {3} B _ {3} + \\dots , \\tag {E.8}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            579,
+            775,
+            902,
+            790
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\nI = \\epsilon^ {2} I _ {2} + \\epsilon^ {3} I _ {3} + \\dots , \\tag {E.9}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            631,
+            800,
+            902,
+            816
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\ng = 1 + \\epsilon^ {2} g _ {2} + \\epsilon^ {3} g _ {3} + \\dots , \\tag {E.10}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            616,
+            822,
+            902,
+            837
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\theta = \\theta_ {0} + \\epsilon \\theta_ {1} + \\epsilon^ {2} \\theta_ {2} + \\dots , \\tag {E.11}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            618,
+            843,
+            902,
+            858
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\zeta = \\zeta_ {0} + \\epsilon \\zeta_ {1} + \\epsilon^ {2} \\zeta_ {2} + \\dots , \\tag {E.12}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            618,
+            864,
+            902,
+            879
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "where $g _ { i }$ and $I _ { i } ( i = 2 , 3 , . . . )$ are functions of the safety factor $q ;$ and $B _ { i } , \\theta _ { i }$ and $\\zeta _ { i } ( i = 1 , 2 , . . . )$ are periodic functions of $\\theta _ { 0 }$ . ",
+        "bbox": [
+            507,
+            885,
+            904,
+            914
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "header",
+        "text": "Nucl. Fusion 52 (2012) 023005 ",
+        "bbox": [
+            97,
+            80,
+            265,
+            92
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "header",
+        "text": "W. Deng et al ",
+        "bbox": [
+            828,
+            80,
+            904,
+            93
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "page_number",
+        "text": "10 ",
+        "bbox": [
+            492,
+            925,
+            510,
+            936
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "We want the field model to satisfy these conditions. ",
+        "bbox": [
+            124,
+            99,
+            457,
+            112
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "list",
+        "sub_type": "text",
+        "list_items": [
+            "• The Jacobian satisfies $\\mathcal { T } ^ { - 1 } = \\nabla \\psi \\cdot \\nabla \\theta \\times \\nabla \\zeta = B ^ { 2 } / ( g q +$ I ) so that I is a function of only ψ (equivalently \u000e, because of concentric-circular flux surfaces). ",
+            "• The radial component of the field is zero because of concentric-circular flux surfaces: $B _ { \\epsilon } = \\epsilon \\delta / q + I \\partial _ { \\epsilon } \\theta +$ $g \\partial _ { \\epsilon } \\zeta = 0$ . ",
+            "• The field magnitude expression is consistent with the covariant representation: $\\boldsymbol { B } = | \\delta \\nabla \\psi + I \\nabla \\theta + g \\nabla \\zeta |$ . ",
+            "• The field line is straight in the (θ , ζ ) space, so $\\boldsymbol { B } \\cdot \\boldsymbol { \\nabla } \\zeta / ( B$ · $\\nabla \\theta ) ~ = ~ q ( \\psi )$ with q being the safety factor which is independent of θ and ζ . "
+        ],
+        "bbox": [
+            107,
+            115,
+            499,
+            269
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "By plugging the expansions (E.8)–(E.12) into the above conditions, and solving them up to the O(\u000e) order, we obtain ",
+        "bbox": [
+            95,
+            273,
+            494,
+            300
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\nB = 1 - \\epsilon \\cos \\theta_ {0} + O (\\epsilon^ {2}), \\tag {E.13}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            97,
+            304,
+            494,
+            319
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\delta = \\epsilon \\sin \\theta_ {0} + O (\\epsilon^ {2}) = \\epsilon \\sin \\theta + O (\\epsilon^ {2}), \\tag {E.14}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            97,
+            321,
+            492,
+            336
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\nI = \\frac {\\epsilon^ {2}}{q} + O (\\epsilon^ {4}), \\tag {E.15}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            97,
+            338,
+            492,
+            367
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\nI ^ {\\prime} = 2 - s + O (\\epsilon^ {2}), \\tag {E.16}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            97,
+            369,
+            492,
+            384
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\ng = 1 + O (\\epsilon^ {2}), \\tag {E.17}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            97,
+            386,
+            492,
+            401
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\ng ^ {\\prime} = O (\\epsilon^ {0}), \\tag {E.18}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            97,
+            403,
+            492,
+            419
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\theta = \\theta_ {0} - \\epsilon \\sin \\theta_ {0} + O (\\epsilon^ {2}), \\tag {E.19}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            97,
+            420,
+            492,
+            435
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\theta_ {0} = \\theta + \\epsilon \\sin \\theta + O (\\epsilon^ {2}), \\tag {E.20}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            97,
+            437,
+            492,
+            451
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\zeta = \\zeta_ {0} + O (\\epsilon^ {4}), \\tag {E.21}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            97,
+            454,
+            492,
+            469
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\nabla \\times \\boldsymbol {B} = O (\\epsilon^ {0}) \\nabla \\psi \\times \\nabla \\zeta \\\\ + [ (2 - s) - \\epsilon \\cos \\theta + O (\\epsilon^ {2}) ] \\nabla \\psi \\times \\nabla \\theta , \\tag {E.22} \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            97,
+            470,
+            492,
+            502
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\boldsymbol {b} \\cdot \\nabla \\times \\boldsymbol {B} = \\frac {\\mathcal {J} ^ {- 1}}{B} [ (2 - s) - \\epsilon \\cos \\theta_ {0} + O (\\epsilon) ]. \\tag {E.23}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            97,
+            505,
+            492,
+            532
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "Although it is straightforward to solve the equations up to the $O ( \\epsilon ^ { 2 } )$ order, such a model would not be very useful because other effects come into play at the order of $O ( \\epsilon ^ { 2 } )$ or even lower, such as the Shafranov shift and the finite pressure gradient effect. All of those effects are retained in the numerical equilibrium using EFIT solution. The field model of order $O ( \\epsilon ) , \\mathrm { i . e . } ( \\mathrm { E . } 1 3 )  – ( \\mathrm { E . } 2 1 )$ , is good enough to recover the parallel current and is therefore implemented. This first-order set of equilibrium is similar to an earlier GTC electrostatic simulation using analytic equilibrium [21]. It is straightforward to show that in (D.17)–(D.22) the terms containing the nonorthogonality factor δ are one order smaller than the leading order, and hence are dropped in the implementation for simplicity. ",
+        "bbox": [
+            95,
+            536,
+            495,
+            725
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "References ",
+        "text_level": 1,
+        "bbox": [
+            97,
+            739,
+            184,
+            752
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "ref_text",
+        "text": "[1] Holod I., Zhang W.L., Xiao Y. and Lin Z. 2009 Electromagnetic formulation of global gyrokinetic ",
+        "bbox": [
+            104,
+            763,
+            438,
+            788
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "list",
+        "sub_type": "ref_text",
+        "list_items": [
+            "particle simulation in toroidal geometry Phys. Plasmas 16 122307 ",
+            "[2] Lin Z., Hahm T.S., Lee W.W., Tang W.M. and White R.B. 1998 Turbulent transport reduction by zonal flows: massively parallel simulations Science 281 1835–7 ",
+            "[3] Nishimura Y. 2009 Excitation of low-n toroidicity induced Alfven eigenmodes by energetic particles in global ´ gyrokinetic tokamak plasmas Phys. Plasmas 16 030702 ",
+            "[4] Deng W., Lin Z., Holod I., Wang X., Xiao Y. and Zhang W. 2010 Gyrokinetic particle simulations of reversed shear Alfven eigenmode excited by antenna and fast ions ´ Phys. Plasmas 17 112504 ",
+            "[5] Zhang H.S., Lin Z., Holod I., Wang X., Xiao Y. and Zhang W.L. 2010 Gyrokinetic particle simulation of beta-induced Alfven eigenmode ´ Phys. Plasmas 17 112505 ",
+            "[6] Berk H.L., Borba D.N., Breizman B.N., Pinches S.D. and Sharapov S.E. 2001 Theoretical interpretation of Alfven´ cascades in tokamaks with nonmonotonic q profiles Phys. Rev. Lett. 87 185002 ",
+            "[7] Bussac M.N., Pellat R., Edery D. and Soule J.L. 1975 Internal kink modes in toroidal plasmas with circular cross sections Phys. Rev. Lett. 35 1638–41 ",
+            "[8] Brizard A.J. and Hahm T.S. 2007 Foundations of nonlinear gyrokinetic theory Rev. Mod. Phys. 79 421–68 ",
+            "[9] Lee W.W. 1987 Gyrokinetic particle simulation model J. Comput. Phys. 72 243–69 ",
+            "[10] Lin Z. and Lee W.W. 1995 Method for solving the gyrokinetic Poisson equation in general geometry Phys. Rev. E 52 5646 ",
+            "[11] Lin Z. and Chen L. 2001 A fluid–kinetic hybrid electron model for electromagnetic simulations Phys. Plasmas 8 1447–50 ",
+            "[12] Hinton F.L. and Hazeltine R.D. 1976 Theory of plasma transport in toroidal confinement systems Rev. Mod. Phys. 48 239–308 ",
+            "[13] Frieman E.A. and Chen L. 1982 Nonlinear gyrokinetic equations for low-frequency electromagnetic waves in general plasma equilibria Phys. Fluids 25 502–8 ",
+            "[14] Biglari H. and Chen L. 1991 Unified theory of resonant excitation of kinetic ballooning modes by energetic ions and alpha particles in tokamaks Phys. Rev. Lett. 67 3681–4 ",
+            "[15] Breizman B.N., Pekker M.S., Sharapov S.E. and JET EFDA contributors 2005 Plasma pressure effect on Alfven cascade´ eigenmodes Phys. Plasmas 12 112506 ",
+            "[16] Breizman B.N., Berk H.L., Pekker M.S., Pinches S.D. and Sharapov S.E. 2003 Theory of Alfven eigenmodes in shear ´ reversed plasmas Phys. Plasmas 10 3649–60 ",
+            "[17] Weiland J. 2000 Collective Modes in Inhomogeneous Plasma: Kinetic and Advanced Fluid Theory (Plasma Physics Series) (Bristol: Institute of Physics) ",
+            "[18] White R.B. 1990 Canonical Hamiltonian guiding center variables Phys. Fluids B 2 845–7 ",
+            "[19] Lao L.L., St John H., Stambaugh R.D., Kellman A.G. and Pfeiffer W. 1985 Reconstruction of current profile parameters and plasma shapes in tokamaks Nucl. Fusion 25 1611 ",
+            "[20] Xiao Y. et al 2012 Microturbulence simulation in general geometry, in preparation ",
+            "[21] Lin Z., Ethier S., Hahm T.S. and Tang W.M. 2002 Size scaling of turbulent transport in magnetically confined plasmas Phys. Rev. Lett. 88 195004 "
+        ],
+        "bbox": [
+            510,
+            98,
+            905,
+            789
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "header",
+        "text": "Nucl. Fusion 52 (2012) 023005 ",
+        "bbox": [
+            97,
+            80,
+            265,
+            92
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "header",
+        "text": "W. Deng et al ",
+        "bbox": [
+            828,
+            80,
+            905,
+            93
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "page_number",
+        "text": "11 ",
+        "bbox": [
+            492,
+            925,
+            509,
+            936
+        ],
+        "page_idx": 11
+    }
+]

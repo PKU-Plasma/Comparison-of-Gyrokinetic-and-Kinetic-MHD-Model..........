@@ -1,0 +1,50 @@
+# LaTeX auxiliary files
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.synctex*
+*.out
+*.toc
+*.bbl
+*.blg
+*.nav
+*.snm
+
+# Backup files
+*backup*
+*Backup*
+*副本*
+
+# Scripts
+*.ps1
+*.bat
+
+# Temporary files
+temp/
+*.tmp
+reorder_log.txt
+
+# Large result data
+GTC4.7result/
+
+# Discussion notes
+20260324GTC_Kink_MHD&动理学讨论/
+
+# Binary files (too large for git)
+*.pdf
+*.docx
+*.pptx
+*.png
+*.rar
+*.zip
+
+# IDE files
+.vscode/
+
+# Misc
+idea.*
+mapping.json
+
+# IDE files
+.vscode/

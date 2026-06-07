@@ -1,0 +1,2167 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Regulation of Alfv´en Eigenmodes by Microturbulence in Fusion Plasmas "
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                173,
+                85,
+                821,
+                106
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "P. Liu ,1 X. Wei ,1 Z. Lin ,1,* G. Brochard ,1 G. J. Choi,1 W. W. Heidbrink,1 J. H. Nicolau ,1 and G. R. McKee2 1 Department of Physics and Astronomy, University of California, Irvine, California 92697, USA 2 College of Engineering, University of Wisconsin, Madison, Wisconsin 53706, USA "
+                    }
+                ]
+            },
+            "bbox": [
+                91,
+                116,
+                903,
+                162
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/8574bd4c00dc54e010d24b7738c87b5799bf63811d3525fb13c05eb4ae3cd351.jpg"
+                },
+                "content": "",
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                156,
+                170,
+                181,
+                186
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "(Received 19 October 2021; revised 7 February 2022; accepted 6 April 2022; published 4 May 2022) "
+                    }
+                ]
+            },
+            "bbox": [
+                186,
+                171,
+                839,
+                186
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Global gyrokinetic simulations of mesoscale reversed shear Alfven eigenmodes (RSAE) excited by energetic particles (EP) in fusion plasmas find that RSAE amplitude and EP transport are much higher than experimental levels at nonlinear saturation, but quickly diminish to very low levels after the saturation if background microturbulence is artificially suppressed. In contrast, in simulations coupling micro-meso scales, the RSAE amplitude and EP transport decrease drastically at the initial saturation but later increases to the experimental levels in the quasisteady state with bursty dynamics due to regulation by thermal ion temperature gradient (ITG) microturbulence. The quasisteady state EP transport is larger for a stronger microturbulence. The RSAE amplitude in the quasisteady state ITG-RSAE turbulence from gyrokinetic simulations, for the first time, agrees very well with experimental measurements. "
+                    }
+                ]
+            },
+            "bbox": [
+                166,
+                196,
+                828,
+                332
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "DOI: 10.1103/PhysRevLett.128.185001 "
+                    }
+                ]
+            },
+            "bbox": [
+                166,
+                344,
+                393,
+                357
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "In magnetically confined fusion experiments, pressure gradients of energetic particles (EP) produced by fusion reactions or auxiliary heating can excite various Alfv´en eigenmodes (AE) [1] with a characteristic size of energetic ion gyroradius (mesoscale), which can drive large EP transport that degrades plasma confinement and threaten machine integrity [2]. An outstanding issue of current interest is to identify important physical processes that determine nonlinearly saturated AE amplitude and associated EP transport level, which are needed for extrapolating EP confinement properties to burning plasma experiments such as ITER. Most first-principles simulations [3–8] of the AE saturation and EP transport have focused only on the AE nonlinear dynamics due to constraints of computing power and physics models. "
+                    }
+                ]
+            },
+            "bbox": [
+                78,
+                388,
+                485,
+                617
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Recent studies [9–13] have suggested possible effects of microturbulence [14] on the AE saturation and EP transport in fusion plasmas [9,11,13,15,16]. Pressure gradients of thermal particles excite various driftwave instabilities [14,17] with a characteristic size of thermal ion gyroradius (microscale), leading to ubiquitous microturbulence responsible for turbulent transport of thermal plasmas. The driftwave frequency is typically much smaller than the AE frequency. Despite the separation in the spatial and temporal scales, there can be strong cross-scale coupling between AE and microturbulence. Zonal flows can be nonlinearly generated by, and in turn, suppress both the AE [3,8,9,18,19] and microturbulence [20]. Microturbulence can damp the zonal flows and zonal structures [10] generated by the AE. EP scattering by the microturbulence [15,21] can affect phase space dynamics in nonlinear AE-EP interactions [11,13]. "
+                    }
+                ]
+            },
+            "bbox": [
+                78,
+                617,
+                486,
+                876
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Understanding these cross-scale interactions requires global integrated simulations incorporating multiple physical processes in a complex toroidal geometry and treating the dynamics of all particle species (EP, thermal ion, and electron) on an equal footing, a grand computational challenge. Validated multiscale simulations of fusion experiments that calculate unprecedented "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "1 0 ^ { 1 6 }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "particleorbital steps have just become feasible on the world’s fastest supercomputers using state-of-the-art global gyrokinetic toroidal code (GTC) [20] with comprehensive physics. In this work, GTC simulations find that microturbulence can play a critical role in regulating the AE turbulence, resulting in a larger EP transport for a stronger microturbulence even though the microturbulence directly drives little EP transport due to gyro-averaging effects as expected by the conventional wisdom [1,15]. This new paradigm opens research directions for studying cross-scale nonlinear interactions in fusion plasmas. The physics insights could also help understanding the cross-scale nonlinear interactions of energetic cosmic rays with Alfv´en turbulence that are common in space and astrophysical plasmas [22]. "
+                    }
+                ]
+            },
+            "bbox": [
+                78,
+                876,
+                485,
+                907
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                506,
+                388,
+                916,
+                691
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Global gyrokinetic simulations of RSAE.—The equilibrium geometry and plasma profiles used in the simulations are taken from experimental equilibrium data of the DIII-D shot No. 159243 at 805 ms [23,24]. The RSAE is believed to degrade the EP confinement in this experiment [23]. The safety factor q has a reversed shear with a minimum value of "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "q _ { \\mathrm { m i n } } = 2 . 9 4"
+                    },
+                    {
+                        "type": "text",
+                        "content": "at "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\rho = 0 . 4 8"
+                    },
+                    {
+                        "type": "text",
+                        "content": ", where "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\rho"
+                    },
+                    {
+                        "type": "text",
+                        "content": "is the square root of toroidal flux normalized by its separatrix value. The radial simulation domain is "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\rho = [ 0 . 2 3 , 0 . 7 8 ]"
+                    },
+                    {
+                        "type": "text",
+                        "content": ". In GTC simulations with comprehensive physics [25], all species are described by the gyrokinetic model [26,27]. Beside perturbed electrostatic potential and parallel vector potential, compressible magnetic perturbation "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\delta B _ { \\parallel }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "[28] and equilibrium current [29] are incorporated in all simulations. The equilibrium radial profiles of density and temperature for all species are fixed by a model particle and heat source. Based on convergence studies [24], GTC global field-aligned mesh consists of 32 parallel grids and "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "2 \\times 1 0 ^ { 5 }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "perpendicular grids on the poloidal plane with a grid size "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "{ \\sim } 0 . 6 \\rho _ { i }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "to capture the short perpendicular wavelength of the ITG, where "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\rho _ { i } \\sim"
+                    },
+                    {
+                        "type": "text",
+                        "content": "2.1 mm is the thermal ion gyroradius. Nonlinear electromagnetic simulations use 6000 particles per cell for each species with a local Maxwellian. The time step size is "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "1 0 ^ { - 8 }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "s to resolve the high frequency RSAE (60–110 kHz) and the electron thermal motion "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "v _ { \\mathrm { t h } , e } \\sim 2 \\times 1 0 ^ { 7 } ~ \\mathrm { m / s }"
+                    },
+                    {
+                        "type": "text",
+                        "content": ". "
+                    }
+                ]
+            },
+            "bbox": [
+                506,
+                691,
+                916,
+                907
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "PHYSICAL REVIEW LETTERS 128, 185001 (2022) "
+                    }
+                ]
+            },
+            "bbox": [
+                279,
+                18,
+                715,
+                36
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "0031-9007=22=128(18)=185001(5) "
+                    }
+                ]
+            },
+            "bbox": [
+                80,
+                926,
+                326,
+                944
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "185001-1 "
+                    }
+                ]
+            },
+            "bbox": [
+                465,
+                928,
+                531,
+                941
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "© 2022 American Physical Society "
+                    }
+                ]
+            },
+            "bbox": [
+                665,
+                928,
+                913,
+                944
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                78,
+                61,
+                486,
+                232
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Using equilibrium geometry and kinetic EFIT [30] plasma profiles including fast ion density as shown in Figs. 2 and 3 of Ref. [24], earlier linear simulations "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "[ 2 4 , 3 1 ]"
+                    },
+                    {
+                        "type": "text",
+                        "content": "find that RSAE with low toroidal mode numbers are excited by the fast ions near the "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "q _ { \\mathrm { m i n } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "flux surface with the most unstable toroidal mode number "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "n = 4 ."
+                    },
+                    {
+                        "type": "text",
+                        "content": ", an angular frequency "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\omega _ { 4 } = - 4 . 2 8 \\times 1 0 ^ { 5 } ~ \\mathrm { r a d / s } ,"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and a growth rate "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\gamma _ { 4 } = 3 . 4 \\times 1 0 ^ { 4 } / \\mathrm { s }"
+                    },
+                    {
+                        "type": "text",
+                        "content": ". The thermal plasma pressure gradients drive the unstable ITG on both sides of the "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "q _ { \\mathrm { m i n } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "surface with a growth rate "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\gamma _ { 1 6 } = 2 . 5 \\times 1 0 ^ { 4 } / \\mathrm { s }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and an angular frequency "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\omega _ { 1 6 } = - 8 . 1 6 \\times 1 0 ^ { 4 }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "rad=s for the toroidal mode number "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "n = 1 6 ."
+                    },
+                    {
+                        "type": "text",
+                        "content": ". The negative frequency indicates a wave propagating in the ion diamagnetic direction. These linear results have been verified in a careful benchmark [24] using eight simulation codes and validated by comparisons with experimental measurement [23] of the real frequency and mode structures from the electron cyclotron emission (ECE) [32] and electron cyclotron emission imaging (ECEI) measurement [33]. "
+                    }
+                ]
+            },
+            "bbox": [
+                83,
+                233,
+                488,
+                523
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "In the current study, the linearly most unstable "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "n = 4"
+                    },
+                    {
+                        "type": "text",
+                        "content": "RSAE is found to saturate by self-generated "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "n = m = 0"
+                    },
+                    {
+                        "type": "text",
+                        "content": "zonal flows and zonal structures [8]. Here, m is the poloidal harmonic. The RSAE saturates with a peak effective diffusivity of "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "D _ { f } = 1 5 ~ \\mathrm { m } ^ { 2 } / \\mathrm { s }"
+                    },
+                    {
+                        "type": "text",
+                        "content": ", which diminishes within about 0.1 ms due to coherent phase space structures formed by nonlinear wave-particle interactions [34]. Coulomb collisions have little effects in the simulation with the zonal flows, but have stronger effects in the simulation without the zonal flows, consistent with earlier simulations [5]. "
+                    }
+                ]
+            },
+            "bbox": [
+                78,
+                525,
+                486,
+                705
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "To study nonlinear RSAE couplings, we then simulate multiple toroidal modes of "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "n = [ 0 , 1 0 ]"
+                    },
+                    {
+                        "type": "text",
+                        "content": ". As shown in Fig. 1(a), the electrostatic potentials "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\delta \\phi"
+                    },
+                    {
+                        "type": "text",
+                        "content": "(normalized by electron temperature "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "T _ { e }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and charge e) of dominant "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "n = 4"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and 5 modes at the "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "q _ { \\mathrm { m i n } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "surface grow to large amplitudes and saturate by the self-generated zonal flows and zonal structures. Less unstable modes such as "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "n = 3"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and stable modes such as "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "n = 2"
+                    },
+                    {
+                        "type": "text",
+                        "content": "are generated by nonlinear coupling of the dominant modes. The RSAE saturates at a lower amplitude with a peak effective EP diffusivity of "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "D _ { f } ="
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "8 ~ \\mathrm { m } ^ { 2 } / \\mathrm { s }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "as shown in Fig. 1(b). However, both RSAE amplitude and EP diffusivity at the saturation are much higher than the experimental levels [35]. After the nonlinear saturation, the effective diffusivity diminishes within about 0.05 ms even with high levels of the density fluctuation "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\delta n _ { e }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and the zonal potential "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\phi _ { 0 0 }"
+                    },
+                    {
+                        "type": "text",
+                        "content": ", represented by shearing rate "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\omega _ { E } = - R ^ { 2 } B _ { \\theta } ( \\partial ^ { 2 } \\phi _ { 0 0 } / \\partial \\psi ^ { 2 } )"
+                    },
+                    {
+                        "type": "text",
+                        "content": ". This indicates that coherent structures in the EP phase space persist because of the dominance of the "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "n = 4"
+                    },
+                    {
+                        "type": "text",
+                        "content": "mode, which flattens gradients of the EP distribution function at the resonances even in the presence of multiple toroidal modes. Here, "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "D _ { f } , \\omega _ { E }"
+                    },
+                    {
+                        "type": "text",
+                        "content": ", and "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\delta n _ { e }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "are root-mean-square (rms) values averaged over the radius domain of the major radius "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "R ="
+                    },
+                    {
+                        "type": "text",
+                        "content": "½195; 204- cm. This nonlinear dynamic of a huge initial burst followed by a quickly diminished AE amplitude and EP transport has also been observed in other global simulations [3,7,8,12,18]. Therefore, nonlinear coupling of multiple toroidal modes and zonal flow effects cannot explain the RSAE amplitude and EP transport measured in the DIII-D experiments. "
+                    }
+                ]
+            },
+            "bbox": [
+                78,
+                705,
+                486,
+                906
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/f410d14d9d456696fb7ede1540340bd1e7a09bf263cd9b81e224c33a6a480066.jpg"
+                },
+                "content": "",
+                "chart_caption": [],
+                "chart_footnote": []
+            },
+            "sub_type": "line",
+            "bbox": [
+                511,
+                56,
+                714,
+                162
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/f10ddd4657a0338ab69cc96b23c87d7c640cea4f18d272887ceefa66f9f0a81e.jpg"
+                },
+                "content": "| t(ms) | eδφₙ/Tₑ = 4 | eδφₙ/Tₑ = 5 | eδφₙ/Tₑ = 14 | eδφₙ/Tₑ = 16 |\n|-------|-------------|-------------|--------------|--------------|\n| 0.0   | ~10⁻⁵       | ~10⁻⁵       | ~10⁻⁵        | ~10⁻⁵        |\n| 0.1   | ~10⁻⁴       | ~10⁻⁴       | ~10⁻⁴        | ~10⁻⁴        |\n| 0.2   | ~10⁻³       | ~10⁻³       | ~10⁻³        | ~10⁻³        |\n| 0.3   | ~10⁻²       | ~10⁻²       | ~10⁻²        | ~10⁻²        |\n| 0.4   | ~10⁻¹       | ~10⁻¹       | ~10⁻¹        | ~10⁻¹        |\n| 0.5   | ~10⁻¹       | ~10⁻¹       | ~10⁻¹        | ~10⁻¹        |\n| 0.6   | ~10⁻¹       | ~10⁻¹       | ~10⁻¹        | ~10⁻¹        |\n| 0.7   | ~10⁻¹       | ~10⁻¹       | ~10⁻¹        | ~10⁻¹        |\n| 0.8   | ~10⁻¹       | ~10⁻¹       | ~10⁻¹        | ~10⁻¹        |\n| 0.9   | ~10⁻¹       | ~10⁻¹       | ~10⁻¹        | ~10⁻¹        |\n| 1.0   | ~10⁻¹       | ~10⁻¹       | ~10⁻¹        | ~10⁻¹        |",
+                "chart_caption": [],
+                "chart_footnote": []
+            },
+            "sub_type": "line",
+            "bbox": [
+                511,
+                162,
+                715,
+                290
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/fe95ecfc4a57e252fdd23622781c87644613622fbb716e0745b0db3fd6cd83a3.jpg"
+                },
+                "content": "| Frequency | ω_E/γ_4 | δn_e/n_e | D_f/3 |\n| --------- | ------- | -------- | ----- |\n| 0         | 0.0     | 0.0      | 0.0   |\n| 1         | 0.5     | 0.2      | 0.1   |\n| 2         | 2.5     | 0.8      | 0.3   |\n| 3         | 2.0     | 0.6      | 0.2   |\n| 4         | 1.8     | 0.5      | 0.1   |\n| 5         | 1.7     | 0.4      | 0.1   |\n| 6         | 1.6     | 0.3      | 0.1   |\n| 7         | 1.5     | 0.2      | 0.1   |\n| 8         | 1.4     | 0.1      | 0.1   |\n| 9         | 1.3     | 0.1      | 0.1   |\n| 10        | 1.2     | 0.1      | 0.1   |\n| 11        | 1.1     | 0.1      | 0.1   |\n| 12        | 1.0     | 0.1      | 0.1   |\n| 13        | 0.9     | 0.1      | 0.1   |\n| 14        | 0.8     | 0.1      | 0.1   |\n| 15        | 0.7     | 0.1      | 0.1   |\n| 16        | 0.6     | 0.1      | 0.1   |\n| 17        | 0.5     | 0.1      | 0.1   |\n| 18        | 0.4     | 0.1      | 0.1   |\n| 19        | 0.3     | 0.1      | 0.1   |\n| 20        | 0.2     | 0.1      | 0.1   |\n| 21        | 0.1     | 0.1      | 0.1   |\n| 22        | 0.1     | 0.1      | 0.1   |\n| 23        | 0.1     | 0.1      | 0.1   |\n| 24        | 0.1     | 0.1      | 0.1   |\n| 25        | 0.1     | 0.1      | 0.1   |\n| 26        | 0.1     | 0.1      | 0.1   |\n| 27        | 0.1     | 0.1      | 0.1   |\n| 28        | 0.1     | 0.1      | 0.1   |\n| 29        | 0.1     | 0.1      | 0.1   |\n| 30        | 0.1     | 0.1      | 0.1   |\n| 31        | 0.1     | 0.1      | 0.1   |\n| 32        | 0.1     | 0.1      | 0.1   |\n| 33        | 0.1     | 0.1      | 0.1   |\n| 34        | 0.1     | 0.1      | 0.1   |\n| 35        | 0.1     | 0.1      | 0.1   |\n| 36        | 0.1     | 0.1      | 0.1   |\n| 37        | 0.1     | 0.1      | 0.1   |\n| 38        | 0.1     | 0.1      | 0.1   |\n| 39        | 0.1     | 0.1      | 0.1   |\n| 40        | 0.1     | 0.1      | 0.1   |\n| 41        | 0.1     | 0.1      | 0.1   |\n| 42        | 0.1     | 0.1      | 0.1   |\n| 43        | 0.1     | 0.1      | 0.1   |\n| 44        | 0.1     | 0.1      | 0.1   |\n| 45        | 0.1     | 0.1      | 0.1   |\n| 46        | 0.1     | 0.1      | 0.1   |\n| 47        | 0.1     | 0.1      | 0.1   |\n| 48        | 0.1     | 0.1      | 0.1   |\n| 49        | 0.1     | 0.1      | 0.1   |\n| 50        | 0.1     | 0.1      | 0.1   |\n| Note: The data is not explicitly provided in the code snippet, so it is not included in the original image content.",
+                "chart_caption": [],
+                "chart_footnote": []
+            },
+            "sub_type": "line",
+            "bbox": [
+                717,
+                56,
+                913,
+                162
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/c8a11d872b71545c95be4e99a13e7e5b26abd04931fc8957750428a960d4eebf.jpg"
+                },
+                "content": "| t(ms) | RSAE+ITG | ω_E/γ_4 | δn_e/n_e |\n|-------|----------|---------|----------|\n| 0.1   | 0.0      | 0.0     | 0.0      |\n| 0.2   | 0.0      | 0.0     | 0.0      |\n| 0.3   | 0.0      | 0.0     | 0.0      |\n| 0.4   | 2.5      | 1.5     | 0.5      |\n| 0.5   | 1.5      | 1.0     | 0.5      |\n| 0.6   | 1.0      | 0.8     | 0.5      |\n| 0.7   | 1.5      | 0.9     | 0.6      |\n| 0.8   | 2.0      | 1.0     | 0.7      |\n| 0.9   | 1.8      | 1.2     | 0.8      |\n| 1.0   | 1.7      | 1.3     | 0.9      |",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "FIG. 1. Time history of perturbed electrostatic potentials "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "e \\delta \\phi / T _ { \\epsilon }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "e for RSAE "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "( n = 2 - 5 )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "from simulation of RSAE only [panel (a)] and for ITG "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "( n = 1 4 , 1 6 )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "from simulation of ITG-RSAE [panel (c)]. Corresponding zonal flow shearing rate "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\omega _ { E } / \\gamma _ { 4 } ,"
+                    },
+                    {
+                        "type": "text",
+                        "content": ", electron density perturbation "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\delta n _ { e } / n _ { e }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "(%), and effective EP diffusivity "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "D _ { f } \\ ( \\mathrm { m } ^ { 2 } / \\mathrm { s } )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "are shown in panel (b) and panel (d). "
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "sub_type": "line",
+            "bbox": [
+                717,
+                162,
+                913,
+                290
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                506,
+                410,
+                916,
+                678
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Multiscale simulations coupling ITG-RSAE.—We now study effects of background ITG turbulence on the RSAE turbulence. Microturbulence is ubiquitous in the tokamak and often manifests itself as electron density fluctuations over the whole plasma volume throughout the entire discharge. On the other hand, RSAE typically appears intermittently in time and localizes near the "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "q _ { \\mathrm { m i n } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "surface. To provide a background ITG turbulence, we initiate an electromagnetic simulation of the ITG turbulence by using Fourier filtering to remove all fluctuating fields of the "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "n ="
+                    },
+                    {
+                        "type": "text",
+                        "content": "1; 10 RSAE and keep only the "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "n = [ 1 1 , 2 5 ]"
+                    },
+                    {
+                        "type": "text",
+                        "content": "ITG and the "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "n = 0"
+                    },
+                    {
+                        "type": "text",
+                        "content": "zonal mode. The ITG instability grows on both sides of the "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "q _ { \\mathrm { m i n } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "surface [31] and saturates by the self-generated zonal flows [20]. Then the ITG turbulence spreads [36] across the whole radial domain, resulting in a radially uniform turbulence intensity in the steady state. Figure 1(c) shows that the most unstable ITG modes "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "( n = 1 4 ,"
+                    },
+                    {
+                        "type": "text",
+                        "content": ", 16) saturate at "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "t \\approx 0 . 2 8"
+                    },
+                    {
+                        "type": "text",
+                        "content": "ms, which induces a large electron density fluctuation of "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\delta n _ { e } / n _ { e } \\sim 0 . 6 \\%"
+                    },
+                    {
+                        "type": "text",
+                        "content": "but a small EP diffusivity as shown in Fig. 1(d). The ITG-driven EP diffusivity of "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "D _ { f } \\approx 0 . 1 1 ~ \\mathrm { m } ^ { 2 } / \\mathrm { s }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "at time "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { t } \\approx 0 . 2 8"
+                    },
+                    {
+                        "type": "text",
+                        "content": "ms is consistent with earlier GTC simulations [21] and experimental modeling [15]. "
+                    }
+                ]
+            },
+            "bbox": [
+                508,
+                679,
+                916,
+                907
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "PHYSICAL REVIEW LETTERS 128, 185001 (2022) "
+                    }
+                ]
+            },
+            "bbox": [
+                305,
+                30,
+                692,
+                46
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "185001-2 "
+                    }
+                ]
+            },
+            "bbox": [
+                465,
+                930,
+                534,
+                944
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                78,
+                61,
+                486,
+                184
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "We add the RSAE shortly before the ITG saturation by allowing the "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "n = [ 1 , 1 0 ]"
+                    },
+                    {
+                        "type": "text",
+                        "content": "modes in the self-consistent simulation. The background ITG turbulence slightly reduces (by 10%) the growth rates of the most unstable RSAE modes "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "( n = 4 , 5 )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "in the linear phase. The RSAE saturates at "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "t \\approx 0 . 4 3"
+                    },
+                    {
+                        "type": "text",
+                        "content": "ms with an amplitude of the electrostatic potential much larger than the ITG turbulence [Fig. 1(c)], but with an amplitude of the electron density perturbation smaller than the ITG turbulence [Fig. 1(d)]. At the RSAE saturation "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "( t \\approx 0 . 4 3 ~ \\mathrm { m s } )"
+                    },
+                    {
+                        "type": "text",
+                        "content": ", the effective EP diffusivity increases to "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "D _ { f } \\approx 1 . 5 ~ \\mathrm { m } ^ { 2 } / \\mathrm { s }"
+                    },
+                    {
+                        "type": "text",
+                        "content": ", which is much smaller (by a factor of 5) than that in the simulation of the RSAE turbulence only [Fig. 1(b)]. The saturation amplitude of the dominant "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "n = 4 ~ \\mathrm { R S A E }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "also decreases by a factor of more than 2. Both simulations have similar zonal flow shearing rates at the RSAE saturation, which are much larger than that generated by the ITG turbulence. Therefore, the background ITG turbulence significantly reduces the initial saturation amplitude, most likely through EP scattering by the ITG turbulence that breaks the EP-RSAE resonance. "
+                    }
+                ]
+            },
+            "bbox": [
+                83,
+                185,
+                488,
+                496
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "The most striking effects of the background ITG turbulence are that the RSAE turbulence can maintain a quasisteady state with the RSAE amplitude and EP diffusivity consistent with experiments. In contrast to the quickly diminished EP diffusivity in the simulation of the RSAE turbulence only [Fig. 1(b)], EP diffusivity maintains a quasisteady state in the coupled ITG-RSAE simulation as shown in Fig. 1(d). There are nonlinear oscillations in the zonal flow amplitude, EP diffusivity, and RSAE mode amplitudes, which suggest that EP scattering by the ITG turbulence may destroy coherent structures in the EP phase space and damp the zonal flows. "
+                    }
+                ]
+            },
+            "bbox": [
+                78,
+                497,
+                486,
+                678
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "In the quasisteady state, the mesoscale RSAE and microscale ITG turbulence coexist and nonlinearly interact with each other as illustrated by the poloidal contour plots of the perturbed electrostatic potential and electron density in Fig. 2. The electrostatic potential δϕ is dominated by the low-n RSAE, which peaks at the "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "q _ { \\mathrm { m i n } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "surface with a weak ballooning structure. On the other hand, the electron density perturbation "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\delta n _ { e }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "is dominated by the high-n ITG modes with a strong ballooning structure, which is asymmetrical about the "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "q _ { \\mathrm { m i n } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "flux surface due to the positive and negative magnetic shear on each side. The simulation results that the low-n RSAE turbulence dominates the electrostatic potential but the high-n ITG turbulence dominates the electron density perturbation are consistent with the fact that the ITG instability is mostly electrostatic but the RSAE has a polarization close to the shear Alfv´en wave, which is nearly incompressible [1]. "
+                    }
+                ]
+            },
+            "bbox": [
+                78,
+                679,
+                488,
+                907
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/a015f3c0f7b22fc8b912f238c7ead58b48667c684370791989acafe40b491f52.jpg"
+                },
+                "content": "| Panel | Description                     | X Range (R m) | Y Range (Z m) | Color Scale Value |\n|-------|---------------------------------|---------------|---------------|-------------------|\n| (a)   | eδφ/Te (circled)                 | ~1.4–1.8      | ~0.0–0.6      | ~0.01–0.2         |\n| (b)   | δne/ne (solid circle)           | ~1.4–1.8      | ~0.0–0.6      | ~0.01–0.2         |",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "FIG. 2. Poloidal contour plots of perturbed electrostatic potential "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "e \\delta \\phi / T _ { e }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "[panel (a)] and electron density perturbation "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\delta n _ { e } / n _ { e }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "[panel (b)] at "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "t = 0 . 7 8"
+                    },
+                    {
+                        "type": "text",
+                        "content": "ms from simulation coupling ITG-RSAE turbulence. "
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "sub_type": "heatmap",
+            "bbox": [
+                532,
+                55,
+                893,
+                281
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                506,
+                372,
+                913,
+                402
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Comparisons with experiments.—The results from the GTC simulation coupling ITG-RSAE turbulence compare very well with the DIII-D experimental measurements [23]. Figure 3(a) shows the simulated density fluctuation "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\delta n _ { e }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "spectra in two regions of "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "R = [ 1 9 8 , 2 0 5 ]"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "R ="
+                    },
+                    {
+                        "type": "text",
+                        "content": "½205; 212- cm, which are consistent with the experimental observation of "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "k _ { \\theta } \\rho _ { i } < 0 . 5"
+                    },
+                    {
+                        "type": "text",
+                        "content": "by the 64-channel beam emission spectroscopy (BES) measurements. The inner region covers the "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "q _ { \\mathrm { m i n } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "surface, where the spectrum has two peaks with the long wavelength modes "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "k _ { \\theta } \\rho _ { i } = 0 . 1 1"
+                    },
+                    {
+                        "type": "text",
+                        "content": "corresponding to the RSAE and the short wavelength modes "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "k _ { \\theta } \\rho _ { i } = 0 . 3 8"
+                    },
+                    {
+                        "type": "text",
+                        "content": "corresponding to the inner ITG. In the outer region, the RSAE amplitude is very small and the density spectrum peaks only at the short wavelength modes "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "k _ { \\theta } \\rho _ { i } = 0 . 4 1"
+                    },
+                    {
+                        "type": "text",
+                        "content": "corresponding to the outer ITG. "
+                    }
+                ]
+            },
+            "bbox": [
+                508,
+                402,
+                916,
+                632
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "The most remarkable agreement between the simulation and experiment is the RSAE amplitude and mode structure. In Fig. 3(b), the radial profile of the "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "n = 4"
+                    },
+                    {
+                        "type": "text",
+                        "content": "mode (including all m harmonics) of the electron temperature perturbation "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\delta T _ { \\epsilon }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "from the simulation shows, for the first time, excellent agreement with the ECE measurement. Here, the radial profiles of "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\delta T _ { e }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "is averaged over "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "t = [ 0 . 7 , 0 . 8 ]"
+                    },
+                    {
+                        "type": "text",
+                        "content": "ms in the simulation. The corresponding magnetic perturbation is "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\delta B / B _ { 0 } \\sim 1 . 1 \\times 1 0 ^ { - 3 }"
+                    },
+                    {
+                        "type": "text",
+                        "content": ". While a longer simulation duration is required for the steady-state transport, the estimated effective EP diffusivity of "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "D _ { f } \\approx 0 . 8 ~ \\mathrm { m } ^ { 2 } / \\mathrm { s }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "has the right order of magnitude to the fast ion transport inferred from measured neutrons but is below the interpretive modeling value of "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "2 . 5 ~ \\mathrm { m } ^ { 2 } / \\mathrm { s }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "[35]. The interpretive modeling shows that additional EP transport is driven by toroidal Alfv´en eigenmodes (TAE) [24,35] in the outer region due to steepened fast ion pressure profile, which is not taken into account in the GTC simulations. Finally, simulations use an isotropic EP distribution, which may cause some differences in the RSAE amplitude and EP transport since the injected neutral beam population is not isotropic. "
+                    }
+                ]
+            },
+            "bbox": [
+                506,
+                633,
+                916,
+                680
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/7f8e687e792135af84a7540d405eacc03327643c0c2b79e824f6e04800c9f1dc.jpg"
+                },
+                "content": "| k_θρ_i | 198-205cm | 205-212cm |\n| ------ | --------- | --------- |\n| 0.0    | 0.0       | 0.0       |\n| 0.1    | 0.3       | 0.2       |\n| 0.2    | 0.4       | 0.3       |\n| 0.3    | 0.5       | 0.4       |\n| 0.4    | 0.7       | 0.8       |\n| 0.5    | 0.6       | 0.9       |\n| 0.6    | 0.4       | 0.1       |",
+                "chart_caption": [],
+                "chart_footnote": []
+            },
+            "sub_type": "line",
+            "bbox": [
+                511,
+                703,
+                715,
+                823
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/32042f9f5ca84d2bee9847f49b34f8bfd4e289309b58fc76af7cc5d962f288b7.jpg"
+                },
+                "content": "| R (m) | GTC  | ECE  |\n|-------|------|------|\n| 1.9   | 0.5  | 0.5  |\n| 1.95  | 4.0  | 4.5  |\n| 2.0   | 6.0  | 6.0  |\n| 2.05  | 3.0  | 3.5  |\n| 2.1   | 0.5  | 0.5  |",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "FIG. 3. Spectrum S of electron density perturbation "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\delta n _ { e }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "as a function of poloidal wave number "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "k _ { \\theta } \\rho _ { i }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "in two radial regions [panel (a)], and radial profiles of electron temperature perturbation "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\delta T _ { e }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "[panel (b)] from GTC simulations and ECE measurements in DIII-D. "
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "sub_type": "line",
+            "bbox": [
+                718,
+                703,
+                916,
+                821
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "PHYSICAL REVIEW LETTERS 128, 185001 (2022) "
+                    }
+                ]
+            },
+            "bbox": [
+                305,
+                31,
+                691,
+                46
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "185001-3 "
+                    }
+                ]
+            },
+            "bbox": [
+                465,
+                930,
+                534,
+                944
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                78,
+                61,
+                488,
+                340
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Dependence of RSAE turbulence on ITG turbulence intensity.—Considering uncertainties in the experimental measurements of plasma profiles, we perform simulations with a weaker or stronger thermal ion temperature gradient "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\nabla T _ { i }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "but keeping all other plasma profiles unchanged. In Figs. 4(a) and 4(b), simulation using a weaker gradient "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "( 0 . 8 \\nabla T _ { i } )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "shows a smaller ITG growth rate of "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "1 . 9 \\times 1 0 ^ { 4 } / \\mathrm { s }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and density perturbation amplitude of 0.5% in the quasisteady state. The linear RSAE growth rate decreases less than 5%. However, the nonlinear RSAE turbulence and EP transport change more significantly compared with the simulation using the experimental value of the "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\nabla T _ { i }"
+                    },
+                    {
+                        "type": "text",
+                        "content": ". In particular, effective EP diffusivity increases by 70% at the RSAE saturation but decreases by more than a factor of 2 in the quasisteady state. Therefore, the nonlinear effects of this slightly weaker background ITG turbulence on the RSAE turbulence are much weaker. Consistently, in the simulation using a stronger gradient "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "( 1 . 3 \\nabla T _ { i } )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "shown in Figs. 4(c) and 4(d), the slightly stronger background ITG turbulence has much stronger nonlinear effects on the RSAE turbulence. With this stronger gradient of "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "1 . 3 \\nabla T _ { i } ,"
+                    },
+                    {
+                        "type": "text",
+                        "content": "the ITG growth rate increases to "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "4 . 0 \\times 1 0 ^ { 4 } / \\mathrm { s }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and the density perturbation amplitude to 0.8%. The linear RSAE growth rate increases less than 5%. However, the EP diffusivity decreases significantly at the initial RSAE saturation but exhibits another burst, resulting in an overall higher transport in the quasisteady state. Note that the initial saturation level is physically meaningful because of the bursty dynamics. The density fluctuation amplitude of 0.5%–0.8% from gyrokinetic simulations is within a reasonable range of the BES integrated low-k density fluctuation amplitude measurement of 0.3%–0.4%. "
+                    }
+                ]
+            },
+            "bbox": [
+                78,
+                340,
+                488,
+                542
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/7d13ed991419383f9f1998d08c7a1536d8cb36dc84dfba7c00c826ac5325f614.jpg"
+                },
+                "content": "",
+                "chart_caption": [],
+                "chart_footnote": []
+            },
+            "sub_type": "line",
+            "bbox": [
+                81,
+                560,
+                285,
+                666
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/befcd7ea5cd9bda22d25c696a90b94b58f7b2826547c7785c1c1dcf60f8165db.jpg"
+                },
+                "content": "| x    | D_f  | ω_E/γ_4 | δn_e/n_e |\n| ---- | ---- | ------- | -------- |\n| 0    | 0.0  | 0.0     | 0.0      |\n| 1    | 0.5  | 0.2     | 0.1      |\n| 2    | 1.0  | 0.5     | 0.3      |\n| 3    | 1.5  | 0.8     | 0.5      |\n| 4    | 2.0  | 1.0     | 0.7      |\n| 5    | 2.5  | 1.2     | 0.9      |\n| 6    | 2.0  | 1.5     | 1.0      |\n| 7    | 1.5  | 1.8     | 1.2      |\n| 8    | 1.0  | 2.0     | 1.5      |\n| 9    | 0.5  | 2.2     | 1.8      |\n| 10   | 0.0  | 2.5     | 2.0      |",
+                "chart_caption": [],
+                "chart_footnote": []
+            },
+            "sub_type": "line",
+            "bbox": [
+                285,
+                559,
+                485,
+                666
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/7882190a1fbb0ee3ff37b2749ee1368edb213e826ceaf11eb520c149dae683a4.jpg"
+                },
+                "content": "| x    | 4       | 14      | 5       | 16      |\n|------|---------|---------|---------|---------|\n| 0.0  | ~10⁻⁵   | ~10⁻⁵   | ~10⁻⁵   | ~10⁻⁵   |\n| 0.1  | ~10⁻³   | ~10⁻³   | ~10⁻³   | ~10⁻³   |\n| 0.2  | ~10⁻²   | ~10⁻²   | ~10⁻²   | ~10⁻²   |\n| 0.3  | ~10⁻¹   | ~10⁻¹   | ~10⁻¹   | ~10⁻¹   |\n| 0.4  | ~10⁻¹   | ~10⁻¹   | ~10⁻¹   | ~10⁻¹   |\n| 0.5  | ~10⁻¹   | ~10⁻¹   | ~10⁻¹   | ~10⁻¹   |\n| 0.6  | ~10⁻¹   | ~10⁻¹   | ~10⁻¹   | ~10⁻¹   |\n| 0.7  | ~10⁻¹   | ~10⁻¹   | ~10⁻¹   | ~10⁻¹   |\n| 0.8  | ~10⁻¹   | ~10⁻¹   | ~10⁻¹   | ~10⁻¹   |\n| 0.9  | ~10⁻¹   | ~10⁻¹   | ~10⁻¹   | ~10⁻¹   |\n| 1.0  | ~10⁻¹   | ~10⁻¹   | ~10⁻¹   | ~10⁻¹   |",
+                "chart_caption": [],
+                "chart_footnote": []
+            },
+            "sub_type": "line",
+            "bbox": [
+                81,
+                666,
+                285,
+                781
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/3df840b8b67852cad1f842e8ac5f1dc0c5339d2bc1e7472983168de0c0c34152.jpg"
+                },
+                "content": "| x    | ω_E/γ_4 | δn_e/n_e | D_f  |\n|------|---------|----------|------|\n| 0.0  | 0.0     | 0.0      | 0.0  |\n| 0.1  | 0.0     | 0.0      | 0.0  |\n| 0.2  | 0.0     | 0.5      | 0.0  |\n| 0.3  | 2.5     | 1.0      | 0.5  |\n| 0.4  | 2.5     | 1.5      | 1.0  |\n| 0.5  | 1.5     | 1.0      | 0.5  |\n| 0.6  | 1.5     | 1.0      | 0.5  |\n| 0.7  | 2.0     | 1.0      | 1.0  |\n| 0.8  | 2.5     | 1.0      | 0.5  |\n| 0.9  | 1.5     | 1.0      | 0.5  |\n| 1.0  | 1.5     | 1.0      | 0.5  |",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "t(ms) "
+                    },
+                    {
+                        "type": "text",
+                        "content": "FIG. 4. Time history of perturbed electrostatic potentials "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "e \\delta \\phi / T _ { e }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "for RSAE "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "( n = 4 , 5 )"
+                    },
+                    {
+                        "type": "text",
+                        "content": ", and ITG "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "( n = 1 4 , 1 6 )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "from simulations with a weaker [panel (a) using "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "0 . 8 \\nabla T _ { i } ]"
+                    },
+                    {
+                        "type": "text",
+                        "content": "or stronger [panel (c) using "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "1 . 3 \\nabla T _ { i } ]"
+                    },
+                    {
+                        "type": "text",
+                        "content": "thermal ion temperature gradient. Corresponding zonal flow shearing rate "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\omega _ { E } / \\gamma _ { 4 }"
+                    },
+                    {
+                        "type": "text",
+                        "content": ", electron density perturbation "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\delta n _ { e } / n _ { e } \\ ( \\% )"
+                    },
+                    {
+                        "type": "text",
+                        "content": ", and effective EP diffusivity "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "D _ { f } \\ ( \\mathrm { m } ^ { 2 } / \\mathrm { s } )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "号 are shown in panels (b) and (d). "
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "sub_type": "line",
+            "bbox": [
+                285,
+                666,
+                485,
+                781
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                506,
+                61,
+                916,
+                352
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Furthermore, the second burst of the RSAE amplitude and EP diffusivity occurs when the zonal flows generated by the RSAE decrease to a lower level in the presence of the background ITG turbulence, which leads to an intermittency in the EP transport. Figures 1 and 4 show that the RSAE nonlinearly saturates when the instantaneous zonal flow shearing rate rises to a high level of "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\omega _ { E } = 2 . 5 \\gamma _ { 4 }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and that the unstable RSAE grows exponentially again when the shearing rate is damped by the background ITG turbulence to a low level of "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\omega _ { E } = \\gamma _ { 4 }"
+                    },
+                    {
+                        "type": "text",
+                        "content": ". When the ITG turbulence intensity is higher, the damping of the zonal flows is stronger and the oscillation period is shorter for the zonal flows, RSAE amplitude, and EP diffusivity. Since zonal flows are mostly generated by the RSAE turbulence, this regulation could arise from the radial scattering of the EP and thermal plasmas by the background ITG turbulence, which induces the radial diffusion of the zonal density. These simulation results are consistent with experimental observations of the intermittency in the RSAE amplitudes due to the lower microturbulence intensity in the DIII-D experiments with negative triangularity [11,16]. The GTC simulation results finding strong coupling between AE and microturbulence are also consistent with simulations by other gyrokinetic continuum [9] and particle [12] codes. "
+                    }
+                ]
+            },
+            "bbox": [
+                506,
+                353,
+                916,
+                719
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "The conjecture that the scattering of the EP and thermal plasmas by the background ITG turbulence dominates the regulation of the RSAE turbulence is further supported by the relevant time scales calculated from the coupled ITG-RSAE simulation. The dominant EP-RSAE resonance in this experiment is toroidal precessional resonance [31] with the action-angle variables of "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "( P _ { \\zeta } , \\zeta )"
+                    },
+                    {
+                        "type": "text",
+                        "content": ", where ζ is the toroidal angle. The canonical angular momentum "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "P _ { \\zeta }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "is dominated by the poloidal flux function, which can undergo a random walk due to the EP radial diffusion by the ITG turbulence [21]. This EP scattering rate by the ITG turbulence is "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\omega _ { f s } ="
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "k _ { \\perp } ^ { 2 } D _ { f } \\sim 2 8 0 / \\mathrm { s }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "for the EP with a kinetic energy of 20 keV, which is much larger than the Coulomb collision frequency of "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\nu _ { f } \\sim 2 0 / \\mathrm { s }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "for the same kinetic energy. Since resonant EPs only occupy a small region of the EP phase space, the effective ITG scattering rate and Coulomb collision frequency can be much larger. If we use a heuristic factor of "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "( \\omega _ { 4 } / \\gamma _ { 4 } ) ^ { 2 }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "to estimate this amplifying effect, the effective ITG scattering rate is "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "( \\omega _ { 4 } / \\gamma _ { 4 } ) ^ { 2 } \\omega _ { f s } \\sim 1 . 3 \\gamma _ { 4 }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "and the effective Coulomb collision frequency is "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "( \\omega _ { 4 } / \\gamma _ { 4 } ) ^ { 2 } \\nu _ { f } \\sim 0 . 0 9 \\gamma _ { 4 }"
+                    },
+                    {
+                        "type": "text",
+                        "content": ". Therefore, effects of the Coulomb collisions are negligible, which is consistent with the simulations finding no effects of Coulomb collisions when using the realistic collision frequency. On the other hand, effects of EP scattering by the ITG turbulence are much stronger since the effective scattering rate is close to the RSAE growth rate and the zonal flow shearing rate. "
+                    }
+                ]
+            },
+            "bbox": [
+                506,
+                719,
+                918,
+                907
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "PHYSICAL REVIEW LETTERS 128, 185001 (2022) "
+                    }
+                ]
+            },
+            "bbox": [
+                305,
+                30,
+                692,
+                46
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "185001-4 "
+                    }
+                ]
+            },
+            "bbox": [
+                465,
+                930,
+                534,
+                944
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                78,
+                61,
+                486,
+                297
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "The authors thank M. E. Austin for the ECE data. This work was supported by DOE SciDAC ISEP and INCITE, and used computing resources at ORNL (DOE Contract DE-AC05-00OR22725) and NERSC (DOE Contract DE-AC02-05CH11231), and experimental data from DIII-D National Fusion Facility (DOE Contract DE-FC02- 04ER54698). "
+                    }
+                ]
+            },
+            "bbox": [
+                78,
+                305,
+                486,
+                412
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "* zhihongl@uci.edu "
+                    }
+                ]
+            },
+            "bbox": [
+                111,
+                457,
+                233,
+                472
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[1] L. Chen and F. Zonca, Rev. Mod. Phys. 88, 015008 (2016). "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[2] A. Fasoli et al., Nucl. Fusion 47, S264 (2007). "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[3] D. A. Spong, B. A. Carreras, and C. L. Hedrick, Phys. Plasmas 1, 1503 (1994). "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[4] S. D. Pinches, L. C. Appel, J. Candy, S. E. Sharapov, H. L. Berk, D. Borba, B. N. Breizman, T. C. Hender, K. I. Hopcraft, G. T. A. Huysmans, and W. Kerner, Comput. Phys. Commun. 111, 133 (1998). "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[5] J. Lang, G.-Y. Fu, and Y. Chen, Phys. Plasmas 17, 042309 (2010). "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[6] H. S. Zhang, Z. Lin, and I. Holod, Phys. Rev. Lett. 109, 025001 (2012). "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[7] G. Vlad, S. Briguglio, G. Fogaccia, V. Fusco, C. Di Troia, E. Giovannozzi, X. Wang, and F. Zonca, Nucl. Fusion 58, 082020 (2018). "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[8] Y. Chen, G. Y. Fu, C. Collins, S. Taimourzadeh, and S. E. Parker, Phys. Plasmas 25, 032304 (2018). "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[9] E. M. Bass and R. E. Waltz, Phys. Plasmas 17, 112319 (2010). "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[10] F. Zonca, L. Chen, S. Briguglio, G. Fogaccia, G. Vlad, and X. Wang, New J. Phys. 17, 013052 (2015). "
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                86,
+                472,
+                486,
+                765
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[11] V. N. Duarte, H. L. Berk, N. N. Gorelenkov, W. W. Heidbrink, G. J. Kramer, R. Nazikian, D. C. Pace, M. Podest`a, B. J. Tobias, and M. A. Van Zeeland, Nucl. Fusion 57, 054001 (2017). "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[12] A. Biancalani et al., Plasma Phys. Controlled Fusion 63, 065009 (2021). "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[13] N. N. Gorelenkov and V. N. Duarte, Phys. Lett. A 386, 126944 (2021). "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[14] W. Horton, Rev. Mod. Phys. 71, 735 (1999). "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[15] W. W. Heidbrink, J. M. Park, M. Murakami, C. C. Petty, C. Holcomb, and M. A. Van Zeeland, Phys. Rev. Lett. 103, 175001 (2009). "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[16] M. A. Van Zeeland et al., Nucl. Fusion 59, 086028 (2019). "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[17] W. M. Tang, Nucl. Fusion 18, 1089 (1978). "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[18] Y. Todo, H. L. Berk, and B. N. Breizman, Nucl. Fusion 50, 084016 (2010). "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[19] H. Zhang and Z. Lin, Plasma Sci. Technol. 15, 969 (2013). "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[20] Z. Lin et al., Science 281, 3 (1998). "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[21] W. Zhang, Z. Lin, and L. Chen, Phys. Rev. Lett. 101, 095001 (2008). "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[22] J. Giacalone and J. R. Jokipii, Astrophys. J. 520, 204 (1999). "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[23] C. S. Collins, W. W. Heidbrink, M. E. Austin, G. J. Kramer, D. C. Pace, C. C. Petty, L. Stagner, M. A. Van Zeeland, R. B. White, and Y. B. Zhu, Phys. Rev. Lett. 116, 095001 (2016). "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[24] S. Taimourzadeh et al., Nucl. Fusion 59, 066006 (2019). "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[25] I. Holod, W. L. Zhang, Y. Xiao, and Z. Lin, Phys. Plasmas 16, 122307 (2009). "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[26] W. W. Lee, Phys. Fluids 26, 556 (1983). "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[27] A. J. Brizard and T. S. Hahm, Rev. Mod. Phys. 79, 421 (2007). "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[28] G. Dong, J. Bao, A. Bhattacharjee, A. Brizard, Z. Lin, and P. Porazik, Phys. Plasmas 24, 081205 (2017). "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[29] W. Deng, Z. Lin, and I. Holod, Nucl. Fusion 52, 023005 (2012). "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[30] L. L. Lao, H. St. John, R. D. Stambaugh, A. G. Kellman, and W. Pfeiffer, Nucl. Fusion 25, 1611 (1985). "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[31] H. Wang, P. Liu, Z. Lin, and W. Zhang, Plasma Sci. Technol. 23, 015101 (2021). "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[32] M. E. Austin and J. Lohr, Rev. Sci. Instrum. 74, 1457 (2003). "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[33] B. Tobias et al., Rev. Sci. Instrum. 81, 10D928 (2010). "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[34] H. L. Berk and B. N. Breizman, Phys. Fluids B 2, 2246 (1990). "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[35] W. W. Heidbrink, C. S. Collins, M. Podest`a, G. J. Kramer, D. C. Pace, C. C. Petty, L. Stagner, M. A. Van Zeeland, R. B. White, and Y. B. Zhu, Phys. Plasmas 24, 056109 (2017). "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[36] Z. Lin, S. Ethier, T. S. Hahm, and W. M. Tang, Phys. Rev. Lett. 88, 195004 (2002). "
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                506,
+                58,
+                919,
+                757
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "PHYSICAL REVIEW LETTERS 128, 185001 (2022) "
+                    }
+                ]
+            },
+            "bbox": [
+                305,
+                31,
+                691,
+                46
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "185001-5 "
+                    }
+                ]
+            },
+            "bbox": [
+                465,
+                930,
+                534,
+                944
+            ]
+        }
+    ]
+]

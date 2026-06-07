@@ -1,0 +1,1889 @@
+[
+    {
+        "type": "text",
+        "text": "RESEARCH ARTICLE | MARCH 26 2013 ",
+        "bbox": [
+            196,
+            86,
+            485,
+            99
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Verification of electromagnetic fluid-kinetic hybrid electron model in global gyrokinetic particle simulation  ",
+        "text_level": 1,
+        "bbox": [
+            196,
+            102,
+            858,
+            143
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "I. Holod; Z. Lin ",
+        "bbox": [
+            200,
+            147,
+            292,
+            159
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/fb71a784e7a3fa20a3ec7110e64eec39e9cf554591b38d869b7063e86eff72fc.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            206,
+            168,
+            230,
+            184
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Check for updates ",
+        "bbox": [
+            235,
+            169,
+            342,
+            182
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Phys. Plasmas 20, 032309 (2013) ",
+        "bbox": [
+            200,
+            190,
+            379,
+            201
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "https://doi.org/10.1063/1.4798392 ",
+        "bbox": [
+            200,
+            203,
+            379,
+            214
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/ee267de0547939580280a0ee82e60783d6a88472bbcc69795420d1b316c01498.jpg",
+        "image_caption": [
+            "View Online "
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            744,
+            235,
+            796,
+            271
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/1466298324e7d219abb4195ec1e3bcd629801c19bbc6cb15362508db036969d1.jpg",
+        "image_caption": [
+            "Export Citation "
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            818,
+            235,
+            860,
+            271
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Articles You May Be Interested In ",
+        "text_level": 1,
+        "bbox": [
+            213,
+            320,
+            495,
+            336
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Verification of the global gyrokinetic stellarator code XGC-S for linear ion temperature gradient driven modes ",
+        "bbox": [
+            213,
+            347,
+            830,
+            375
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Phys. Plasmas (August 2019) ",
+        "bbox": [
+            215,
+            382,
+            374,
+            395
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Cross-verification of the global gyrokinetic codes GENE and XGC ",
+        "bbox": [
+            215,
+            401,
+            616,
+            414
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Phys. Plasmas (June 2018) ",
+        "bbox": [
+            215,
+            420,
+            363,
+            432
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Electromagnetic formulation of global gyrokinetic particle simulation in toroidal geometry ",
+        "bbox": [
+            215,
+            439,
+            752,
+            452
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Phys. Plasmas (December 2009) ",
+        "bbox": [
+            215,
+            457,
+            391,
+            469
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/baa69de720da38442608d1de2db042919639607fa70f6fadf90d0b0331a71358.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "Abstract digital artwork with flowing blue light streaks on black background, no text or symbols present",
+        "sub_type": "natural_image",
+        "bbox": [
+            215,
+            763,
+            401,
+            904
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "AIP Advances ",
+        "text_level": 1,
+        "bbox": [
+            416,
+            775,
+            647,
+            800
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Why Publish With Us? ",
+        "text_level": 1,
+        "bbox": [
+            416,
+            809,
+            631,
+            827
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/fd8ed76967e085f2ebf5b3fb796aaafabcf0869511870c3add87d8942eb2d1b9.jpg",
+        "image_caption": [
+            "21DAYS average time to1st decision "
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            418,
+            831,
+            472,
+            868
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/8a07c5aae9ab76cbd3215d206187df0eb521b45acd2431def510fd27562f11e0.jpg",
+        "image_caption": [
+            "OVER 4 MILLION views in the last year "
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            569,
+            832,
+            623,
+            865
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/42e6e2658700a91f0c6cdb87b9ff7a6bab29bf5a3527a93e08621a89785eeba8.jpg",
+        "image_caption": [
+            "INCLUSIVE scope "
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            771,
+            828,
+            823,
+            869
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Learn More ",
+        "bbox": [
+            418,
+            885,
+            495,
+            897
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/98b8235276dbe60d2edaabd76c5e2ec7025493c9df1ef343f72014ebb38ea2dc.jpg",
+        "image_caption": [
+            "AIP Publishing "
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            806,
+            872,
+            836,
+            895
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "aside_text",
+        "text": "Physics of Plasmas ",
+        "bbox": [
+            68,
+            55,
+            122,
+            369
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "aside_text",
+        "text": "[Non-Text] ",
+        "bbox": [
+            20,
+            871,
+            63,
+            902
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "aside_text",
+        "text": "AIP Publishing ",
+        "bbox": [
+            68,
+            872,
+            179,
+            903
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "aside_text",
+        "text": "30 May 2026 05:01:41 ",
+        "bbox": [
+            969,
+            456,
+            983,
+            543
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Verification of electromagnetic fluid-kinetic hybrid electron model in global gyrokinetic particle simulation ",
+        "text_level": 1,
+        "bbox": [
+            75,
+            67,
+            897,
+            108
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "I. Holod and Z. Lin ",
+        "bbox": [
+            133,
+            114,
+            271,
+            129
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Department of Physics and Astronomy, University of California, Irvine, California 92697, USA ",
+        "bbox": [
+            133,
+            129,
+            705,
+            143
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(Received 1 November 2012; accepted 6 March 2013; published online 26 March 2013) ",
+        "bbox": [
+            133,
+            150,
+            723,
+            166
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "The fluid-kinetic hybrid electron model is verified in global gyrokinetic particle simulation of linear electromagnetic drift-Alfv-enic instabilities in tokamak. In particular, we have recovered the b-stabilization of the ion temperature gradient mode, transition to collisionless trapped electron mode, and the onset of kinetic ballooning mode as $\\beta _ { e }$ (ratio of electron kinetic pressure to magnetic pressure) increases. VC 2013 American Institute of Physics. [http://dx.doi.org/10.1063/1.4798392] ",
+        "bbox": [
+            131,
+            171,
+            802,
+            248
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "I. INTRODUCTION ",
+        "text_level": 1,
+        "bbox": [
+            74,
+            268,
+            217,
+            283
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Plasma confinement and transport depend on nonlinear interactions between multiple physical processes with wide range of spatial and temporal characteristic scales. Thus fully self-consistent simulation of burning plasmas must incorporate global geometry, wave-particle interactions, and crossscale coupling between micro and meso-scale turbulence. Anomalous transport in tokamak plasmas generated by microinstabilities can be significantly affected by the presence of magnetic perturbations. The b-stabilization of the ion temperature gradient (ITG) mode,1,2 and destabilizing of the kinetic ballooning mode (KBM) bellow critical MHD b-limit3 are just few examples of such influence. Therefore, fully selfconsistent simulation must include the finite-b effects in order to properly study the turbulent transport in burning plasmas. ",
+        "bbox": [
+            72,
+            291,
+            485,
+            499
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Electromagnetic gyrokinetic simulation incorporating electron dynamics is numerically challenging. The verification of the electromagnetic simulation models is thus important. There are few linear electromagnetic benchmarks between major gyrokinetic codes (in the local limit ),4–6 as well as some nonlinear comparisons.5 Several global gyrokinetic particle codes also have electromagnetic capabilities,7–9 but, until now, there are no published electromagnetic cross-verifications among them. ",
+        "bbox": [
+            72,
+            499,
+            485,
+            632
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "The small electron mass presents a numerical difficulty for simultaneously treating the dynamics of ions and electrons in simulations. A fluid-kinetic hybrid electron model10 currently implemented in the gyrokinetic toroidal code GTC11 overcomes this difficulty by expanding the electron drift kinetic equation using the electron-ion mass ratio as a small parameter. The model accurately recovers low frequency plasma dielectric responses and faithfully preserves linear and nonlinear wave-particle resonance. Maximum numerical efficiency is achieved by overcoming the electron Courant condition and suppressing tearing modes and high frequency modes thus effectively suppressing “electron noise.” Extension to treat the collisionless tearing modes is currently underway.12 ",
+        "bbox": [
+            72,
+            632,
+            485,
+            839
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "The fluid-kinetic hybrid electron model avoids the wellknown “cancellation problem” in some gyrokinetic particle and continuum codes.7,9,13,14 The “cancellation problem” arises when solving a particular form of the Ampe\\`re’s law, where two large terms are artificially added to the original Ampe\\`re’s law. These two terms are needed because canonical momentum is used as an independent variable to overcome a numerical difficulty of calculating the inductive electric field by an explicit time derivative. Analytically, these two terms should cancel with each other exactly. However, a small error in numerically evaluating these two large terms can give rise to a residue, which leads to a large error in solving the Ampe\\`re’s law. In contrast, the fluid-kinetic hybrid electron model is based on the original Ampe\\`re’s law, which is free from the “cancellation problem.” ",
+        "bbox": [
+            72,
+            839,
+            485,
+            914
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            507,
+            268,
+            922,
+            417
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A single version GTC is currently capable of both full-f and df simulations, gyrokinetic or fully kinetic ions, kinetic electrons and electromagnetic fluctuations, general toroidal geometry with shaped, up-down asymmetric equilibrium and experimental plasma profiles, equilibrium current for kink drive, multiple ion species, neoclassical effects with Fokker-Planck collision operators conserving particle, momentum and energy, equilibrium radial electric field with toroidal and poloidal rotations, and sources/sinks and external antenna. GTC is a platform-independent program using standard FORTRAN, message passing interface, and OpenMP, and achieves nearly perfect scalability on massively parallel computers, including the world fastest computer with more than $\\mathrm { 1 0 ^ { 5 } }$ cores and graphic processing unit acceleration. ",
+        "bbox": [
+            507,
+            417,
+            922,
+            627
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "GTC has been well benchmarked for electrostatic simulations with kinetic electrons.15,29 The comparison of linear growth rate and real frequency as a function of $\\eta _ { i }$ between different codes is shown in Fig. 1. Building on the successful and extensive applications to electrostatic microturbulence16 and energetic particle physics,17 GTC has demonstrated the capability to simulate mesoscale MHD modes such as toroidal Alfv-en eigenmode,18 reversed shear Alfv-en eigenmode,19,20 beta-induced Alfv-en eigenmode,21 and ideal ballooning mode.22 The kinetic effects of electrons can be important for such low- and intermediate-n electromagnetic modes, e.g., damping effects by trapped electrons.19 In this work, we present the linear results of electromagnetic gyrokinetic particle simulations of drift-Alfv-enic instabilities in order to verify the validity of the fluid-kinetic electron model, especially the kinetic effects for the high-n modes. Verified electrostatic results can serve as a reference point for electromagnetic simulations as $\\beta _ { e } = 8 \\pi n _ { e } T _ { e } / B _ { 0 } ^ { 2 }$ approaches zero. ",
+        "bbox": [
+            507,
+            629,
+            922,
+            915
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "header",
+        "text": "PHYSICS OF PLASMAS 20, 032309 (2013) ",
+        "bbox": [
+            362,
+            38,
+            637,
+            53
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "header",
+        "text": "CrossMark click forupdates ",
+        "bbox": [
+            797,
+            25,
+            883,
+            51
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "aside_text",
+        "text": "30 May 2026 05:01:41 ",
+        "bbox": [
+            970,
+            454,
+            985,
+            547
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "footer",
+        "text": "1070-664X/2013/20(3)/032309/6/\\$30.00 ",
+        "bbox": [
+            77,
+            929,
+            314,
+            941
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "footer",
+        "text": "20, 032309-1 ",
+        "bbox": [
+            457,
+            929,
+            537,
+            941
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "footer",
+        "text": "VC 2013 American Institute of Physics ",
+        "bbox": [
+            703,
+            929,
+            920,
+            941
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "chart",
+        "img_path": "images/36aeaa71201c462ab43ed1909790ce51ee14c89ae5d6a9a63dbb459adde4e462.jpg",
+        "content": "| η_i | Y (c_s / L_ne) - GT3D | Y (c_s / L_ne) - XGC1 | Y (c_s / L_ne) - HD7 (ITG) | Y (c_s / L_ne) - GTC | Y (c_s / L_ne) - HD7 (TEM) |\n| --- | --- | --- | --- | --- | --- |\n| 0 | 0.26 | 0.26 | 0.26 | 0.26 | 0.26 |\n| 1 | 0.22 | 0.21 | 0.21 | 0.21 | 0.21 |\n| 2 | 0.18 | 0.17 | 0.17 | 0.17 | 0.17 |\n| 3 | 0.14 | 0.13 | 0.13 | 0.13 | 0.13 |\n| 4 | 0.10 | 0.10 | 0.10 | 0.10 | 0.10 |\n| 5 | 0.06 | 0.06 | 0.06 | 0.06 | 0.06 |",
+        "chart_caption": [],
+        "chart_footnote": [],
+        "sub_type": "line",
+        "bbox": [
+            79,
+            67,
+            492,
+            370
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "chart",
+        "img_path": "images/04c74455b0bde0dfc8284351840cb23124c07ff5290bdcba877cb3bd4d23ab95.jpg",
+        "content": "| Model        | ηi  | ω(c_s / L_ne) |\n| ------------ | --- | ------------- |\n| FULL (TEM root) | 0   | 0.35          |\n| FULL (TEM root) | 1   | 0.28          |\n| FULL (TEM root) | 2   | 0.25          |\n| FULL (TEM root) | 3   | 0.24          |\n| FULL (TEM root) | 4   | 0.23          |\n| FULL (TEM root) | 5   | 0.22          |\n| HD7 (TEM)     | 0   | 0.30          |\n| HD7 (TEM)     | 1   | 0.25          |\n| HD7 (TEM)     | 2   | 0.22          |\n| HD7 (TEM)     | 3   | 0.21          |\n| HD7 (TEM)     | 4   | 0.20          |\n| HD7 (TEM)     | 5   | 0.19          |\n| electron diamagnetic direction | 0   | -0.30         |\n| electron diamagnetic direction | 1   | -0.35         |\n| electron diamagnetic direction | 2   | -0.40         |\n| electron diamagnetic direction | 3   | -0.45         |\n| electron diamagnetic direction | 4   | -0.50         |\n| electron diamagnetic direction | 5   | -0.55         |\n| ion diamagnetic direction | 0   | -0.32         |\n| ion diamagnetic direction | 1   | -0.36         |\n| ion diamagnetic direction | 2   | -0.42         |\n| ion diamagnetic direction | 3   | -0.48         |\n| ion diamagnetic direction | 4   | -0.54         |\n| ion diamagnetic direction | 5   | -0.60         |\n| GT3D         | 0   | -0.31         |\n| GT3D         | 1   | -0.34         |\n| GT3D         | 2   | -0.38         |\n| GT3D         | 3   | -0.41         |\n| GT3D         | 4   | -0.46         |\n| XGC1         | 0   | -0.33         |\n| XGC1         | 1   | -0.37         |\n| XGC1         | 2   | -0.41         |\n| XGC1         | 3   | -0.44         |\n| XGC1         | 4   | -0.49         |\n| GTC          | 0   | -0.32         |\n| GTC          | 1   | -0.35         |\n| GTC          | 2   | -0.39         |\n| GTC          | 3   | -0.43         |\n| GTC          | 4   | -0.47         |\n| HD7 (ITG)     | 0   | -0.31         |\n| HD7 (ITG)     | 1   | -0.34         |\n| HD7 (ITG)     | 2   | -0.38         |\n| HD7 (ITG)     | 3   | -0.42         |\n| HD7 (ITG)     | 4   | -0.46         |\n| Full (ITG root)       | 0   | -0.33         |\n| Full (ITG root)       | 1   | -0.36         |\n| Full (ITG root)       | 2   | -0.40         |\n| Full (ITG root)       | 3   | -0.44         |\n| Full (ITG root)       | 4   | -0.49         |\n| Full (ITG root)       | 5   | -0.54         |",
+        "chart_caption": [
+            "FIG. 1. Linear growth rate c and real frequency x of electrostatic ITG and CTEM modes as a function of $\\eta _ { i } .$ . GTC, GT3D, and FULL data from Ref. 29, HD7 data from Ref. 31, and XGC1 data from Chang and Ku (Ref. 33). "
+        ],
+        "chart_footnote": [],
+        "sub_type": "line",
+        "bbox": [
+            505,
+            69,
+            919,
+            374
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "This paper has the following structure. In Sec. II, we provide a general GTC overview and more detailed formulation of the fluid-kinetic hybrid electron model. Simulation setup and results are discussed in Sec. III, where we present a $\\beta _ { e }$ dependence of mode real frequency and linear growth rate, recovering the b-stabilization of the ITG mode, ITG-CTEM (collisionless trapped electron mode) transition, and the onset of KBM. Section IV concludes with the summary. ",
+        "bbox": [
+            72,
+            420,
+            487,
+            540
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "II. GTC FORMULATION ",
+        "text_level": 1,
+        "bbox": [
+            74,
+            553,
+            253,
+            566
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "The GTC simulates plasma consisting of three particle species: electrons, thermal ions, and energetic particles or impurities. The dynamics of particle’s gyrocenter is determined by solving corresponding equations of motion. In addition, the df method23 is adopted in which the gyrokinetic equation describing particle’s weight is integrated along the perturbed trajectories, to improve numerical efficiency and reduce noise. ",
+        "bbox": [
+            72,
+            574,
+            485,
+            692
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "The gyrokinetic equation, together with gyrocenter equations of motion describing toroidal plasmas in the inhomogeneous magnetic field, using the gyrocenter position X, magnetic moment l and parallel velocity $v _ { \\parallel }$ as a set of independent variables in the 5D phase space, reads24 ",
+        "bbox": [
+            72,
+            694,
+            485,
+            768
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {d}{d t} f _ {s} (\\mathbf {X}, \\mu , v _ {\\parallel}, t) \\equiv \\left[ \\frac {\\partial}{\\partial t} + \\dot {\\mathbf {X}} \\cdot \\nabla + \\dot {v} _ {\\parallel} \\frac {\\partial}{\\partial v _ {\\parallel}} \\right] f _ {s} = 0, \\tag {1}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            116,
+            778,
+            485,
+            813
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\dot {\\mathbf {X}} = v _ {| |} \\frac {\\mathbf {B}}{B _ {0}} + \\mathbf {v} _ {E} + \\mathbf {v} _ {d} \\tag {2}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            133,
+            820,
+            485,
+            859
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\dot {v} _ {\\parallel} = - \\frac {1}{m _ {s}} \\frac {\\mathbf {B} ^ {*}}{B _ {0}} \\cdot (\\mu \\nabla B _ {0} + Z _ {s} \\nabla \\phi) - \\frac {Z _ {s}}{m _ {s} c} \\frac {\\partial A _ {\\parallel}}{\\partial t}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            133,
+            852,
+            429,
+            885
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Here, index $s = i , f ,$ e stands for the particle species, $Z _ { s }$ is the particle charge, and $m _ { s }$ is the particle mass, ${ \\bf B } _ { 0 } \\equiv B _ { 0 } { \\bf b } _ { 0 }$ is the equilibrium magnetic field, $\\mathbf { B } \\equiv \\mathbf { B } _ { 0 } + \\delta \\mathbf { B } _ { \\mathrm { ~ \\tiny ~  ~ } }$ , and ",
+        "bbox": [
+            74,
+            898,
+            485,
+            944
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathbf {B} ^ {*} = \\mathbf {B} _ {0} ^ {*} + \\delta \\mathbf {B} = \\mathbf {B} _ {0} + \\frac {B _ {0} v _ {\\parallel}}{\\Omega_ {s}} \\nabla \\times \\mathbf {b} _ {0} + \\delta \\mathbf {B}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            570,
+            420,
+            859,
+            451
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Other terms in Eq. (2) are the $E \\times B$ drift velocity ",
+        "bbox": [
+            509,
+            464,
+            845,
+            480
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathbf {v} _ {E} = \\frac {c \\mathbf {b} _ {0} \\times \\nabla \\phi}{B _ {0}}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            658,
+            489,
+            772,
+            521
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "and magnetic drift velocity ",
+        "bbox": [
+            509,
+            533,
+            693,
+            548
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathbf {v} _ {d} = \\mathbf {v} _ {c} + \\mathbf {v} _ {g},\n$$",
+        "text_format": "latex",
+        "bbox": [
+            667,
+            561,
+            764,
+            576
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "where the magnetic curvature drift is ",
+        "bbox": [
+            509,
+            589,
+            759,
+            604
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathbf {v} _ {c} = \\frac {v _ {\\parallel} ^ {2}}{\\Omega_ {s}} \\nabla \\times \\mathbf {b} _ {0},\n$$",
+        "text_format": "latex",
+        "bbox": [
+            657,
+            614,
+            772,
+            648
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "and the grad-B drift is ",
+        "bbox": [
+            509,
+            663,
+            662,
+            678
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathbf {v} _ {g} = \\frac {\\mu}{m _ {s} \\Omega_ {s}} \\mathbf {b} _ {0} \\times \\nabla B _ {0}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            639,
+            687,
+            790,
+            715
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "In our description, we exclude the compressional component of the magnetic field perturbation by assuming $\\delta B _ { \\parallel } = 0$ , thus ",
+        "bbox": [
+            507,
+            729,
+            920,
+            760
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\delta \\mathbf {B} = \\delta \\mathbf {B} _ {\\perp} = \\nabla \\times \\lambda \\mathbf {B} _ {0}, \\tag {3}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            634,
+            768,
+            920,
+            784
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "with $\\lambda = A _ { \\parallel } / B _ { 0 }$ . ",
+        "bbox": [
+            509,
+            797,
+            624,
+            813
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "In Eq. (1), the electrostatic potential / and vector potential $A _ { \\parallel }$ represent corresponding gyroaveraged values for ions. ",
+        "bbox": [
+            507,
+            813,
+            920,
+            844
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A. Fluid-kinetic hybrid electron model ",
+        "text_level": 1,
+        "bbox": [
+            509,
+            861,
+            799,
+            877
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "The fluid-kinetic hybrid electron model10 is developed to improve the numerical properties of simulations with kinetic electrons for the micro- and meso-scale turbulence. The idea of hybrid method is in the expansion of the electron response into a dominant adiabatic part and a high-order kinetic perturbation, based on the small electron-ion mass ratio. ",
+        "bbox": [
+            507,
+            883,
+            920,
+            944
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "032309-2 I. Holod and Z. Lin ",
+        "bbox": [
+            75,
+            39,
+            273,
+            51
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "Phys. Plasmas 20, 032309 (2013) ",
+        "bbox": [
+            721,
+            39,
+            922,
+            53
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "aside_text",
+        "text": "30 May 2026 05:01:41 ",
+        "bbox": [
+            970,
+            454,
+            985,
+            546
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            74,
+            69,
+            485,
+            97
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "In the lowest order, adiabatic part is described as a massless fluid using continuity equation. In the higher order, the fluid response is corrected by subtracting from it the nonadiabatic part which is treated kinetically with all the nonlinear effects preserved. Using the fluid-kinetic hybrid electron model avoids dealing with the electron Courant condition and unnecessary high-frequency modes. This model is the most efficient electron model for kinetic simulations of electromagnetic turbulence in the absence of tearing modes. ",
+        "bbox": [
+            74,
+            98,
+            485,
+            231
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "The electron perturbed distribution function can be expanded using a small parameter $\\delta _ { m } \\equiv \\sqrt { m _ { e } / \\beta _ { e } m _ { i } } \\sim \\omega / k _ { \\parallel } v _ { \\parallel }$ , such that ",
+        "bbox": [
+            74,
+            232,
+            485,
+            275
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf _ {e} = f _ {0 e} + \\delta f _ {e} ^ {(0)} + \\delta h _ {e}. \\tag {4}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            200,
+            285,
+            485,
+            305
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Here, $f _ { 0 e }$ is the equilibrium distribution satisfying ",
+        "bbox": [
+            75,
+            316,
+            406,
+            331
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left(v _ {\\parallel} \\hat {\\mathbf {b}} _ {0} + \\mathbf {v} _ {d}\\right) \\cdot \\nabla f _ {0 e} - \\frac {\\mu}{m _ {e}} \\frac {\\mathbf {B} _ {0} ^ {*}}{B _ {0}} \\cdot \\nabla B _ {0} \\frac {\\partial f _ {0 e}}{\\partial v _ {\\parallel}} = 0. \\tag {5}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            136,
+            341,
+            485,
+            375
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "The solution for $\\delta f _ { e } ^ { ( 0 ) }$ can be found from the electron driftkinetic equation (1), keeping just the lowest order terms ",
+        "bbox": [
+            74,
+            386,
+            485,
+            419
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\nv _ {\\parallel} \\mathbf {b} _ {0} \\cdot \\nabla \\delta f _ {e} ^ {(0)} = - v _ {\\parallel} \\frac {\\delta \\mathbf {B} _ {\\perp}}{B _ {0}} \\cdot \\left. \\nabla f _ {0 e} \\right| _ {v _ {\\perp}} + v _ {\\parallel} f _ {0 e} \\frac {e}{T _ {0 e}} \\mathbf {b} _ {0} \\cdot \\nabla \\delta \\phi_ {\\text {eff}}, \\tag {6}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            87,
+            428,
+            485,
+            475
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "where the equilibrium distribution $f _ { 0 e }$ is assumed to be Maxwellian for the parallel velocity, with no inhomogeneity along the magnetic field lines, and the effective potential $\\delta \\phi _ { \\mathrm { e f f } }$ is determining the parallel electric field ",
+        "bbox": [
+            75,
+            489,
+            485,
+            550
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\delta E _ {\\parallel} = - \\hat {\\mathbf {b}} \\cdot \\nabla \\delta \\phi_ {\\text { eff }}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            210,
+            559,
+            349,
+            578
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "The continuous solution of Eq. (6) is ",
+        "bbox": [
+            103,
+            592,
+            352,
+            606
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {\\delta f _ {e} ^ {(0)}}{f _ {0 e}} = \\frac {e \\delta \\phi_ {\\mathrm{eff}}}{T _ {0 e}} + \\frac {\\partial \\ln f _ {0 e}}{\\partial \\psi} \\bigg | _ {v _ {\\perp}} \\delta \\psi + \\frac {\\partial \\ln f _ {0 e}}{\\partial \\alpha} \\bigg | _ {v _ {\\perp}} \\delta \\alpha , \\tag {7}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            123,
+            616,
+            485,
+            653
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "describing the adiabatic electron response, i.e., electrons are isothermal along the perturbed magnetic field line, with the Boltzmann response to scalar potential. In deriving Eq. (7), we have used the Clebsch representation for the toroidal magnetic field ",
+        "bbox": [
+            74,
+            666,
+            485,
+            740
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathbf {B} = \\mathbf {B} _ {0} + \\delta \\mathbf {B} _ {\\perp} = \\nabla (\\psi + \\delta \\psi) \\times \\nabla (\\alpha + \\delta \\alpha), \\tag {8}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            131,
+            751,
+            485,
+            767
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "where $\\psi$ and $\\alpha = q ( \\psi ) \\theta - \\zeta$ are equilibrium poloidal flux and magnetic field line label respectively, with h and f being the poloidal and toroidal angles in magnetic coordinates. ",
+        "bbox": [
+            74,
+            779,
+            485,
+            836
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Since the electron response (7) is adiabatic only for nonzonal $( k _ { \\parallel } \\neq 0 )$ modes, Eq. (6) excludes zonal components (with $k _ { \\parallel } = 0 )$ of the perturbed potentials. Zonal fields are solved separately.8,25 ",
+        "bbox": [
+            74,
+            839,
+            485,
+            898
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "In the hybrid scheme, the adiabatic density response obtained by integrating Eq. (7) over the velocity space is used to calculate the effective potential ",
+        "bbox": [
+            74,
+            899,
+            485,
+            943
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {e \\delta \\phi_ {\\mathrm{eff}}}{T _ {0 e}} = \\frac {\\delta n _ {e} ^ {(0)}}{n _ {0 e}} - \\frac {\\partial \\ln n _ {0 e}}{\\partial \\psi} \\delta \\psi + \\frac {\\partial \\ln n _ {0 e}}{\\partial \\alpha} \\delta \\alpha , \\tag {9}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            573,
+            69,
+            919,
+            102
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "where ",
+        "bbox": [
+            510,
+            116,
+            556,
+            129
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\delta n _ {e} ^ {(0)} = \\delta n _ {e} - \\int d \\mathbf {v} \\delta h _ {e}. \\tag {10}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            637,
+            140,
+            919,
+            171
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "The non-adiabatic part of the electron distribution function $\\delta h _ { e }$ is obtained from the drift-kinetic equation (1), taking into account Eqs. (4)–(6) ",
+        "bbox": [
+            507,
+            185,
+            920,
+            229
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\frac {1}{f _ {0 e}} \\frac {d \\delta h _ {e}}{d t} = - \\mathbf {v} _ {E} \\cdot \\nabla \\ln f _ {0 e} | _ {v _ {\\perp}} - \\frac {\\partial}{\\partial t} \\frac {\\delta f _ {e} ^ {(0)}}{f _ {0 e}} - \\mathbf {v} _ {d} \\cdot \\nabla \\frac {\\delta f _ {e} ^ {(0)}}{f _ {0 e}} \\\\ + \\frac {e}{T _ {0 e}} \\mathbf {v} _ {d} \\cdot \\nabla \\phi - \\frac {c \\mathbf {b} _ {0} \\times \\nabla \\langle \\phi \\rangle}{B _ {0}} \\cdot \\nabla \\frac {\\delta f _ {e} ^ {(0)}}{f _ {0 e}} + \\frac {e v _ {| |}}{c T _ {0 e}} \\frac {\\partial \\langle A _ {| |} \\rangle}{\\partial t}, \\tag {11} \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            510,
+            239,
+            920,
+            326
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "where the angular brackets denote zonal components of the perturbed potentials. ",
+        "bbox": [
+            507,
+            339,
+            919,
+            368
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Equations (9)–(11) are solved iteratively. At the first iteration, we use $\\delta n _ { e } ^ { ( 0 ) } = \\delta n _ { e }$ to find $\\delta \\phi _ { \\mathrm { e f f } } .$ , which is then used in the right hand side of Eq. (11) to calculate the kinetic correction $\\delta h _ { e }$ . ",
+        "bbox": [
+            507,
+            369,
+            920,
+            427
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "The perturbed density $\\delta n _ { e }$ is calculated using the electron continuity equation, obtained by integrating the driftkinetic equation (1) over the velocity space ",
+        "bbox": [
+            507,
+            428,
+            919,
+            473
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\frac {\\partial \\delta n _ {e}}{\\partial t} + \\mathbf {B} _ {0} \\cdot \\nabla \\left(\\frac {n _ {e} \\delta u _ {| | e}}{B _ {0}}\\right) + \\delta \\mathbf {B} _ {\\perp} \\cdot \\nabla \\left(\\frac {n _ {0 e} \\delta u _ {| | e}}{B _ {0}}\\right) + B _ {0} \\mathbf {v} _ {E} \\cdot \\nabla n _ {e} \\\\ - (n _ {0 e} \\mathbf {v} _ {*} + 2 n _ {e} \\mathbf {v} _ {E}) \\cdot \\frac {\\nabla B _ {0}}{B _ {0}} = 0, \\tag {12} \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            510,
+            482,
+            919,
+            548
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "where ",
+        "bbox": [
+            510,
+            562,
+            556,
+            574
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathbf {v} _ {*} = - \\frac {1}{n _ {0 e} B _ {0}} \\mathbf {b} _ {0} \\times \\nabla (\\delta P _ {| | e} + \\delta P _ {\\perp e}),\n$$",
+        "text_format": "latex",
+        "bbox": [
+            589,
+            585,
+            838,
+            616
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "and the perturbed pressure ",
+        "bbox": [
+            509,
+            631,
+            691,
+            645
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\delta P _ {\\perp e} = \\int d \\mathbf {v} \\mu B _ {0} \\delta f _ {e} = n _ {0 e} \\delta \\phi_ {\\text { eff }} + \\frac {\\partial P _ {0 e}}{\\partial \\psi} \\delta \\psi + \\int d \\mathbf {v} \\mu B _ {0} \\delta h _ {e},\n$$",
+        "text_format": "latex",
+        "bbox": [
+            518,
+            655,
+            899,
+            687
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\delta P _ {| | e} = \\int d \\mathbf {v} m _ {e} v _ {\\parallel} ^ {2} \\delta f _ {e} = n _ {0 e} \\delta \\phi_ {\\text { eff }} + \\frac {\\partial P _ {0 e}}{\\partial \\psi} \\delta \\psi + \\int d \\mathbf {v} m _ {e} v _ {\\parallel} ^ {2} \\delta h _ {e},\n$$",
+        "text_format": "latex",
+        "bbox": [
+            523,
+            688,
+            909,
+            720
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "with ",
+        "bbox": [
+            510,
+            741,
+            543,
+            752
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\nP _ {0 e} = n _ {0 e} T _ {0 e}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            667,
+            767,
+            761,
+            781
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "More general formulation of Eq. (12) including the effect of equilibrium current can be found in Ref. 25. ",
+        "bbox": [
+            507,
+            794,
+            920,
+            824
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "The electron current is determined from the Ampe\\`re’s law ",
+        "bbox": [
+            507,
+            825,
+            919,
+            852
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\ne n _ {e} \\delta u _ {| | e} = \\frac {c}{4 \\pi} \\nabla_ {\\perp} ^ {2} \\delta A _ {| |} + \\sum_ {s \\neq e} Z _ {s} n _ {s} \\delta u _ {| | s}, \\tag {13}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            586,
+            865,
+            919,
+            898
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "while the parallel component of vector potential is found using the Faraday’s law ",
+        "bbox": [
+            507,
+            913,
+            920,
+            943
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "header",
+        "text": "032309-3 I. Holod and Z. Lin ",
+        "bbox": [
+            75,
+            39,
+            270,
+            51
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "header",
+        "text": "Phys. Plasmas 20, 032309 (2013) ",
+        "bbox": [
+            721,
+            39,
+            919,
+            51
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "aside_text",
+        "text": "30 May 2026 05:01:41 ",
+        "bbox": [
+            970,
+            454,
+            985,
+            546
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {1}{c} \\frac {\\partial \\delta A _ {\\parallel}}{\\partial t} = - \\delta E _ {\\parallel} - \\mathbf {b} _ {0} \\cdot \\nabla \\delta \\phi = \\mathbf {b} _ {0} \\cdot \\nabla (\\delta \\phi_ {\\text {eff}} - \\delta \\phi) \\equiv \\mathbf {b} _ {0} \\cdot \\nabla \\phi_ {\\text {ind}}. \\tag {14}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            74,
+            69,
+            487,
+            116
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Note that using Faraday’s law to calculate the parallel vector potential, although being very computationally efficient, excludes even (tearing) parity of $\\delta A _ { \\parallel }$ . Alternatively, one may calculate the electron current from the nonadiabatic response $\\delta h _ { e }$ and use the Ampe\\`re’s law to find $\\delta A _ { \\parallel }$ , as it is done in the split-weight approach.26 ",
+        "bbox": [
+            74,
+            128,
+            485,
+            217
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "The nonzonal electrostatic potential $\\delta \\phi$ is found by solving the gyrokinetic Poisson’s equation27 formulated for multiple ion species ",
+        "bbox": [
+            74,
+            217,
+            485,
+            262
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\sum_ {s \\neq e} (\\delta \\phi - \\delta \\tilde {\\phi} _ {s}) \\frac {n _ {0 s} Z _ {s} ^ {2}}{T _ {0 s}} = \\sum_ {s \\neq e} \\bar {n} _ {s} Z _ {s} - e n _ {e}, \\tag {15}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            144,
+            271,
+            487,
+            310
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "where ",
+        "bbox": [
+            75,
+            325,
+            123,
+            338
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\delta \\bar {n} _ {s} = \\int d \\mathbf {Z} \\delta^ {3} (\\mathbf {X} + \\rho - \\mathbf {x}) \\delta f _ {s} (\\mathbf {Z}),\n$$",
+        "text_format": "latex",
+        "bbox": [
+            166,
+            349,
+            395,
+            380
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "and ",
+        "bbox": [
+            75,
+            394,
+            105,
+            407
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\delta \\tilde {\\phi} _ {s} = \\int d \\mathbf {Z} \\delta^ {3} (\\mathbf {X} + \\rho - \\mathbf {x}) \\delta \\bar {\\phi} (\\mathbf {X}) \\frac {f _ {0 s} (\\mathbf {Z})}{n _ {0 s}}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            141,
+            417,
+            418,
+            452
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "The magnetic field line perturbations $\\delta \\psi$ and da are related to the parallel vector potential, and, taking into account Eq. (14), can be found from ",
+        "bbox": [
+            74,
+            464,
+            487,
+            509
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {\\partial \\delta \\psi}{\\partial t} = - c \\frac {\\partial \\phi_ {\\text {ind}}}{\\partial \\alpha}, \\tag {16}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            217,
+            517,
+            485,
+            556
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {\\partial \\delta \\alpha}{\\partial t} = c \\frac {\\partial \\phi_ {\\mathrm{ind}}}{\\partial \\psi}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            222,
+            548,
+            327,
+            580
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "III. SIMULATION RESULTS ",
+        "text_level": 1,
+        "bbox": [
+            75,
+            611,
+            280,
+            626
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "To verify the electron model used in the GTC, we run series of linear simulations using the Cyclone Base Case parameters28 for the background plasmas. These are $R _ { 0 } / L _ { T i }$ i $= R _ { 0 } / L _ { T e } = 6 . 9 , R _ { 0 } / L _ { n i } = R _ { 0 } / L _ { n e } = 2 . 2 ,$ , and $T _ { e } = T _ { i }$ . The inverse aspect ratio is $a / R _ { 0 } = 0 . 3 6$ , where $R _ { 0 }$ and a are the tokamak major and minor radii, respectively. Diagnostic is taken at the radial position $r / a = 0 . 5$ , where $q = 1 . 4$ and $\\hat { s } = 0 . 7 8$ . In the simulations, all ions are protons. For trapped electrons, the higher-order kinetic correction is taken into account using realistic mass ratio $m _ { e } = 5 . 4 5 \\times 1 0 ^ { - 4 } m _ { p }$ . We only consider perturbations with fixed toroidal mode number $n = 1 0$ which corresponds to the fastest growing mode of $k _ { \\theta } \\rho _ { i } = 0 . 2 2$ . The simplified $s - \\alpha$ equilibrium model with circular cross-section is used in current simulations. ",
+        "bbox": [
+            74,
+            634,
+            487,
+            663
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "chart",
+        "img_path": "images/c0e4be6ac78fcba0dd15025fcadd43aa8da3b1e80a2074fda813801b429ba612.jpg",
+        "content": "| a/ρ_s | (L_n/c_s)ω | (L_n/c_s)γ |\n|-------|------------|------------|\n| 30    | -0.28      | 0.10       |\n| 60    | -0.26      | 0.16       |\n| 130   | -0.22      | 0.16       |\n| 240   | -0.22      | 0.16       |",
+        "chart_caption": [
+            "FIG. 2. Real frequency x (dashed line) and linear growth rate c (solid line) of $k _ { \\theta } \\rho _ { s } = 0 . 2 2$ electrostatic ITG mode as a function of simulated device size. "
+        ],
+        "chart_footnote": [],
+        "sub_type": "line",
+        "bbox": [
+            77,
+            687,
+            487,
+            897
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "chart",
+        "img_path": "images/a59674adbf675352331dde68fc36c9b3c9ee9a78c1227f09fc4abdc7cfab1476.jpg",
+        "content": "| β_e (%) | (L / c_s)ω |\n| ------- | ---------- |\n| 0.0     | -0.3       |\n| 0.5     | -0.4       |\n| 1.0     | -0.4       |\n| 1.5     | -1.1       |\n| 2.0     | -0.7       |",
+        "chart_caption": [
+            "FIG. 3. Real frequency x of $k _ { \\theta } \\rho _ { s } = 0 . 2 2$ electromagnetic mode as a function of $\\beta _ { e }$ . "
+        ],
+        "chart_footnote": [],
+        "sub_type": "line",
+        "bbox": [
+            512,
+            69,
+            920,
+            280
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            507,
+            336,
+            922,
+            514
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "We start with the convergence study to determine the necessary device size for recovering the local flux-tube results. The dependency of the real frequency and linear growth rate of electrostatic ITG mode on the radial system size (Fig. 2) shows saturation at near $a / \\rho _ { i } = 1 2 5$ which is used for further simulations. The convergent time step used in the simulations is $\\Delta t = 0 . 0 0 5 R _ { 0 } / c _ { s }$ . We use the equal grid size in the radial and poloidal directions $\\Delta r \\approx r \\Delta \\theta \\approx \\rho _ { i }$ and 32 grid points in the toroidal directions. The number of particles per cell is 20 for both electrons and ions. ",
+        "bbox": [
+            507,
+            515,
+            922,
+            663
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "chart",
+        "img_path": "images/fae6c0747db01dcf153deab5d5502b1ae5c3d0479613eb7800f1241efa7feea4.jpg",
+        "content": "| β_e (%) | (L_n/c_s)γ |\n| ------- | ---------- |\n| 0.0     | 0.16       |\n| 0.2     | 0.15       |\n| 0.4     | 0.14       |\n| 0.6     | 0.12       |\n| 0.8     | 0.10       |\n| 1.0     | 0.08       |\n| 1.2     | 0.08       |\n| 1.4     | 0.08       |\n| 1.6     | 0.08       |\n| 1.8     | 0.22       |\n| 2.0     | 0.36       |",
+        "chart_caption": [
+            "FIG. 4. Linear growth rate c of $k _ { \\theta } \\rho _ { s } = 0 . 2 2$ electromagnetic mode as a function of $\\beta _ { e }$ . "
+        ],
+        "chart_footnote": [],
+        "sub_type": "line",
+        "bbox": [
+            510,
+            693,
+            920,
+            909
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "header",
+        "text": "032309-4 I. Holod and Z. Lin ",
+        "bbox": [
+            75,
+            39,
+            273,
+            51
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "header",
+        "text": "Phys. Plasmas 20, 032309 (2013) ",
+        "bbox": [
+            721,
+            39,
+            922,
+            53
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "aside_text",
+        "text": "30 May 2026 05:01:41 ",
+        "bbox": [
+            970,
+            454,
+            985,
+            547
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "chart",
+        "img_path": "images/72098dfe17e6734260dd35d58065ac0b779297b9cf7989aec27dd0b815ef4c0e.jpg",
+        "content": "| x    | y     | δφ    |\n|------|-------|-------|\n| 0.7  | -0.3  |       |\n| 0.8  | -0.2  |       |\n| 0.9  | -0.1  |       |\n| 1.0  | 0.0   |       |\n| 1.1  | 0.1   |       |\n| 1.2  | 0.2   |       |\n| 1.3  | 0.3   |       |",
+        "chart_caption": [],
+        "chart_footnote": [],
+        "sub_type": "heatmap",
+        "bbox": [
+            144,
+            67,
+            489,
+            316
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "chart",
+        "img_path": "images/fc6cbedd2c0d9fea1cdd40435c48edc21228ea70cd79c9d5c2c1bef037448000.jpg",
+        "content": "| x    | y      | δA∥     |\n|------|--------|---------|\n| 0.7  | 0.3    | Low     |\n| 0.8  | 0.2    | Medium  |\n| 0.9  | 0.1    | High    |\n| 1.0  | 0.0    | Very High |\n| 1.1  | -0.1   | Low     |\n| 1.2  | -0.2   | Medium  |\n| 1.3  | -0.3   | High    |",
+        "chart_caption": [
+            "FIG. 5. Poloidal snapshot of electrostatic potential d/ (a) and parallel vector potential $\\delta A _ { | | }$ (b) for electromagnetic ITG mode taken at $\\beta _ { e } = 0 . 5 \\% .$ . "
+        ],
+        "chart_footnote": [],
+        "sub_type": "heatmap",
+        "bbox": [
+            512,
+            69,
+            856,
+            316
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "chart",
+        "img_path": "images/fef785efd5a89a28d697348c1f82a636846b50b1aa2e7bb1210d00d8a369d73a.jpg",
+        "content": "| δφ    | Value  |\n|-------|--------|\n| 0.7   | -0.3   |\n| 0.8   | -0.2   |\n| 0.9   | -0.1   |\n| 1.0   | 0.0    |\n| 1.1   | 0.1    |\n| 1.2   | 0.2    |\n| 1.3   | 0.3    |",
+        "chart_caption": [],
+        "chart_footnote": [],
+        "sub_type": "heatmap",
+        "bbox": [
+            141,
+            362,
+            492,
+            616
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "chart",
+        "img_path": "images/4b896d5509a706617deab85fb5c0b7fd92e129a405cc703b20e6fb0d1f2b0b6c.jpg",
+        "content": "| x    | y      | δA∥     |\n|------|--------|---------|\n| 0.7  | -0.3   | Low     |\n| 0.8  | -0.2   | Medium  |\n| 0.9  | -0.1   | High    |\n| 1.0  | 0.0    | Low     |\n| 1.1  | 0.1    | Medium  |\n| 1.2  | 0.2    | High    |\n| 1.3  | 0.3    | Low     |",
+        "chart_caption": [
+            "FIG. 6. Poloidal snapshot of electrostatic potential d/ (a) and parallel vector potential $\\delta A _ { | | }$ (b) for electromagnetic CTEM mode taken at $\\beta _ { e } = 1 . 3 \\% .$ "
+        ],
+        "chart_footnote": [],
+        "sub_type": "heatmap",
+        "bbox": [
+            507,
+            362,
+            856,
+            616
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "chart",
+        "img_path": "images/3d38aedb3d76f2b8b7bd1bc578b06e30267fa80286238252f3e12562d129d8d3.jpg",
+        "content": "| Angle | Value |\n|-------|-------|\n| 0.7   | -0.3  |\n| 0.8   | -0.2  |\n| 0.9   | -0.1  |\n| 1.0   | 0.0   |\n| 1.1   | 0.1   |\n| 1.2   | 0.2   |\n| 1.3   | 0.3   |",
+        "chart_caption": [],
+        "chart_footnote": [],
+        "sub_type": "radar",
+        "bbox": [
+            144,
+            666,
+            494,
+            920
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "chart",
+        "img_path": "images/9945beb858e932ee73c6d7f47057ca9e01e0bcf804c7a6f48bf155fa7e76aebc.jpg",
+        "content": "| x    | y     | Color |\n|------|-------|-------|\n| 0.7  | 0.3   | Red   |\n| 0.8  | 0.2   | Blue  |\n| 0.9  | 0.1   | Green |\n| 1.0  | 0.0   | White |\n| 1.1  | -0.1  | Red   |\n| 1.2  | -0.2  | Blue  |\n| 1.3  | -0.3  | Green |",
+        "chart_caption": [
+            "FIG. 7. Poloidal snapshot of electrostatic potential $\\delta \\phi$ (a) and parallel vector potential $\\delta A _ { | | }$ (b) for KBM mode taken at $\\beta _ { e } = 1 . 7 5 \\%$ "
+        ],
+        "chart_footnote": [],
+        "sub_type": "scatter",
+        "bbox": [
+            507,
+            667,
+            855,
+            920
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "header",
+        "text": "032309-5 ",
+        "bbox": [
+            77,
+            39,
+            135,
+            51
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "header",
+        "text": "I. Holod and Z. Lin ",
+        "bbox": [
+            159,
+            39,
+            268,
+            51
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "header",
+        "text": "Phys. Plasmas 20, 032309 (2013) ",
+        "bbox": [
+            721,
+            39,
+            919,
+            51
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "aside_text",
+        "text": "30 May 2026 05:01:41 ",
+        "bbox": [
+            970,
+            454,
+            985,
+            546
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "The verification of the electromagnetic fluid-kinetic hybrid electron model is performed by running simulations with different on-axis electron density, which corresponds to varying $\\beta _ { e }$ . The electrostatic regime represents the limiting case of $\\beta _ { e } = 0$ . The dependence of the linear growth rate and real frequency is show in Figs. 4 and 3, respectively. In Fig. 4, we can observe the initial reduction of the growth rate as $\\beta _ { e }$ increases, which corresponds to the effect of $\\beta -$ stabilization of the ITG mode1,2 (negative real frequency in Fig. 3, corresponding to the ion diamagnetic direction). As $\\beta _ { e }$ approaches zero, both real frequency and linear growth rate approach electrostatic limit recovering previously published results.15,29 The mode has a distinct ballooning structure as shown in Fig. 5. At $\\beta _ { e } \\sim 1 . 1 5 \\%$ the ITG growth rate becomes equal to the growth rate of the $\\mathrm { C T E M } ^ { 3 0 }$ which later becomes dominant (switch to the positive real frequency in Fig. 3). The poloidal mode structure at $\\beta _ { e } = 1 . 3 \\%$ is shown in Fig. 6. At $\\beta _ { e } \\sim 1 . 5 \\%$ , the growth rate of the KBM increases sufficiently to become dominant and another switch in the real frequency sign occurs. The growth rate of the KBM mode continues to increase as $\\beta _ { e }$ further increases. The poloidal mode structure at $\\beta _ { e } = 1 . 7 5 \\%$ is shown in Fig. 7. ",
+        "bbox": [
+            72,
+            69,
+            485,
+            395
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "IV. SUMMARY ",
+        "text_level": 1,
+        "bbox": [
+            75,
+            409,
+            187,
+            422
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "In this work, we have demonstrated the results of electromagnetic simulation of the linear drift-Alfv-enic microinstability. The dependency of the growth rate and real frequency on $\\beta _ { e }$ demonstrates the stabilization of ITG mode, transition to the CTEM, and the onset of KBM mode. This is in agreement with previously published results of gyrokinetic flux-tube simulations with full drift-kinetic electron description.5,32 As $\\beta _ { e }$ approaches zero, the growth rate and real frequency reach their electrostatic values. Obtained results verify the validity of the fluid-kinetic hybrid electron model for linear global simulation of drift-Alfv-enic instabilities in tokamak. ",
+        "bbox": [
+            72,
+            431,
+            485,
+            593
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "ACKNOWLEDGMENTS ",
+        "text_level": 1,
+        "bbox": [
+            75,
+            615,
+            250,
+            627
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "The authors thank J. Q. Dong, C. S. Chang, and S. H. Ku for providing data in Fig. 1. This work was supported by U.S. DOE Center for Gyrokinetic Simulations of Energetic Particles and DOE Grant No. DE-FG02-07ER54916. ",
+        "bbox": [
+            74,
+            642,
+            485,
+            673
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            509,
+            69,
+            920,
+            97
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "list",
+        "sub_type": "ref_text",
+        "list_items": [
+            "1 B. G. Hong, W. Horton, and D.-I. Choi, Plasma Phys. Controlled Fusion 31, 1291 (1989). ",
+            "2 J. Weiland and A. Hirose, Nucl. Fusion 32, 151 (1992). ",
+            "3 M. S. Chu, C. Chu, G. Guest, J. Y. Hsu, and T. Ohkawa, Phys. Rev. Lett. 41, 247 (1978). ",
+            "4 C. Bourdelle, W. Dorland, X. Garbet et al., Phys. Plasmas 10, 2881 (2003). ",
+            "5 M. J. Pueschel, M. Kammerer, and F. Jenko, Phys. Plasmas 15, 102310 (2008). ",
+            "6 E. Wang, X. Xu, J. Candy et al., Nucl. Fusion 52, 103015 (2012). ",
+            "7 Y. Chen and S. E. Parker, J. Comput. Phys. 189, 463–475 (2003). ",
+            "8 I. Holod, W. L. Zhang, Y. Xiao, and Z. Lin, Phys. Plasmas 16, 122307 (2009). ",
+            "9 A. Bottino, B. Scott, S. Brunner et al., IEEE Trans. Plasma Sci. 38, 2129 (2010). ",
+            "10Z. Lin and L. Chen, Phys. Plasmas 8, 1447 (2001). ",
+            "11Z. Lin, T. S. Hahm, W. W. Lee, W. M. Tang, and R. B. White, Science 281, 1835 (1998). ",
+            "12D. J. Liu and L. Chen, Plasma Phys. Controlled Fusion 53, 062002 (2011). ",
+            "13J. Candy and R. E. Waltz, J. Comput. Phys. 186, 545 (2003). ",
+            "14R. Hatzky, A. Konies, and A. Mishchenko, J. Comput. Phys. 225, 568–590 (2007). ",
+            "15Z. Lin, Y. Nishimura, Y. Xiao, I. Holod, W. L. Zhang, and L. Chen, Plasma Phys. Controlled Fusion 49, B163 (2007). ",
+            "16I. Holod, Z. Lin, and Y. Xiao, Phys. Plasmas 19, 012314 (2012). ",
+            "17W. Zhang, Z. Lin, and L. Chen, Phys. Rev. Lett. 101, 095001 (2008). ",
+            "18W. L. Zhang, I. Holod, Z. Lin, and Y. Xiao, Phys. Plasmas 19, 022507 (2012). ",
+            "19W. Deng, Z. Lin, I. Holod, Z. Wang, Y. Xiao, and H. Zhang, Nucl. Fusion 52, 043006 (2012). ",
+            "20D. A. Spong et al., Phys. Plasmas 19, 082511 (2012). ",
+            "21H. S. Zhang, Z. Lin, and I. Holod, Phys. Rev. Lett. 109, 025001 (2012). ",
+            "22Z. Li, G. Sun, I. Holod, Y. Xiao, W. Zhang, and Z. Lin, “GTC simulation of ideal ballooning mode in tokamak plasmas,” Plasma Sci. Technol. (in press). ",
+            "23G. Hu and J. A. Krommes, Phys. Plasmas 1, 863 (1994). ",
+            "24A. J. Brizard and T. S. Hahm, Rev. Mod. Phys. 79, 421 (2007). ",
+            "25W. Deng, Z. Lin, and I. Holod, Nucl. Fusion 52, 023005 (2012). ",
+            "26W. W. Lee, J. L. V. Lewandowski, T. S. Hahm, and Z. Lin, Phys. Plasmas 8, 4435 (2001). ",
+            "27W. W. Lee, J. Comput. Phys. 72, 243 (1987). ",
+            "28A. M. Dimits, G. Bateman, M. A. Beer et al., Phys. Plasmas 7, 969 (2000). ",
+            "29G. Rewoldt, Z. Lin, and Y. Idomura, Comput. Phys. Commun. 177, 775 (2007). ",
+            "30Y. Xiao and Z. Lin, Phys. Rev. Lett. 103, 085004 (2009). ",
+            "31J. Q. Dong, S. M. Mahajan, and W. Horton, Phys. Plasmas 4, 755 (1997). ",
+            "32J. Candy, Phys. Plasmas 12, 072307 (2005). ",
+            "33C. S. Chang and S. H. Ku (private communication). "
+        ],
+        "bbox": [
+            510,
+            117,
+            920,
+            673
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "header",
+        "text": "032309-6 I. Holod and Z. Lin ",
+        "bbox": [
+            75,
+            39,
+            270,
+            51
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "header",
+        "text": "Phys. Plasmas 20, 032309 (2013) ",
+        "bbox": [
+            721,
+            39,
+            919,
+            51
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "aside_text",
+        "text": "30 May 2026 05:01:41 ",
+        "bbox": [
+            970,
+            454,
+            985,
+            546
+        ],
+        "page_idx": 6
+    }
+]
